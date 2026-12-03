@@ -6,6 +6,7 @@ import { ERAS } from "@/data/eras";
 import { SEASON_STYLE, RANKS, levelsFor } from "@/lib/game";
 import { RankEmblem } from "@/components/Rank";
 import { SHOP_CATALOG, formatMoney } from "@/data/shop-catalog";
+import { SHOP_ENABLED } from "@/lib/features";
 import { SiteFooter, SiteLogo } from "@/components/site/brand";
 
 const totalLevels = ERAS.reduce((n, e) => n + levelsFor(e).length, 0);
@@ -38,15 +39,17 @@ export default function Landing() {
           <nav className="hidden md:flex items-center gap-6 font-extrabold text-sm text-[#F6ECD2]">
             <a href="#spiel" className="hover:text-[#E8C46A]">Das Spiel</a>
             <a href="#epochen" className="hover:text-[#E8C46A]">Epochen</a>
-            <a href="#shop" className="hover:text-[#E8C46A]">Shop</a>
+            {SHOP_ENABLED ? <a href="#shop" className="hover:text-[#E8C46A]">Shop</a> : null}
             <a href="#raenge" className="hover:text-[#E8C46A]">Ränge</a>
             <a href="#faq" className="hover:text-[#E8C46A]">FAQ</a>
           </nav>
           <div className="flex items-center gap-2">
             <Link to="/anmelden?next=%2Fspiel" className="hidden sm:inline text-sm font-extrabold text-[#F6ECD2] hover:text-[#E8C46A]">Anmelden</Link>
-            <Link to="/shop" data-testid="landing-nav-shop" className="hidden sm:inline-flex items-center gap-1.5 rounded-md border-2 border-[#E8C46A]/50 px-3 py-2 text-sm font-extrabold text-[#F6ECD2] hover:bg-[#2A1E14]/40">
-              <ShoppingBag className="w-4 h-4" /> Shop
-            </Link>
+            {SHOP_ENABLED ? (
+              <Link to="/shop" data-testid="landing-nav-shop" className="hidden sm:inline-flex items-center gap-1.5 rounded-md border-2 border-[#E8C46A]/50 px-3 py-2 text-sm font-extrabold text-[#F6ECD2] hover:bg-[#2A1E14]/40">
+                <ShoppingBag className="w-4 h-4" /> Shop
+              </Link>
+            ) : null}
             <Link to="/registrieren?next=%2Fspiel" data-testid="landing-nav-play" className="btn3d bg-[#8A2F2F] [--edge:#5E1E1E] text-white px-5 py-2.5 text-sm">Spielen</Link>
           </div>
         </header>
@@ -165,39 +168,41 @@ export default function Landing() {
         </div>
       </section>
 
-      {/* Merch / Printful webshop teaser */}
-      <section id="shop" className="max-w-6xl mx-auto px-4 sm:px-6 pb-16 scroll-mt-10">
-        <SectionHead
-          kicker="Webshop"
-          title="Merch für den Feldzug"
-          sub="On-demand über Printful: Shirts, Hoodies, Poster und mehr – frisch gedruckt nach Bestellung. Kein Lager, voller Feldzugs-Stil."
-        />
-        <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-5" data-testid="landing-shop">
-          {SHOP_CATALOG.slice(0, 4).map((p) => (
-            <Link
-              key={p.id}
-              to={`/shop/${p.slug}`}
-              className="group overflow-hidden rounded-2xl border border-[#D4C4A0] bg-[#FBF6E8] shadow-[0_8px_24px_-16px_rgba(42,30,20,.4)] transition-transform hover:-translate-y-1"
-            >
-              <div className="aspect-[4/5] overflow-hidden bg-[#E8DCC0]">
-                <img src={p.image} alt={p.name} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" loading="lazy" />
-              </div>
-              <div className="p-3 sm:p-4">
-                <p className="font-display font-extrabold leading-tight">{p.name}</p>
-                <p className="mt-1 text-sm font-extrabold text-[#8A2F2F]">ab {formatMoney(p.fromPrice, p.currency)}</p>
-              </div>
+      {/* Merch / Printful webshop teaser — hidden until SHOP_ENABLED */}
+      {SHOP_ENABLED ? (
+        <section id="shop" className="max-w-6xl mx-auto px-4 sm:px-6 pb-16 scroll-mt-10">
+          <SectionHead
+            kicker="Webshop"
+            title="Merch für den Feldzug"
+            sub="On-demand über Printful: Shirts, Hoodies, Poster und mehr – frisch gedruckt nach Bestellung. Kein Lager, voller Feldzugs-Stil."
+          />
+          <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-5" data-testid="landing-shop">
+            {SHOP_CATALOG.slice(0, 4).map((p) => (
+              <Link
+                key={p.id}
+                to={`/shop/${p.slug}`}
+                className="group overflow-hidden rounded-2xl border border-[#D4C4A0] bg-[#FBF6E8] shadow-[0_8px_24px_-16px_rgba(42,30,20,.4)] transition-transform hover:-translate-y-1"
+              >
+                <div className="aspect-[4/5] overflow-hidden bg-[#E8DCC0]">
+                  <img src={p.image} alt={p.name} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" loading="lazy" />
+                </div>
+                <div className="p-3 sm:p-4">
+                  <p className="font-display font-extrabold leading-tight">{p.name}</p>
+                  <p className="mt-1 text-sm font-extrabold text-[#8A2F2F]">ab {formatMoney(p.fromPrice, p.currency)}</p>
+                </div>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <Link to="/shop" data-testid="landing-shop-cta" className="btn3d inline-flex items-center gap-2 bg-[#8A2F2F] [--edge:#5E1E1E] px-7 py-3.5 text-white">
+              <ShoppingBag className="w-5 h-5" /> Zum Webshop
             </Link>
-          ))}
-        </div>
-        <div className="mt-8 flex flex-wrap justify-center gap-3">
-          <Link to="/shop" data-testid="landing-shop-cta" className="btn3d inline-flex items-center gap-2 bg-[#8A2F2F] [--edge:#5E1E1E] px-7 py-3.5 text-white">
-            <ShoppingBag className="w-5 h-5" /> Zum Webshop
-          </Link>
-          <Link to="/spiel/shop" className="btn3d plain inline-flex items-center gap-2 bg-[#F5EAD0] px-7 py-3.5 text-[#6B5A45]">
-            Shop im Spiel öffnen
-          </Link>
-        </div>
-      </section>
+            <Link to="/spiel/shop" className="btn3d plain inline-flex items-center gap-2 bg-[#F5EAD0] px-7 py-3.5 text-[#6B5A45]">
+              Shop im Spiel öffnen
+            </Link>
+          </div>
+        </section>
+      ) : null}
 
       <section id="raenge" className="max-w-6xl mx-auto px-4 sm:px-6 pb-16 scroll-mt-10">
         <SectionHead kicker="Ränge" title="Vom Knecht zum Kaiser" sub="Jede richtige Antwort bringt XP. Steig durch zehn Ränge auf – mit Rangaufstiegs-Feier, Abzeichen und wachsender Trophäensammlung." />
@@ -218,8 +223,8 @@ export default function Landing() {
         <div className="space-y-3 mt-8">
           {[
             ["Kostet Deutsche Eroberung etwas?", "Nein. Das Spiel ist free-to-play. Du brauchst nur ein kostenloses Konto – keine Zahlung, keine Installation."],
-            ["Warum muss ich mich registrieren?", "Damit dein Feldzug einem Konto gehört. Shop, Startseite und Lexikon-Artikel kannst du ohne Login lesen; zum Spielen reicht die kostenlose Anmeldung."],
-            ["Wo wird mein Fortschritt gespeichert?", "Aktuell lokal im Browser (localStorage). Cloud-Spielstände über Supabase folgen, sobald Backend und Hosting angebunden sind."],
+            ["Warum muss ich mich registrieren?", "Damit dein Feldzug einem Konto gehört. Startseite und Lexikon-Artikel kannst du ohne Login lesen; zum Spielen reicht die kostenlose Anmeldung."],
+            ["Wo wird mein Fortschritt gespeichert?", "In deinem kostenlosen Konto (Supabase): XP, Levels, Missionen und Profil. Zusätzlich wird der Stand im Browser zwischengespeichert."],
             ["Sind die Inhalte geprüft?", "Jeder Artikel nennt seine Quellen, unter anderem Museen und die Bundeszentrale für politische Bildung. Über die Redaktion lassen sich Artikel und Fragen pflegen."],
             ["Für wen ist das Spiel gedacht?", "Für Schüler:innen der Sekundarstufe, Quizfans und alle, die deutsche Geschichte Folge für Folge „erspielen“ wollen."],
           ].map(([q, a]) => (

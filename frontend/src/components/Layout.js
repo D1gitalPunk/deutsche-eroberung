@@ -3,6 +3,7 @@ import { NavLink, Link, Outlet, useLocation } from "react-router-dom";
 import { Map, Target, Swords, Trophy, User, Settings, Flame, Volume2, VolumeX, Zap, Crown, Home, ShoppingBag } from "lucide-react";
 import { useStore } from "@/lib/store";
 import { useAuth } from "@/lib/auth";
+import { SHOP_ENABLED } from "@/lib/features";
 import { FeedbackDialog } from "@/components/FeedbackDialog";
 import { CartButton, CartDrawer } from "@/components/shop/CartDrawer";
 
@@ -10,15 +11,17 @@ const NAV = [
   { to: "/spiel", label: "Feldzug", Icon: Map, id: "lernen" },
   { to: "/spiel/missionen", label: "Missionen", Icon: Target, id: "missionen" },
   { to: "/spiel/duell", label: "Duell", Icon: Swords, id: "duell" },
-  { to: "/spiel/shop", label: "Shop", Icon: ShoppingBag, id: "shop" },
+  ...(SHOP_ENABLED ? [{ to: "/spiel/shop", label: "Shop", Icon: ShoppingBag, id: "shop" }] : []),
   { to: "/spiel/profil", label: "Profil", Icon: User, id: "profil" },
 ];
 
 const SIDE_NAV = [
-  ...NAV.slice(0, 3),
+  { to: "/spiel", label: "Feldzug", Icon: Map, id: "lernen" },
+  { to: "/spiel/missionen", label: "Missionen", Icon: Target, id: "missionen" },
+  { to: "/spiel/duell", label: "Duell", Icon: Swords, id: "duell" },
   { to: "/spiel/rangliste", label: "Rangliste", Icon: Trophy, id: "rangliste" },
-  NAV[3],
-  NAV[4],
+  ...(SHOP_ENABLED ? [{ to: "/spiel/shop", label: "Shop", Icon: ShoppingBag, id: "shop" }] : []),
+  { to: "/spiel/profil", label: "Profil", Icon: User, id: "profil" },
 ];
 
 const Stats = () => {
@@ -28,7 +31,7 @@ const Stats = () => {
       <span data-testid="header-streak" title="Serie" className={`flex items-center gap-1 font-extrabold ${stats.streak ? "text-[#F0A860]" : "text-[#8F7C62]"}`}><Flame className={`w-5 h-5 ${stats.streak ? "fill-[#E8C46A]" : ""}`} />{stats.streak}</span>
       <span data-testid="header-xp" title="Erfahrung" className="flex items-center gap-1 font-extrabold text-[#E8C46A]"><Zap className="w-5 h-5 fill-[#E8C46A]" />{stats.xp}</span>
       {player.chests.length > 0 && <Link to="/spiel/missionen" data-testid="header-chests" className="text-xs font-extrabold bg-[#8A2F2F] border border-[#E8C46A] text-[#F6ECD2] rounded px-2 py-0.5">{player.chests.length} Truhe{player.chests.length > 1 ? "n" : ""}</Link>}
-      <CartButton />
+      {SHOP_ENABLED ? <CartButton /> : null}
       <button data-testid="mute-toggle" onClick={toggleMute} className="flex items-center gap-1.5 h-9 px-2.5 rounded-md border-2 border-[#8A6A3C] text-[#D9C7A0] hover:bg-[#4A3524] text-xs font-extrabold" aria-label={muted ? "Musik einschalten" : "Musik ausschalten"} title={muted ? "Musik an" : "Musik aus"}>
         {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
         <span className="hidden sm:inline">{muted ? "Stumm" : "Musik"}</span>
@@ -78,7 +81,7 @@ export default function Layout() {
         </div>
       </header>
       <main key={pathname} className="lg:ml-64 pb-28 lg:pb-16 pop-in overflow-x-hidden"><Outlet /></main>
-      <nav className="wood lg:hidden fixed bottom-0 inset-x-0 z-40 border-t-[3px] border-[#8A6A3C] grid grid-cols-5 pb-[env(safe-area-inset-bottom)]">
+      <nav className={`wood lg:hidden fixed bottom-0 inset-x-0 z-40 border-t-[3px] border-[#8A6A3C] grid pb-[env(safe-area-inset-bottom)] ${SHOP_ENABLED ? "grid-cols-5" : "grid-cols-4"}`}>
         {NAV.map(({ to, label, Icon, id }) => (
           <NavLink key={to} to={to} end={to === "/spiel"} data-testid={`tab-${id}`}
             className={({ isActive }) => `flex flex-col items-center gap-0.5 py-2.5 text-[10px] font-extrabold uppercase tracking-wide ${isActive ? "text-[#F0DCA0]" : "text-[#9C8763]"}`}>
@@ -86,7 +89,7 @@ export default function Layout() {
           </NavLink>
         ))}
       </nav>
-      <CartDrawer checkoutPath="/spiel/shop/checkout" />
+      {SHOP_ENABLED ? <CartDrawer checkoutPath="/spiel/shop/checkout" /> : null}
       <FeedbackDialog />
     </div>
   );

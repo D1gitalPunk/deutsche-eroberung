@@ -2,6 +2,7 @@ import { Routes, Route, Navigate, useLocation } from "react-router-dom";
 import Layout from "@/components/Layout";
 import { RequireAuth } from "@/components/RequireAuth";
 import { ReaderShell } from "@/components/site/reader-shell";
+import { SHOP_ENABLED } from "@/lib/features";
 import Landing from "@/pages/Landing";
 import Legal from "@/pages/Legal";
 import Learn from "@/pages/Learn";
@@ -52,9 +53,19 @@ export function AppRoutes() {
       <Route path="/datenschutz" element={<Legal type="datenschutz" />} />
       <Route path="/registrieren" element={<Auth mode="signup" />} />
       <Route path="/anmelden" element={<Auth mode="login" />} />
-      <Route path="/shop" element={<AppShop embedded={false} />} />
-      <Route path="/shop/checkout" element={<AppShopCheckout embedded={false} />} />
-      <Route path="/shop/:slug" element={<AppShopProduct embedded={false} />} />
+      {SHOP_ENABLED ? (
+        <>
+          <Route path="/shop" element={<AppShop embedded={false} />} />
+          <Route path="/shop/checkout" element={<AppShopCheckout embedded={false} />} />
+          <Route path="/shop/:slug" element={<AppShopProduct embedded={false} />} />
+        </>
+      ) : (
+        <>
+          <Route path="/shop" element={<Navigate to="/" replace />} />
+          <Route path="/shop/checkout" element={<Navigate to="/" replace />} />
+          <Route path="/shop/:slug" element={<Navigate to="/" replace />} />
+        </>
+      )}
 
       {/* Public reader routes (season + articles) — no login required */}
       <Route element={<ReaderShell />}>
@@ -69,9 +80,19 @@ export function AppRoutes() {
         <Route path="duell" element={<Duel />} />
         <Route path="rangliste" element={<Leaderboard />} />
         <Route path="profil" element={<Profile />} />
-        <Route path="shop" element={<AppShop embedded />} />
-        <Route path="shop/checkout" element={<AppShopCheckout embedded />} />
-        <Route path="shop/:slug" element={<AppShopProduct embedded />} />
+        {SHOP_ENABLED ? (
+          <>
+            <Route path="shop" element={<AppShop embedded />} />
+            <Route path="shop/checkout" element={<AppShopCheckout embedded />} />
+            <Route path="shop/:slug" element={<AppShopProduct embedded />} />
+          </>
+        ) : (
+          <>
+            <Route path="shop" element={<Navigate to="/spiel" replace />} />
+            <Route path="shop/checkout" element={<Navigate to="/spiel" replace />} />
+            <Route path="shop/:slug" element={<Navigate to="/spiel" replace />} />
+          </>
+        )}
         <Route path="redaktion" element={<Admin />} />
       </Route>
 

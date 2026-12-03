@@ -64,7 +64,7 @@ export default function Auth({ mode = "signup" }) {
           </p>
           <h1 className="mt-2 font-display text-3xl font-black">{title}</h1>
           <p className="mt-2 font-semibold text-[#6B5A45]">
-            Das Spiel ist kostenlos. Zum Spielen brauchst du ein kostenloses Konto – Lexikon-Artikel, Shop und Startseite bleiben ohne Login offen. Fortschritt und XP werden in deinem Profil gespeichert.
+            Das Spiel ist kostenlos. Zum Spielen brauchst du ein kostenloses Konto – Lexikon-Artikel und Startseite bleiben ohne Login offen. Fortschritt und XP werden in deinem Profil gespeichert.
           </p>
 
           <form onSubmit={onSubmit} className="mt-6 space-y-4" data-testid="auth-form">

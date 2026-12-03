@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { Crown, Map as MapIcon } from "lucide-react";
+import { SHOP_ENABLED } from "@/lib/features";
 
 export function SiteLogo({ dark = false, to = "/", testId = "site-logo" }) {
   return (
@@ -21,7 +22,7 @@ export function SiteFooter() {
         <SiteLogo />
         <nav className="flex flex-wrap justify-center gap-5 text-sm font-bold">
           <Link to="/registrieren?next=%2Fspiel" className="hover:text-[#F0DCA0]">Registrieren</Link>
-          <Link to="/shop" className="hover:text-[#F0DCA0]">Shop</Link>
+          {SHOP_ENABLED ? <Link to="/shop" className="hover:text-[#F0DCA0]">Shop</Link> : null}
           <Link to="/#epochen" className="hover:text-[#F0DCA0]">Epochen</Link>
           <Link to="/#faq" className="hover:text-[#F0DCA0]">FAQ</Link>
           <Link to="/impressum" className="hover:text-[#F0DCA0]">Impressum</Link>

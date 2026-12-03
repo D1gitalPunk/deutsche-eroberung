@@ -1,7 +1,10 @@
 import { SHOP_CATALOG, shopProductBySlug } from "@/data/shop-catalog";
+import { SHOP_ENABLED } from "@/lib/features";
 
 /** Resolve product slugs for article promos with sensible fallbacks. */
 export function resolvePromoProducts(promo, { count = 4 } = {}) {
+  if (!SHOP_ENABLED) return [];
+
   const wanted = [...(promo?.products || [])];
   const seen = new Set();
   const out = [];

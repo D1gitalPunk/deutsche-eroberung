@@ -1,3 +1,5 @@
+jest.mock("@/lib/features", () => ({ SHOP_ENABLED: true }));
+
 import { resolvePromoProducts } from "@/lib/promo";
 import { SHOP_CATALOG } from "@/data/shop-catalog";
 import { ARTICLE_NEANDERTALER } from "@/data/articles/neandertaler";

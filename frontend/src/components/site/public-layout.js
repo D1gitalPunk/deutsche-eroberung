@@ -2,6 +2,7 @@ import { Link, Outlet, useLocation } from "react-router-dom";
 import { ShoppingBag } from "lucide-react";
 import { SiteFooter, SiteLogo } from "@/components/site/brand";
 import { CartDrawer } from "@/components/shop/CartDrawer";
+import { SHOP_ENABLED } from "@/lib/features";
 
 export function PublicLayout() {
   const { pathname } = useLocation();
@@ -12,9 +13,11 @@ export function PublicLayout() {
           <SiteLogo to="/" testId="public-nav-logo" />
           <nav className="hidden md:flex items-center gap-5 font-extrabold text-sm text-[#D9C7A0]">
             <Link to="/#epochen" className="hover:text-[#F0DCA0]">Epochen</Link>
-            <Link to="/shop" className="hover:text-[#F0DCA0] inline-flex items-center gap-1.5">
-              <ShoppingBag className="w-4 h-4" /> Shop
-            </Link>
+            {SHOP_ENABLED ? (
+              <Link to="/shop" className="hover:text-[#F0DCA0] inline-flex items-center gap-1.5">
+                <ShoppingBag className="w-4 h-4" /> Shop
+              </Link>
+            ) : null}
             <Link to="/anmelden" className="hover:text-[#F0DCA0]">Anmelden</Link>
           </nav>
           <Link
@@ -30,7 +33,7 @@ export function PublicLayout() {
         <Outlet />
       </main>
       <SiteFooter />
-      <CartDrawer checkoutPath="/shop/checkout" />
+      {SHOP_ENABLED ? <CartDrawer checkoutPath="/shop/checkout" /> : null}
     </div>
   );
 }
