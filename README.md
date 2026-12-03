@@ -7,7 +7,8 @@ Free-to-play Browser-Lernspiel zur deutschen Geschichte: 12 Epochen, Levelpfade 
 | Service | Link |
 |---|---|
 | GitHub | https://github.com/D1gitalPunk/deutsche-eroberung |
-| Live (DigitalOcean) | https://deutsche-eroberung-6w5tq.ondigitalocean.app |
+| Live domain | https://deutscheeroberung.de (www → same app) |
+| Live (DO default) | https://deutsche-eroberung-6w5tq.ondigitalocean.app |
 | Supabase | https://dsmuppbjgsfndseuvpts.supabase.co (project `deutsche-eroberung`, `eu-central-1`) |
 | App spec | `.do/app.yaml` |
 

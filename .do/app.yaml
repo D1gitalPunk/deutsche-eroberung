@@ -2,6 +2,11 @@
 # Secrets (REACT_APP_SUPABASE_ANON_KEY, Printful, etc.) are set in the DO dashboard / MCP update, not committed.
 name: deutsche-eroberung
 region: fra
+domains:
+  - domain: deutscheeroberung.de
+    type: PRIMARY
+  - domain: www.deutscheeroberung.de
+    type: ALIAS
 alerts:
   - rule: DEPLOYMENT_FAILED
   - rule: DOMAIN_FAILED
@@ -31,7 +36,7 @@ static_sites:
     envs:
       - key: REACT_APP_SITE_URL
         scope: BUILD_TIME
-        value: https://deutsche-eroberung-6w5tq.ondigitalocean.app
+        value: https://deutscheeroberung.de
       - key: REACT_APP_API_URL
         scope: BUILD_TIME
         value: ${api.PUBLIC_URL}
@@ -59,7 +64,7 @@ services:
     envs:
       - key: CORS_ORIGINS
         scope: RUN_TIME
-        value: ${web.PUBLIC_URL},https://deutsche-eroberung.de,https://deutsche-eroberung-6w5tq.ondigitalocean.app
+        value: ${web.PUBLIC_URL},https://deutscheeroberung.de,https://www.deutscheeroberung.de,https://deutsche-eroberung-6w5tq.ondigitalocean.app
       - key: DB_NAME
         scope: RUN_TIME
         value: deutsche_eroberung
