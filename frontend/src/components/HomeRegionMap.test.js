@@ -1,13 +1,16 @@
 import { renderToStaticMarkup } from "react-dom/server";
+import { AuthProvider } from "@/lib/auth";
 import { StoreProvider } from "@/lib/store";
 import { HomeRegionMap } from "@/components/HomeRegionMap";
 import { HOME_REGIONS } from "@/data/home-regions";
 
 describe("HomeRegionMap pin structure", () => {
   const html = renderToStaticMarkup(
-    <StoreProvider>
-      <HomeRegionMap />
-    </StoreProvider>
+    <AuthProvider>
+      <StoreProvider>
+        <HomeRegionMap />
+      </StoreProvider>
+    </AuthProvider>
   );
 
   it("uses HTML buttons (not interactive SVG <g>) for every region", () => {

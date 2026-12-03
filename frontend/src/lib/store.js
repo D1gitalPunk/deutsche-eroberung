@@ -1,7 +1,15 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { ERAS } from "@/data/eras";
+import { useAuth } from "@/lib/auth";
 import { startMusic, stopMusic } from "@/lib/music";
+import {
+  fetchRemotePlayerState,
+  mirrorProfileStats,
+  readLocalPlayer,
+  upsertPlayerProgress,
+  writeLocalPlayer,
+} from "@/lib/player-sync";
 import { today, dayDiff, rankIndex, missionsFor, levelsFor, passed, rollReward, BADGES } from "@/lib/game";
 
 const Ctx = createContext(null);
@@ -146,11 +154,16 @@ const bump = (p) => {
 };
 
 export const StoreProvider = ({ children }) => {
-  const [player, setPlayer] = useState(() => ({ ...INITIAL, ...load("de-player-v2", INITIAL) }));
+  const { user, ready: authReady, authBypass } = useAuth();
+  const userId = user?.id || null;
+  const [player, setPlayer] = useState(() => ({ ...INITIAL }));
+  const [progressReady, setProgressReady] = useState(false);
   const [eras, setEras] = useState(() => loadEras());
   const [muted, setMuted] = useState(() => localStorage.getItem("de-muted") === "1");
   const ref = useRef(player);
-  useEffect(() => localStorage.setItem("de-player-v2", JSON.stringify(player)), [player]);
+  const syncTimer = useRef(null);
+  const loadedForUser = useRef(null);
+
   useEffect(() => {
     // Never stamp a new CONTENT_VERSION onto a stale in-memory snapshot (HMR race).
     if (hasStaleSeoArticles(eras)) return;
@@ -165,6 +178,84 @@ export const StoreProvider = ({ children }) => {
     if (localStorage.getItem("de-content-v") !== CONTENT_VERSION || hasStaleSeoArticles(eras))
       setEras(seedEras());
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Load per-user progress from Supabase (or local cache / legacy migrate).
+  useEffect(() => {
+    if (!authReady) return undefined;
+    let cancelled = false;
+
+    async function hydrate() {
+      if (!userId || authBypass) {
+        const local = readLocalPlayer(null, INITIAL);
+        if (!cancelled) {
+          ref.current = local;
+          setPlayer(local);
+          loadedForUser.current = userId || "anon";
+          setProgressReady(true);
+        }
+        return;
+      }
+
+      setProgressReady(false);
+      loadedForUser.current = null;
+      try {
+        const remote = await fetchRemotePlayerState(userId);
+        let next = remote && typeof remote === "object"
+          ? { ...INITIAL, ...remote }
+          : readLocalPlayer(userId, INITIAL);
+        if (user?.displayName && (!next.name || next.name === "Gast"))
+          next = { ...next, name: user.displayName };
+        if (!cancelled) {
+          ref.current = next;
+          setPlayer(next);
+          writeLocalPlayer(userId, next);
+          loadedForUser.current = userId;
+          setProgressReady(true);
+          if (!remote) {
+            try {
+              await upsertPlayerProgress(userId, next);
+              await mirrorProfileStats(userId, next);
+            } catch (err) {
+              console.warn("Initial progress sync failed:", err?.message || err);
+            }
+          }
+        }
+      } catch (err) {
+        console.warn("Progress load failed:", err?.message || err);
+        const local = readLocalPlayer(userId, INITIAL);
+        if (!cancelled) {
+          ref.current = local;
+          setPlayer(local);
+          loadedForUser.current = userId;
+          setProgressReady(true);
+        }
+      }
+    }
+
+    hydrate();
+    return () => { cancelled = true; };
+  }, [authReady, userId, authBypass, user?.displayName]);
+
+  // Debounced cloud + local persist after mutations.
+  useEffect(() => {
+    if (!progressReady || !userId || authBypass) return undefined;
+    if (loadedForUser.current !== userId) return undefined;
+
+    writeLocalPlayer(userId, player);
+    if (syncTimer.current) clearTimeout(syncTimer.current);
+    syncTimer.current = setTimeout(async () => {
+      try {
+        await upsertPlayerProgress(userId, player);
+        await mirrorProfileStats(userId, player);
+      } catch (err) {
+        console.warn("Progress sync failed:", err?.message || err);
+      }
+    }, 700);
+
+    return () => {
+      if (syncTimer.current) clearTimeout(syncTimer.current);
+    };
+  }, [player, progressReady, userId, authBypass]);
 
   const apply = (fn) => {
     const prev = ref.current; const next = fn(prev);
@@ -235,7 +326,11 @@ export const StoreProvider = ({ children }) => {
   const setBanner = (banner) => apply((p) => ({ ...p, banner }));
   const setName = (name) => apply((p) => ({ ...p, name }));
   const setHomeRegion = (homeRegion) => apply((p) => ({ ...p, homeRegion }));
-  const resetPlayer = () => { ref.current = INITIAL; setPlayer(INITIAL); };
+  const resetPlayer = () => {
+    ref.current = INITIAL;
+    setPlayer(INITIAL);
+    if (userId) writeLocalPlayer(userId, INITIAL);
+  };
   useEffect(() => { const go = () => startMusic(); window.addEventListener("pointerdown", go, { once: true }); return () => window.removeEventListener("pointerdown", go); }, []);
   const toggleMute = () => { const m = !muted; localStorage.setItem("de-muted", m ? "1" : "0"); setMuted(m); if (m) stopMusic(); else startMusic(); };
   const updateEra = (id, patch) => setEras((list) => list.map((e) => (e.id === id ? { ...e, ...patch } : e)));

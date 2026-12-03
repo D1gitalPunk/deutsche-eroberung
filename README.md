@@ -14,7 +14,7 @@ Free-to-play Browser-Lernspiel zur deutschen Geschichte: 12 Epochen, Levelpfade 
 
 DO app id: `d5bee86c-fad6-422b-8033-de47333fae5c` · Supabase ref: `dsmuppbjgsfndseuvpts`
 
-Local env: copy `frontend/.env.example` → `frontend/.env` (Supabase URL + anon key). Auth UI still uses local storage until `auth.js` is switched to Supabase; `profiles` + RLS are already on the project.
+Local env: copy `frontend/.env.example` → `frontend/.env` (Supabase URL + anon key). Auth and progress use **Supabase** (`profiles`, `player_progress`, `leaderboard_stats`); never set `REACT_APP_AUTH_BYPASS` in production.
 
 Redeploy note: App Platform currently clones via public git URL (no auto-deploy-on-push). After granting the DigitalOcean GitHub App access to this repo, switch sources to `github:` for deploy-on-push.
 
@@ -26,7 +26,7 @@ npm run dev        # http://localhost:3000  (from project root)
 ```
 
 - `/` – Landing Page (Spielvorstellung, Epochen, Shop-Teaser, Ränge, FAQ)
-- `/registrieren` / `/anmelden` – kostenloses Konto (lokal, bis Supabase angebunden ist)
+- `/registrieren` / `/anmelden` – kostenloses Konto (Supabase Auth)
 - `/shop` – öffentlicher Webshop (Printful on-demand Merch)
 - `/spiel/epoche/:eraId` – öffentliche Saisonseite (Lexikon nach Folgen, Überblick)
 - `/spiel/epoche/:eraId/artikel/:articleId` – öffentliche Lexikon-Artikel (SEO-prerendered)
@@ -46,9 +46,13 @@ REACT_APP_SITE_URL=https://deine-domain.de
 
 Lange SEO-Artikel liegen unter `frontend/src/data/articles/` (z. B. Neandertaler) und nutzen Blockformat + Merch-Promos aus dem Shop-Katalog.
 
-## Konten (aktuell lokal)
+## Konten & Fortschritt (Supabase)
 
-Auth liegt vorerst in `frontend/src/lib/auth.js` (`localStorage`). Später: **Supabase Auth** + Hosting auf **DigitalOcean**. Die UI-Routen und `RequireAuth` bleiben; nur der Provider hinter `signUp` / `signIn` wechselt.
+- **Auth:** `frontend/src/lib/auth.js` → Supabase email/password. `/spiel` und Quests brauchen Login; Lexikon-Artikel bleiben öffentlich.
+- **Profil:** `public.profiles` (Trigger `handle_new_user` bei Signup) inkl. XP/Sterne/Trophäen für die Rangliste.
+- **Spielstand:** `public.player_progress.state` (JSON, trusted-client Sync) – Levels, Missionen, Karten, Duelle.
+- **Lokal bleiben:** Lexikon-Cache (`de-content`), Mute, Warenkorb.
+- Schema snapshots: `supabase/migrations/`.
 
 Tests & Build:
 
@@ -62,8 +66,9 @@ npm run build                  # inkl. Prerender
 
 - `frontend/src/pages` – Landing, Learn (Feldzug), Season/Article/Quest, Missionen, Duell, Rangliste, Profil, Redaktion
 - `frontend/src/lib/game.js` – reine Spielregeln (Ränge, Sterne 70/85/100 %, Missionspool, Gegner, Karten, Abzeichen)
-- `frontend/src/lib/store.js` – Spieler-/Content-State in `localStorage` (`de-player-v2`, `de-content`, Version `18`)
-- `frontend/src/lib/auth.js` – kostenloses Konto (lokal; Supabase später)
+- `frontend/src/lib/store.js` – Spieler-State (lokal gecacht + Supabase Sync) und Lexikon-Cache (`de-content`)
+- `frontend/src/lib/auth.js` / `player-sync.js` – Supabase Auth + Progress/Rangliste
+- `supabase/migrations/` – Postgres schema (profiles, player_progress, leaderboard view)
 - `frontend/src/lib/seo.js` – Title/Description/JSON-LD Builder
 - `frontend/src/data` – Epochen-, Artikel- und Fragedaten
 - `frontend/src/data/articles` – SEO-Langartikel

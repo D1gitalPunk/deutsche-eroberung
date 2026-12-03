@@ -1,14 +1,11 @@
-import { createContext, useContext, useMemo, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { supabase } from "@/lib/supabase";
 
 /**
- * Local free-account auth for now.
- * Swap the storage helpers for Supabase Auth once DigitalOcean + Supabase are wired.
- * Session shape stays the same: { id, email, displayName, createdAt }.
- *
- * AUTH_BYPASS: skip signup/login locally until Supabase is connected.
- * Set to false before shipping real auth.
+ * Free-account auth via Supabase when env is configured.
+ * REACT_APP_AUTH_BYPASS=true keeps the old local-dev skip (do not use in production).
  */
-export const AUTH_BYPASS = true;
+export const AUTH_BYPASS = process.env.REACT_APP_AUTH_BYPASS === "true";
 
 const DEV_USER = {
   id: "local-dev",
@@ -17,84 +14,86 @@ const DEV_USER = {
   createdAt: "2026-01-01T00:00:00.000Z",
 };
 
-const ACCOUNTS_KEY = "de-accounts-v1";
-const SESSION_KEY = "de-session-v1";
 const Ctx = createContext(null);
 
-function readJson(key, fallback) {
-  try {
-    return JSON.parse(localStorage.getItem(key) || "") ?? fallback;
-  } catch {
-    return fallback;
-  }
-}
-
-function writeJson(key, value) {
-  localStorage.setItem(key, JSON.stringify(value));
-}
-
-async function hashPassword(password, salt) {
-  const data = new TextEncoder().encode(`${salt}:${password}`);
-  const digest = await crypto.subtle.digest("SHA-256", data);
-  return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
-}
-
-function normalizeEmail(email) {
-  return String(email || "").trim().toLowerCase();
-}
-
-function publicUser(account) {
-  if (!account) return null;
+function mapUser(authUser) {
+  if (!authUser) return null;
+  const metaName = authUser.user_metadata?.display_name;
   return {
-    id: account.id,
-    email: account.email,
-    displayName: account.displayName,
-    createdAt: account.createdAt,
+    id: authUser.id,
+    email: authUser.email || "",
+    displayName: String(metaName || "").trim() || (authUser.email || "").split("@")[0] || "Spieler",
+    createdAt: authUser.created_at || null,
   };
 }
 
-function readSessionUser() {
-  if (typeof window === "undefined") return null;
-  const session = readJson(SESSION_KEY, null);
-  if (!session?.id) return null;
-  const accounts = readJson(ACCOUNTS_KEY, []);
-  const account = accounts.find((a) => a.id === session.id);
-  return publicUser(account || session);
+function friendlyAuthError(error) {
+  const msg = String(error?.message || error || "Anmeldung fehlgeschlagen");
+  if (/invalid login credentials/i.test(msg)) return "E-Mail oder Passwort ist falsch.";
+  if (/user already registered/i.test(msg)) return "Für diese E-Mail gibt es schon ein Konto. Bitte anmelden.";
+  if (/email not confirmed/i.test(msg)) return "Bitte zuerst die E-Mail-Adresse bestätigen.";
+  if (/password/i.test(msg) && /at least|least|characters|kurz|short/i.test(msg))
+    return "Passwort mindestens 6 Zeichen.";
+  return msg;
 }
 
 export function AuthProvider({ children }) {
-  // Sync initial read avoids flashing the public shell for logged-in players.
-  const [user, setUser] = useState(() => (AUTH_BYPASS ? DEV_USER : readSessionUser()));
-  const [ready] = useState(true);
+  const [user, setUser] = useState(() => (AUTH_BYPASS ? DEV_USER : null));
+  const [ready, setReady] = useState(AUTH_BYPASS);
+
+  useEffect(() => {
+    if (AUTH_BYPASS || !supabase) {
+      setReady(true);
+      return undefined;
+    }
+
+    let alive = true;
+
+    supabase.auth.getSession().then(({ data, error }) => {
+      if (!alive) return;
+      if (error) console.warn("Supabase session:", error.message);
+      setUser(mapUser(data.session?.user));
+      setReady(true);
+    });
+
+    const { data } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (!alive) return;
+      setUser(mapUser(session?.user));
+      setReady(true);
+    });
+
+    return () => {
+      alive = false;
+      data.subscription.unsubscribe();
+    };
+  }, []);
 
   const signUp = async ({ email, password, displayName }) => {
     if (AUTH_BYPASS) {
       setUser(DEV_USER);
       return DEV_USER;
     }
-    const normalized = normalizeEmail(email);
+    if (!supabase) throw new Error("Supabase ist nicht konfiguriert. Bitte REACT_APP_SUPABASE_URL und ANON_KEY setzen.");
+
+    const normalized = String(email || "").trim().toLowerCase();
     if (!normalized || !normalized.includes("@")) throw new Error("Bitte eine gültige E-Mail angeben.");
     if (!password || password.length < 6) throw new Error("Passwort mindestens 6 Zeichen.");
     const name = String(displayName || "").trim() || normalized.split("@")[0];
 
-    const accounts = readJson(ACCOUNTS_KEY, []);
-    if (accounts.some((a) => a.email === normalized)) throw new Error("Für diese E-Mail gibt es schon ein Konto. Bitte anmelden.");
-
-    const salt = crypto.randomUUID();
-    const passwordHash = await hashPassword(password, salt);
-    const account = {
-      id: crypto.randomUUID(),
+    const { data, error } = await supabase.auth.signUp({
       email: normalized,
-      displayName: name,
-      salt,
-      passwordHash,
-      createdAt: new Date().toISOString(),
-    };
-    writeJson(ACCOUNTS_KEY, [...accounts, account]);
-    const session = publicUser(account);
-    writeJson(SESSION_KEY, session);
-    setUser(session);
-    return session;
+      password,
+      options: { data: { display_name: name } },
+    });
+    if (error) throw new Error(friendlyAuthError(error));
+
+    if (!data.session) {
+      throw new Error("Konto erstellt. Bitte E-Mail bestätigen, danach anmelden.");
+    }
+
+    const sessionUser = mapUser(data.user);
+    setUser(sessionUser);
+    return sessionUser;
   };
 
   const signIn = async ({ email, password }) => {
@@ -102,24 +101,26 @@ export function AuthProvider({ children }) {
       setUser(DEV_USER);
       return DEV_USER;
     }
-    const normalized = normalizeEmail(email);
-    const accounts = readJson(ACCOUNTS_KEY, []);
-    const account = accounts.find((a) => a.email === normalized);
-    if (!account) throw new Error("Konto nicht gefunden. Bitte zuerst kostenlos registrieren.");
-    const passwordHash = await hashPassword(password, account.salt);
-    if (passwordHash !== account.passwordHash) throw new Error("E-Mail oder Passwort ist falsch.");
-    const session = publicUser(account);
-    writeJson(SESSION_KEY, session);
-    setUser(session);
-    return session;
+    if (!supabase) throw new Error("Supabase ist nicht konfiguriert. Bitte REACT_APP_SUPABASE_URL und ANON_KEY setzen.");
+
+    const normalized = String(email || "").trim().toLowerCase();
+    const { data, error } = await supabase.auth.signInWithPassword({
+      email: normalized,
+      password,
+    });
+    if (error) throw new Error(friendlyAuthError(error));
+
+    const sessionUser = mapUser(data.user);
+    setUser(sessionUser);
+    return sessionUser;
   };
 
-  const signOut = () => {
+  const signOut = async () => {
     if (AUTH_BYPASS) {
       setUser(DEV_USER);
       return;
     }
-    localStorage.removeItem(SESSION_KEY);
+    if (supabase) await supabase.auth.signOut();
     setUser(null);
   };
 
