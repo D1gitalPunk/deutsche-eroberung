@@ -15,7 +15,7 @@ export const ARTICLE_EISZEITKUNST = {
       "Eiszeitkunst der Schwäbischen Alb erklärt: Venus vom Hohle Fels, Flöten, Löwenmensch, Vogelherd und UNESCO-Welterbe 2017 – quellenbasiert für Schule und Quiz.",
     image: "/articles/eiszeitkunst/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-03T14:58:00+02:00",
   },
   takeaways: [
     "In Höhlen der Schwäbischen Alb entstanden vor rund 40.000 Jahren Figuren und Flöten – die ältesten sicher datierten Kunstwerke der Menschheit.",
@@ -34,6 +34,16 @@ export const ARTICLE_EISZEITKUNST = {
     products: ["banner-poster", "lexikon-tote", "chronistin-tee", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1845642400101833%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/1845642400101833/",
+      width: 267,
+      height: 476,
+      title: "Die älteste Kunst der Menschheit",
+      caption: "90 Sekunden Einstieg: Venus, Flöten und die Eiszeitkunst der Schwäbischen Alb.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/eiszeitkunst/hero.svg",

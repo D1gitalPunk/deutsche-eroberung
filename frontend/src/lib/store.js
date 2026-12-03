@@ -14,7 +14,7 @@ import { today, dayDiff, rankIndex, missionsFor, levelsFor, passed, rollReward, 
 
 const Ctx = createContext(null);
 // Bump whenever shipped lexicon/SEO article data changes — localStorage otherwise keeps stale articles.
-const CONTENT_VERSION = "42";
+const CONTENT_VERSION = "43";
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 
 function isRichArticle(art, minBlocks = 20) {
@@ -24,7 +24,7 @@ function isRichArticle(art, minBlocks = 20) {
 /** Shipped SEO lexicon articles that must exist as rich blocks in cache. */
 const RICH_SEO_GUARDS = [
   { id: "neandertaler", minBlocks: 20, requireBlockTypes: ["video"] },
-  { id: "eiszeitkunst", minBlocks: 50 },
+  { id: "eiszeitkunst", minBlocks: 50, requireBlockTypes: ["video"] },
   { id: "bandkeramik", minBlocks: 50 },
   { id: "nebra", minBlocks: 55 },
   { id: "kelten", minBlocks: 55 },
