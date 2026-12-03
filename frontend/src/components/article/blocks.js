@@ -1,12 +1,88 @@
 import { Inline } from "@/components/article/inline";
 import { PromoCard } from "@/components/article/promo";
 
-export function ArticleBlocks({ blocks, promoProducts, basePath }) {
+function facebookWatchUrl(block) {
+  if (block?.href) return block.href;
+  try {
+    const embed = new URL(block.src);
+    const target = embed.searchParams.get("href");
+    return target || null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Portrait reel as a designed feature band (not a lonely tower in the text column).
+ * md+: copy left + player right. Mobile: short pitch, then centered player.
+ */
+export function ArticleVideo({ block }) {
+  if (!block?.src) return null;
+  const width = block.width || 267;
+  const height = block.height || 476;
+  const watchUrl = facebookWatchUrl(block);
+
+  return (
+    <aside
+      data-testid="article-video"
+      className="my-8 overflow-hidden rounded-xl border-2 border-[#B89B6A] bg-[#1A110A] text-[#F6ECD2]"
+    >
+      <div className="grid md:grid-cols-[1fr_minmax(200px,240px)] md:items-stretch">
+        <div className="flex flex-col justify-center gap-3 px-5 py-6 sm:px-7 sm:py-8">
+          <p className="text-[10px] font-extrabold uppercase tracking-[0.22em] text-[#C9A45C]">Kurzvideo</p>
+          <p className="font-display font-extrabold text-2xl sm:text-[1.65rem] leading-tight text-[#FBF6E8]">
+            {block.title || "Zum Einstieg ansehen"}
+          </p>
+          <p className="text-sm sm:text-[15px] font-semibold leading-relaxed text-[#D4C4A0]">
+            {block.caption || "Ein kurzer Einstieg in den Artikel — danach geht’s weiter mit den Fakten."}
+          </p>
+          {watchUrl && (
+            <a
+              href={watchUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-1 inline-flex w-fit items-center gap-2 text-sm font-extrabold text-[#E8C56A] hover:underline underline-offset-2"
+            >
+              Auf Facebook öffnen →
+            </a>
+          )}
+          {block.credit && (
+            <p className="text-xs font-semibold text-[#8F7C62]">{block.credit}</p>
+          )}
+        </div>
+
+        <div className="flex justify-center md:justify-end bg-[#120C08] px-4 pb-5 pt-1 md:p-0">
+          <div
+            className="w-full max-w-[240px] overflow-hidden rounded-lg md:rounded-none md:max-w-none"
+            style={{ aspectRatio: `${width} / ${height}` }}
+          >
+            <iframe
+              src={block.src}
+              title={block.title || "Video"}
+              width={width}
+              height={height}
+              className="h-full w-full border-0"
+              style={{ border: "none", overflow: "hidden" }}
+              scrolling="no"
+              frameBorder="0"
+              allowFullScreen
+              allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </aside>
+  );
+}
+
+export function ArticleBlocks({ blocks, promoProducts, basePath, skipVideo = false }) {
   if (!blocks?.length) return null;
   let h2Index = 0;
   const nodes = [];
 
   blocks.forEach((block, i) => {
+    if (skipVideo && block.type === "video") return;
     if (block.type === "h2") {
       h2Index += 1;
       nodes.push(
@@ -117,6 +193,11 @@ export function ArticleBlocks({ blocks, promoProducts, basePath }) {
           )}
         </figure>,
       );
+      return;
+    }
+
+    if (block.type === "video") {
+      nodes.push(<ArticleVideo key={i} block={block} />);
       return;
     }
 

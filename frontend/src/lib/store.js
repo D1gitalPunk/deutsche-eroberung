@@ -6,7 +6,7 @@ import { today, dayDiff, rankIndex, missionsFor, levelsFor, passed, rollReward, 
 
 const Ctx = createContext(null);
 // Bump whenever shipped lexicon/SEO article data changes — localStorage otherwise keeps stale articles.
-const CONTENT_VERSION = "35";
+const CONTENT_VERSION = "42";
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 
 function isRichArticle(art, minBlocks = 20) {
@@ -15,7 +15,7 @@ function isRichArticle(art, minBlocks = 20) {
 
 /** Shipped SEO lexicon articles that must exist as rich blocks in cache. */
 const RICH_SEO_GUARDS = [
-  { id: "neandertaler", minBlocks: 20 },
+  { id: "neandertaler", minBlocks: 20, requireBlockTypes: ["video"] },
   { id: "eiszeitkunst", minBlocks: 50 },
   { id: "bandkeramik", minBlocks: 50 },
   { id: "nebra", minBlocks: 55 },
@@ -45,26 +45,58 @@ function findCachedArticle(eras, id) {
   return null;
 }
 
+function hasRequiredBlocks(art, requireBlockTypes = []) {
+  if (!requireBlockTypes.length) return true;
+  const types = new Set((art?.blocks || []).map((b) => b.type));
+  return requireBlockTypes.every((t) => types.has(t));
+}
+
+function figureSrcs(art) {
+  return (art?.blocks || []).filter((b) => b.type === "figure" && b.src).map((b) => b.src);
+}
+
+function hasStaleFigureAssets(eras) {
+  // Deleted SVG placeholders or swapped media must bust cache even when block counts match.
+  for (const era of eras || []) {
+    for (const art of era.articles || []) {
+      for (const src of figureSrcs(art)) {
+        if (String(src).endsWith(".svg")) return true;
+      }
+    }
+  }
+  return RICH_SEO_GUARDS.some(({ id }) => {
+    const cached = findCachedArticle(eras, id);
+    const shipped = findCachedArticle(ERAS, id);
+    if (!cached || !shipped) return false;
+    const a = figureSrcs(cached).join("|");
+    const b = figureSrcs(shipped).join("|");
+    return a !== b;
+  });
+}
+
 function hasStaleSeoArticles(eras) {
-  return RICH_SEO_GUARDS.some(({ id, minBlocks }) =>
-    !isRichArticle(findCachedArticle(eras, id), minBlocks));
+  if (hasStaleFigureAssets(eras)) return true;
+  return RICH_SEO_GUARDS.some(({ id, minBlocks, requireBlockTypes }) => {
+    const art = findCachedArticle(eras, id);
+    return !isRichArticle(art, minBlocks) || !hasRequiredBlocks(art, requireBlockTypes);
+  });
+}
+
+function seedEras() {
+  try {
+    localStorage.setItem("de-content", JSON.stringify(ERAS));
+    localStorage.setItem("de-content-v", CONTENT_VERSION);
+  } catch { /* ignore quota / private mode */ }
+  return ERAS;
 }
 
 function loadEras() {
   try {
     const cachedVersion = localStorage.getItem("de-content-v");
-    if (cachedVersion !== CONTENT_VERSION) {
-      localStorage.setItem("de-content", JSON.stringify(ERAS));
-      localStorage.setItem("de-content-v", CONTENT_VERSION);
-      return ERAS;
-    }
+    if (cachedVersion !== CONTENT_VERSION) return seedEras();
     const cached = JSON.parse(localStorage.getItem("de-content") || "null");
-    if (!Array.isArray(cached) || !cached.length) return ERAS;
-    if (hasStaleSeoArticles(cached)) {
-      localStorage.setItem("de-content", JSON.stringify(ERAS));
-      localStorage.setItem("de-content-v", CONTENT_VERSION);
-      return ERAS;
-    }
+    if (!Array.isArray(cached) || !cached.length) return seedEras();
+    if (hasStaleSeoArticles(cached)) return seedEras();
     return cached;
   } catch {
     return ERAS;
@@ -120,14 +152,18 @@ export const StoreProvider = ({ children }) => {
   const ref = useRef(player);
   useEffect(() => localStorage.setItem("de-player-v2", JSON.stringify(player)), [player]);
   useEffect(() => {
-    localStorage.setItem("de-content", JSON.stringify(eras));
-    localStorage.setItem("de-content-v", CONTENT_VERSION);
+    // Never stamp a new CONTENT_VERSION onto a stale in-memory snapshot (HMR race).
+    if (hasStaleSeoArticles(eras)) return;
+    try {
+      localStorage.setItem("de-content", JSON.stringify(eras));
+      localStorage.setItem("de-content-v", CONTENT_VERSION);
+    } catch { /* ignore */ }
   }, [eras]);
 
   // Hot reload / tab already open: force fresh ERAS when version or rich articles are missing.
   useEffect(() => {
     if (localStorage.getItem("de-content-v") !== CONTENT_VERSION || hasStaleSeoArticles(eras))
-      setEras(ERAS);
+      setEras(seedEras());
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const apply = (fn) => {

@@ -13,9 +13,9 @@ export const ARTICLE_NEANDERTALER = {
     title: "Neandertaler: Steckbrief, Lebensweise & Aussterben | Deutsche Eroberung",
     description:
       "Wer waren die Neandertaler? Steckbrief, Fundort Neandertal 1856, Unterschied zu Homo sapiens, Aussterben und Neandertaler-Gene – quellenbasiert erklärt.",
-    image: "/articles/neandertaler/hero.svg",
+    image: "/articles/neandertaler/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-03T14:05:00+02:00",
   },
   takeaways: [
     "Neandertaler (Homo neanderthalensis) lebten rund 400.000 bis etwa 40.000 Jahre vor heute in Europa und Westasien.",
@@ -35,17 +35,27 @@ export const ARTICLE_NEANDERTALER = {
   },
   blocks: [
     {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1159538533142597%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/1159538533142597/",
+      width: 267,
+      height: 476,
+      title: "Einer von ihnen steckt in dir",
+      caption: "90 Sekunden Einstieg: Wer die Neandertaler waren — und warum ihre Gene in vielen von uns weiterleben.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
+    {
       type: "figure",
-      src: "/articles/neandertaler/hero.svg",
-      alt: "Illustration eines Neandertalers in einer steinzeitlichen Landschaft mit Speer",
+      src: "/articles/neandertaler/hero.jpg",
+      alt: "Neandertaler-Jäger in einer eiszeitlichen Tallandschaft mit Mammut in der Ferne",
       width: 1200,
       height: 675,
-      caption: "Illustration: Neandertaler als Jäger in einer mitteleuropäischen Eiszeitlandschaft.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "Eiszeitlandschaft: Ein Neandertaler auf der Jagd — Mammut und Kälte prägen die Lebenswelt.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Im Sommer **1856** stießen Steinbrucharbeiter im Neandertal bei Mettmann auf Knochen in einer kleinen Höhle. Was sie für die Überreste eines „kranken“ Menschen oder gar eines Höhlenbären hielten, wurde bald zum Typusfund einer ganzen Menschenform: dem **Neandertaler**. Seither steht der Name für mehr als ein Skelett – für eine Art, die über hunderttausende Jahre Europa und Teile Westasiens besiedelte, bevor sie vor etwa 40.000 Jahren aus der archäologischen Überlieferung verschwindet.",
+      text: "Im Sommer **1856** stießen Steinbrucharbeiter im Neandertal bei Mettmann auf Knochen in einer kleinen Höhle. Steinbruchbesitzer Wilhelm Beckershoff hielt sie für **Höhlenbärenknochen**; die Deutung als krankhaft veränderter Mensch kam später von Gelehrten (u. a. Virchow). Bald wurde der Fund zum Typusfund einer ganzen Menschenform: dem **Neandertaler**. Seither steht der Name für mehr als ein Skelett – für eine Art, die über hunderttausende Jahre Europa und Teile Westasiens besiedelte, bevor sie vor etwa 40.000 Jahren aus der archäologischen Überlieferung verschwindet.",
     },
     {
       type: "p",
@@ -78,14 +88,14 @@ export const ARTICLE_NEANDERTALER = {
       type: "p",
       text: "Die Datierungen schwanken je nach Fundort und Methode. „Klassische“ Neandertaler des Jungpleistozäns sind am besten belegt; frühere Populationen mit neandertalerartigen Merkmalen reichen weiter zurück. Für den Schul- und Quizkontext reicht der Rahmen **rund 400.000 bis etwa 40.000 Jahre vor heute** – mit dem Hinweis, dass die Forschung Detailgrenzen weiter verschiebt.",
     },
-    { type: "h2", id: "vorlaeufer", text: "Vor dem Neandertaler: Mauer und Schöningen" },
+    { type: "h2", id: "vorlaeufer", text: "Mauer und Schöningen: Frühe Stationen Mitteleuropas" },
     {
       type: "p",
       text: "Lange bevor der Neandertaler seinen Namen bekam, lebten in Mitteleuropa frühe Menschenformen. Der **Unterkiefer von Mauer** bei Heidelberg – Typusexemplar von Homo heidelbergensis – ist rund **600.000 Jahre** alt und zählt zu den ältesten Menschenfunden Europas. Er zeigt: Die Region war schon im Mittelpleistozän besiedelt. Ob Homo heidelbergensis direkt zu Neandertalern „führt“, ist eine Forschungsfrage – als frühe Station der europäischen Menschheitsgeschichte bleibt Mauer unverzichtbar.",
     },
     {
       type: "p",
-      text: "Die **Schöninger Speere** aus Niedersachsen (rund 300.000 Jahre alt) gelten als die ältesten vollständig erhaltenen Jagdwaffen der Welt. Sie belegen planvolle Großwildjagd – ein Können, das später auch Neandertaler auszeichnete. Zwischen diesen frühen Funden und den klassischen Neandertalern liegt eine lange Entwicklung aus Klimawechseln, Wanderungen und kulturellen Innovationen, die Archäologie und Paläogenetik weiterhin erforschen.",
+      text: "Die **Schöninger Speere** aus Niedersachsen (ca. **300.000–200.000** Jahre alt, Datierung umstritten) gelten als die ältesten vollständig erhaltenen Jagdwaffen der Welt. Sie belegen planvolle Großwildjagd im Mittelpaläolithikum – also im Zeitraum der Neandertaler-Linie, nicht erst „danach“. Zwischen dem klar vorneandertalerischen Fund von Mauer und den klassischen Neandertalern liegt eine lange Entwicklung aus Klimawechseln, Wanderungen und kulturellen Innovationen, die Archäologie und Paläogenetik weiterhin erforschen.",
     },
     {
       type: "p",
@@ -94,12 +104,12 @@ export const ARTICLE_NEANDERTALER = {
     { type: "h2", id: "fund-1856", text: "Der Fund von 1856: Warum „Neandertaler“?" },
     {
       type: "figure",
-      src: "/articles/neandertaler/fund.svg",
-      alt: "Illustration des Steinbruchs im Neandertal um 1856",
+      src: "/articles/neandertaler/fund.jpg",
+      alt: "Steinbrucharbeiter 1856 am Höhleneingang im Neandertal mit Fossilfund",
       width: 1200,
       height: 675,
-      caption: "Illustration: Steinbrucharbeiter und der namengebende Fundort im Neandertal.",
-      credit: "Eigenes Spielmaterial · stilisiert, keine historische Aufnahme",
+      caption: "1856: Im Steinbruch am Neandertal kommen die namengebenden Knochen zum Vorschein.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
@@ -107,7 +117,7 @@ export const ARTICLE_NEANDERTALER = {
     },
     {
       type: "callout",
-      text: "Der Originalfund von 1856 lag lange verschollen. Erst 1997/2000 konnten Forscher Fragmente und Sedimente aus dem ehemaligen Steinbruchgelände bergen – heute im LVR-LandesMuseum Bonn und im Neanderthal Museum zu sehen.",
+      text: "Das Originalskelett von 1856 (Neandertal 1) lag nie verschollen: Seit **1877** liegt es im heutigen **LVR-LandesMuseum Bonn**. Verloren ging die genaue **Lage der Fundstelle**. 1997 und 2000 fanden Schmitz und Thissen die Höhlensedimente wieder und bargen weitere Fragmente – darunter Stücke, die an das Skelett von 1856 passen, sowie Reste eines zweiten Individuums.",
     },
     {
       type: "p",
@@ -137,17 +147,17 @@ export const ARTICLE_NEANDERTALER = {
     },
     {
       type: "p",
-      text: "Jagd war nicht nur Nahrungsbeschaffung, sondern Organisation: Wer treibt, wer stellt, wer zerlegt, wer trägt. Solche Arbeitsteilung lässt sich nicht direkt aus jedem Knochen ablesen, aber Lagerplätze mit Zerlegungsspuren und Werkzeugkonzentrationen sprechen für eingespielte Abläufe. In Mitteleuropa gehören Fundkomplexe wie in Schöningen (für frühere Perioden) und spätere Neandertaler-Stationen in diesen größeren Kontext der Großwildjagd.",
+      text: "Jagd war nicht nur Nahrungsbeschaffung, sondern Organisation: Wer treibt, wer stellt, wer zerlegt, wer trägt. Solche Arbeitsteilung lässt sich nicht direkt aus jedem Knochen ablesen, aber Lagerplätze mit Zerlegungsspuren und Werkzeugkonzentrationen sprechen für eingespielte Abläufe. In Mitteleuropa gehören Fundkomplexe wie in Schöningen und andere mittelpaläolithische Stationen in diesen größeren Kontext der Großwildjagd.",
     },
     { type: "h3", text: "Werkzeuge und Technik" },
     {
       type: "figure",
-      src: "/articles/neandertaler/tools.svg",
-      alt: "Illustration stilisierter Moustérien-Steinwerkzeuge",
+      src: "/articles/neandertaler/tools.jpg",
+      alt: "Moustérien-Steinwerkzeuge und Knochenfragment auf einer Werkbank",
       width: 1200,
       height: 675,
-      caption: "Illustration: Faustkeile, Abschläge und eine Speerspitze im Stil der Moustérien-Technik.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      caption: "Moustérien-Technik: Schaber, Spitzen und Abschläge aus Feuerstein.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -167,6 +177,15 @@ export const ARTICLE_NEANDERTALER = {
       text: "In Mitteleuropa führen jüngere Funde der [Eiszeitkunst der Schwäbischen Alb](/spiel/epoche/epoche-00/artikel/eiszeitkunst) vor allem auf anatomisch moderne Menschen zurück – ein wichtiger Kontrast zur Neandertaler-Zeit, der im Lexikon als Vertiefung folgt. Kunst und Symbolik sind kein „Intelligenztest“ zwischen Arten, sondern ein Feld, in dem Überlieferung, Zufall und Deutung stark mitspielen.",
     },
     { type: "h2", id: "vergleich", text: "Neandertaler und Homo sapiens im Vergleich" },
+    {
+      type: "figure",
+      src: "/articles/neandertaler/portrait.jpg",
+      alt: "Rekonstruktionsporträt eines Neandertalers mit Überaugenwülsten und Fellumhang",
+      width: 1200,
+      height: 675,
+      caption: "Gesicht und Körperbau: Überaugenwülste, breite Nase, kräftiger Rumpf — Merkmale einer eigenen Menschenform.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "table",
       caption: "Zwei Menschenformen – Gemeinsamkeiten und Unterschiede",
@@ -195,7 +214,7 @@ export const ARTICLE_NEANDERTALER = {
     },
     {
       type: "p",
-      text: "**Klima und Umwelt:** Rasche Klimaschwankungen am Ende der letzten Eiszeit veränderten Lebensräume und Beutetiere. Kleine, isolierte Gruppen waren anfällig. Wer auf bestimmte Jagdstrategien und Landschaften spezialisiert war, geriet unter Druck, wenn Steppe zu Wald wurde – oder umgekehrt. Klima allein „tötet“ selten eine Art; es verändert die Spielregeln, unter denen Gruppen bestehen oder scheitern.",
+      text: "**Klima und Umwelt:** Rasche Klimaschwankungen **während der letzten Kaltzeit** (besonders in den letzten ~100.000 Jahren, u. a. MIS 3) veränderten Lebensräume und Beutetiere – nicht erst am Ende der Eiszeit vor ~11.700 Jahren. Die Neandertaler verschwanden mitten in dieser Kaltzeit (~41.000–39.000 J. v. h.). Kleine, isolierte Gruppen waren anfällig. Wer auf bestimmte Jagdstrategien und Landschaften spezialisiert war, geriet unter Druck, wenn Steppe zu Wald wurde – oder umgekehrt. Klima allein „tötet“ selten eine Art; es verändert die Spielregeln, unter denen Gruppen bestehen oder scheitern.",
     },
     {
       type: "p",
@@ -212,7 +231,7 @@ export const ARTICLE_NEANDERTALER = {
     { type: "h2", id: "gene", text: "Was von ihnen bleibt: unsere Gene" },
     {
       type: "p",
-      text: "Seit der Entschlüsselung des Neandertaler-Genoms (Max-Planck-Institut für evolutionäre Anthropologie, Leipzig) wissen wir: Menschen mit Wurzeln außerhalb Afrikas tragen typischerweise etwa **1–2 %** Neandertaler-DNA. Manche Varianten beeinflussen Immunsystem, Haut oder Stoffwechsel – mit Vor- und Nachteilen. Die Zahlen sind Durchschnitte; Individuen und Regionen unterscheiden sich. Menschen mit ausschließlich tiefer afrikanischer Herkunft tragen in der Regel wenig bis keine klassische Neandertaler-DNA – ein Hinweis auf die Ausbreitungsgeschichte von Homo sapiens.",
+      text: "Seit der Entschlüsselung des Neandertaler-Genoms (Max-Planck-Institut für evolutionäre Anthropologie, Leipzig) wissen wir: Menschen mit Wurzeln außerhalb Afrikas tragen typischerweise etwa **1–2 %** Neandertaler-DNA. Manche Varianten beeinflussen Immunsystem, Haut oder Stoffwechsel – mit Vor- und Nachteilen. Die Zahlen sind Durchschnitte; Individuen und Regionen unterscheiden sich. Menschen mit ausschließlich tiefer afrikanischer Herkunft tragen in der Regel **deutlich weniger** klassische Neandertaler-DNA (aber nicht zwingend keine) – ein Hinweis auf die Ausbreitungsgeschichte von Homo sapiens.",
     },
     {
       type: "p",
@@ -225,7 +244,7 @@ export const ARTICLE_NEANDERTALER = {
     { type: "h2", id: "museen", text: "Wo man Neandertaler heute erleben kann" },
     {
       type: "p",
-      text: "Wer Funde und Rekonstruktionen sehen will, findet starke Anlaufstellen in Deutschland: das **Neanderthal Museum** in Mettmann am Fundort, das **LVR-LandesMuseum Bonn** mit Originalfunden, sowie Spezialmuseen und Parks zu Eiszeit und Altsteinzeit. In Niedersachsen erzählt Schöningen die Geschichte der frühen Jagdwaffen – ein Vorspiel zur Neandertaler-Welt. Solche Orte verbinden Landschaft, Original und Vermittlung – besser als jedes Klischeebild.",
+      text: "Wer Funde und Rekonstruktionen sehen will, findet starke Anlaufstellen in Deutschland: das **Neanderthal Museum** in Mettmann am Fundort, das **LVR-LandesMuseum Bonn** mit den Originalfunden von 1856, sowie Spezialmuseen und Parks zu Eiszeit und Altsteinzeit. In Niedersachsen zeigt Schöningen frühe Holzjagdwaffen im Kontext des Mittelpaläolithikums. Solche Orte verbinden Landschaft, Original und Vermittlung – besser als jedes Klischeebild.",
     },
     {
       type: "p",
@@ -236,7 +255,7 @@ export const ARTICLE_NEANDERTALER = {
       type: "timeline",
       items: [
         { year: "ca. 600.000 v. h.", text: "Unterkiefer von Mauer (Homo heidelbergensis) – frühe Menschen in Mitteleuropa." },
-        { year: "ca. 300.000 v. h.", text: "Schöninger Speere – älteste erhaltene Jagdwaffen." },
+        { year: "ca. 300.000–200.000 v. h.", text: "Schöninger Speere – älteste vollständig erhaltene Jagdwaffen (Datierung umstritten)." },
         { year: "ca. 400.000–40.000 v. h.", text: "Neandertaler in Europa und Westasien." },
         { year: "1856", text: "Namengebender Fund im Neandertal bei Mettmann." },
         { year: "ca. 40.000 v. h.", text: "Letzte Neandertaler-Spuren; Homo sapiens dominiert Europa." },
@@ -284,20 +303,24 @@ export const ARTICLE_NEANDERTALER = {
     },
     {
       q: "Was sind die Schöninger Speere?",
-      a: "Hölzerne Jagdwaffen aus Niedersachsen, rund 300.000 Jahre alt – die ältesten vollständig erhaltenen Speere der Welt. Sie gehören in die Vorgeschichte der Neandertaler-Zeit in Mitteleuropa.",
+      a: "Hölzerne Jagdwaffen aus Niedersachsen, ca. 300.000–200.000 Jahre alt (Datierung umstritten) – die ältesten vollständig erhaltenen Speere der Welt. Sie gehören in den mittelpaläolithischen Kontext der Neandertaler-Zeit in Mitteleuropa.",
     },
   ],
   sources: [
     "Neanderthal Museum Mettmann: Dauerausstellung und Fundgeschichte",
     "LVR-LandesMuseum Bonn: Originalfunde aus dem Neandertal",
-    "Max-Planck-Institut für evolutionäre Anthropologie: Neandertaler-Genom (Green et al., Science 2010; Folgearbeiten)",
+    "Green, R. E. et al.: A Draft Sequence of the Neandertal Genome (Science, 2010)",
+    "Prüfer, K. et al.: The complete genome sequence of a Neanderthal from the Altai Mountains (Nature, 2014)",
+    "Higham, T. et al.: The timing and spatiotemporal patterning of Neanderthal disappearance (Nature, 2014)",
+    "Wagner, G. A. et al.: Radiometric dating of the type-site for Homo heidelbergensis at Mauer, Germany (PNAS, 2010)",
+    "Hutson, J. M. et al.: Schöningen spears and Middle Palaeolithic hunting (Forschungsüberblick / 2025)",
     "Schöningen-Forschung / Niedersächsisches Landesamt für Denkmalpflege: Speere und Jagdlager",
-    "Stringer, C.: The Origin of Our Species (dt. Ausgaben / Überblicksliteratur)",
+    "Stringer, C.: The Origin of Our Species (Penguin, 2012)",
     "Roebroeks, W. / Soressi, M.: Forschungsüberblicke zu Neandertaler-Verhalten und Demografie",
   ],
   questions: [
     q("Wo wurde der namensgebende Neandertaler gefunden?", ["Bei Heidelberg", "Bei Düsseldorf", "Bei Ulm", "Bei Halle"], 1, "1856 im Neandertal bei Mettmann, nahe Düsseldorf."),
-    q("Wann lebten Neandertaler ungefähr?", ["nur vor 10.000 Jahren", "ca. 400.000–40.000 Jahre vor heute", "erst ab Christi Geburt", "nur in der Jungsteinzeit"], 1, "Großer Rahmen der klassischen Neandertaler-Zeit."),
+    q("Wann lebten Neandertaler ungefähr?", ["nur vor 10.000 Jahren", "ca. 400.000–40.000 Jahre vor heute", "erst ab Christi Geburt", "nur in der Jungsteinzeit"], 1, "Gesamtrahmen der Neandertaler-Linie; die „klassischen“ Neandertaler liegen eher bei ca. 130.000–40.000 Jahren."),
     q("Welcher Fund bei Heidelberg gehört zu den ältesten Menschenfunden Europas?", ["Der Unterkiefer von Mauer", "Der Ötzi", "Die Venus vom Hohle Fels", "Das Talheimer Grab"], 0, "Typusexemplar von Homo heidelbergensis, rund 600.000 Jahre alt."),
     q("Was sind die Schöninger Speere?", ["Römische Waffen", "Uralte hölzerne Jagdwaffen", "Keltische Lanzen", "Mittelalterliche Turnierlanzen"], 1, "Älteste vollständig erhaltene Jagdwaffen der Welt."),
     q("Welche Werkzeugkultur wird eng mit Neandertalern verbunden?", ["Linearbandkeramik", "Moustérien", "Latène", "Hallstatt"], 1, "Abschläge, Schaber und Spitzen aus Feuerstein."),
@@ -308,6 +331,6 @@ export const ARTICLE_NEANDERTALER = {
   // Fallback for admin editor / legacy renderers
   body: [
     "Der Unterkiefer von Mauer bei Heidelberg (Homo heidelbergensis) ist rund 600.000 Jahre alt und gehört zu den ältesten Menschenfunden Europas. Die Schöninger Speere aus Niedersachsen zählen zu den ältesten vollständig erhaltenen Jagdwaffen der Welt.",
-    "1856 entdeckten Arbeiter im Neandertal bei Düsseldorf Knochen, die dem Neandertaler seinen Namen gaben. Er lebte über 200.000 Jahre in Europa, bevor er vor etwa 40.000 Jahren verschwand. Viele Menschen tragen heute 1–2 % Neandertaler-DNA.",
+    "1856 entdeckten Arbeiter im Neandertal bei Mettmann (östlich von Düsseldorf) Knochen, die dem Neandertaler seinen Namen gaben. Er lebte rund 400.000 bis etwa 40.000 Jahre vor heute in Europa und Westasien. Viele Menschen außerhalb Afrikas tragen heute 1–2 % Neandertaler-DNA.",
   ],
 };

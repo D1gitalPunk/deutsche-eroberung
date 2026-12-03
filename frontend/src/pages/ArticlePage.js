@@ -11,7 +11,7 @@ import { resolvePromoProducts, shopBasePath } from "@/lib/promo";
 import { ArticleHeader } from "@/components/article/article-header";
 import { Takeaways } from "@/components/article/takeaways";
 import { Glossary } from "@/components/article/glossary";
-import { ArticleBlocks } from "@/components/article/blocks";
+import { ArticleBlocks, ArticleVideo } from "@/components/article/blocks";
 import { ArticleFaq } from "@/components/article/faq";
 import { ArticleSources } from "@/components/article/sources";
 import { FurtherReading } from "@/components/article/further-reading";
@@ -38,6 +38,7 @@ export default function ArticlePage() {
     || era.quests.find((x) => !x.article && x.status === "aktiv" && x.questions.length && (!episode || x.episode === episode.id));
   const seo = buildArticleSeo(era, art);
   const isRich = Boolean(art.blocks?.length);
+  const featuredVideo = art.blocks?.find((b) => b.type === "video") || null;
   const products = resolvePromoProducts(art.promo, { count: 4 });
   const basePath = shopBasePath(isAuthenticated);
   const questHref = isAuthenticated
@@ -70,8 +71,9 @@ export default function ArticlePage() {
               />
               <PromoStrip product={products[0]} basePath={basePath} />
               <Takeaways items={art.takeaways} />
+              {featuredVideo && <ArticleVideo block={featuredVideo} />}
               <Glossary items={art.glossary} />
-              <ArticleBlocks blocks={art.blocks} promoProducts={products} basePath={basePath} />
+              <ArticleBlocks blocks={art.blocks} promoProducts={products} basePath={basePath} skipVideo />
               <PromoRow products={products.slice(1)} basePath={basePath} />
               {quest && (
                 <Link
