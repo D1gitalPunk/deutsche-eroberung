@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Untergang der Burgunder 436">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A4A58"/>
+      <stop offset="100%" stop-color="#8A6A50"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <path d="M0 450 C300 420 600 480 900 440 C1050 420 1150 460 1200 450 L1200 675 L0 675 Z" fill="#2F4030"/>
+  <circle cx="400" cy="400" r="16" fill="#6B5238"/>
+  <circle cx="500" cy="420" r="14" fill="#5A4632"/>
+  <circle cx="600" cy="390" r="15" fill="#6B5238"/>
+  <circle cx="750" cy="410" r="14" fill="#8A2F2F"/>
+  <circle cx="850" cy="395" r="13" fill="#8A2F2F"/>
+  <text x="480" y="220" fill="#F0DCA0" font-family="Georgia, serif" font-size="42" font-weight="700">436</text>
+  <text x="420" y="270" fill="#E8DCC0" font-family="Georgia, serif" font-size="20">Untergang am Mittelrhein</text>
+  <rect x="40" y="40" width="280" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Jahr 436</text>
+</svg>

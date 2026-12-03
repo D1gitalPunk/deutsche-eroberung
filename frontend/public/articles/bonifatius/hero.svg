@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Bonifatius mission in Hessen and Thuringia">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A6A58"/>
+      <stop offset="100%" stop-color="#C4B08A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <path d="M0 460 C300 430 600 500 900 460 C1050 440 1150 480 1200 470 L1200 675 L0 675 Z" fill="#3F5A38"/>
+  <path d="M280 480 L340 220 L400 480 Z" fill="#2F4030"/>
+  <path d="M520 490 L590 180 L660 490 Z" fill="#334433"/>
+  <path d="M760 485 L820 240 L880 485 Z" fill="#2F4030"/>
+  <circle cx="600" cy="420" r="22" fill="#E8DCC0"/>
+  <rect x="585" y="440" width="30" height="70" fill="#6B5238"/>
+  <text x="420" y="120" fill="#F0DCA0" font-family="Georgia, serif" font-size="34" font-weight="700">Bonifatius</text>
+  <rect x="40" y="40" width="300" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Mission</text>
+</svg>

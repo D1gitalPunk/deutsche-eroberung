@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Limes als UNESCO-Welterbe">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A6A80"/>
+      <stop offset="100%" stop-color="#B8A888"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky2)"/>
+  <path d="M0 420 C250 380 500 450 750 410 C950 380 1100 430 1200 415 L1200 675 L0 675 Z" fill="#5A7048"/>
+  <rect x="180" y="360" width="840" height="14" fill="#6B5A45"/>
+  <rect x="250" y="300" width="50" height="80" fill="#8A7A68"/>
+  <rect x="450" y="290" width="50" height="90" fill="#8A7A68"/>
+  <rect x="650" y="305" width="50" height="75" fill="#8A7A68"/>
+  <rect x="850" y="295" width="50" height="85" fill="#8A7A68"/>
+  <circle cx="600" cy="200" r="55" fill="#C9A45C" opacity=".9"/>
+  <text x="560" y="210" fill="#2A1E14" font-family="Georgia, serif" font-size="22" font-weight="700">2005</text>
+  <rect x="40" y="40" width="340" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - UNESCO Limes</text>
+</svg>

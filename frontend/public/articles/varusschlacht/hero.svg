@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Hinterhalt im Teutoburger Wald">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A4A58"/>
+      <stop offset="100%" stop-color="#7A6A50"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <path d="M0 420 C200 390 400 450 600 410 C800 370 1000 430 1200 400 L1200 675 L0 675 Z" fill="#2F4030"/>
+  <path d="M80 500 L110 280 L140 500 Z" fill="#1E2E1E"/>
+  <path d="M180 510 L220 240 L260 510 Z" fill="#243424"/>
+  <path d="M300 505 L340 260 L380 505 Z" fill="#1E2E1E"/>
+  <path d="M900 515 L940 250 L980 515 Z" fill="#243424"/>
+  <path d="M1020 500 L1055 290 L1090 500 Z" fill="#1E2E1E"/>
+  <rect x="480" y="400" width="28" height="90" fill="#C9C4B8"/>
+  <rect x="540" y="410" width="28" height="80" fill="#C9C4B8"/>
+  <rect x="600" y="395" width="28" height="95" fill="#C9C4B8"/>
+  <circle cx="494" cy="390" r="12" fill="#8A2F2F"/>
+  <circle cx="554" cy="400" r="12" fill="#8A2F2F"/>
+  <circle cx="614" cy="385" r="12" fill="#8A2F2F"/>
+  <circle cx="700" cy="450" r="14" fill="#5A4632"/>
+  <circle cx="760" cy="440" r="13" fill="#6B5238"/>
+  <rect x="40" y="40" width="320" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Varusschlacht</text>
+</svg>

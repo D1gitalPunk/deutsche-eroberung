@@ -1,0 +1,11 @@
+{
+  "name": "deutsche-eroberung-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend start",
+    "start": "npm --prefix frontend start",
+    "build": "npm --prefix frontend run build",
+    "test": "npm --prefix frontend test -- --watchAll=false",
+    "install:frontend": "npm --prefix frontend install"
+  }
+}

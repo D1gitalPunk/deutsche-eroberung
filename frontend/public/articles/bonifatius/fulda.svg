@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Fulda monastery founded 744">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5A6A7A"/>
+      <stop offset="100%" stop-color="#B89A70"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <path d="M0 480 C300 450 600 520 900 480 C1050 460 1150 500 1200 490 L1200 675 L0 675 Z" fill="#3F5A38"/>
+  <rect x="420" y="260" width="360" height="220" fill="#D9C7A0"/>
+  <path d="M400 260 L600 160 L800 260 Z" fill="#C9A45C"/>
+  <rect x="570" y="360" width="60" height="120" fill="#4A3828"/>
+  <rect x="480" y="300" width="50" height="50" fill="#4A6A88"/>
+  <rect x="670" y="300" width="50" height="50" fill="#4A6A88"/>
+  <text x="500" y="130" fill="#F0DCA0" font-family="Georgia, serif" font-size="34" font-weight="700">Fulda 744</text>
+  <rect x="40" y="40" width="260" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Fulda</text>
+</svg>

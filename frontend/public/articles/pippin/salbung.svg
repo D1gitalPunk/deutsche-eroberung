@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: royal anointing of Pippin">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A3A58"/>
+      <stop offset="100%" stop-color="#8A7050"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <ellipse cx="600" cy="520" rx="260" ry="40" fill="#2A1E14" opacity=".35"/>
+  <rect x="520" y="300" width="160" height="180" fill="#D9C7A0"/>
+  <circle cx="600" cy="280" r="36" fill="#F0DCA0"/>
+  <rect x="420" y="320" width="70" height="160" fill="#4A3828"/>
+  <circle cx="455" cy="290" r="24" fill="#E8DCC0"/>
+  <path d="M455 320 L455 250" stroke="#C9A45C" stroke-width="8"/>
+  <text x="430" y="150" fill="#F0DCA0" font-family="Georgia, serif" font-size="32" font-weight="700">Salbung</text>
+  <text x="390" y="195" fill="#E8DCC0" font-family="Georgia, serif" font-size="20">Papst Segen - Dynastiewechsel</text>
+  <rect x="40" y="40" width="280" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Salbung</text>
+</svg>

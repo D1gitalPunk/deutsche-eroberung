@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Hoehle der Schwaebischen Alb mit Eiszeitkunst">
+  <defs>
+    <linearGradient id="cave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A1E14"/>
+      <stop offset="55%" stop-color="#4A3524"/>
+      <stop offset="100%" stop-color="#6B5A45"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="60%" r="40%">
+      <stop offset="0%" stop-color="#E8C46A" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#E8C46A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#cave)"/>
+  <ellipse cx="600" cy="420" rx="280" ry="160" fill="url(#glow)"/>
+  <path d="M80 80 Q200 200 120 675 L0 675 L0 0 Z" fill="#1A110A"/>
+  <path d="M1120 60 Q1000 220 1080 675 L1200 675 L1200 0 Z" fill="#1A110A"/>
+  <ellipse cx="520" cy="400" rx="28" ry="55" fill="#C9A45C" transform="rotate(-12 520 400)"/>
+  <circle cx="520" cy="360" r="22" fill="#EADBB5"/>
+  <ellipse cx="700" cy="430" rx="50" ry="30" fill="#B89B6A"/>
+  <path d="M680 420 Q700 400 730 425" fill="none" stroke="#5A4030" stroke-width="3"/>
+  <ellipse cx="820" cy="380" rx="18" ry="40" fill="#D4C4A0" transform="rotate(20 820 380)"/>
+  <rect x="40" y="40" width="280" height="36" rx="6" fill="#2A1E14" opacity=".7"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Schwaebische Alb</text>
+</svg>

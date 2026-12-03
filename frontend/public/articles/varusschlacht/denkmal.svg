@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Hermannsdenkmal als nationaler Mythos">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5A7A92"/>
+      <stop offset="100%" stop-color="#D0C0A0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky2)"/>
+  <path d="M0 480 C300 450 600 510 900 470 C1050 450 1150 490 1200 480 L1200 675 L0 675 Z" fill="#4A6340"/>
+  <rect x="540" y="280" width="120" height="220" fill="#6B6B6B"/>
+  <rect x="520" y="250" width="160" height="40" fill="#5A5A5A"/>
+  <circle cx="600" cy="200" r="45" fill="#7A7A7A"/>
+  <rect x="585" y="140" width="30" height="50" fill="#8A2F2F"/>
+  <path d="M200 520 L240 360 L280 520 Z" fill="#2F4030"/>
+  <path d="M900 530 L950 340 L1000 530 Z" fill="#334433"/>
+  <rect x="40" y="40" width="360" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Hermannsdenkmal Mythos</text>
+</svg>

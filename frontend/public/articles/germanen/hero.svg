@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: germanische Langhaeuser und Waldlandschaft">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5A7A92"/>
+      <stop offset="100%" stop-color="#D8C8A0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <ellipse cx="160" cy="100" rx="70" ry="70" fill="#E6D08A" opacity=".75"/>
+  <path d="M0 390 C220 350 420 410 640 370 C860 330 1040 390 1200 360 L1200 675 L0 675 Z" fill="#4A6340"/>
+  <path d="M0 520 C280 490 560 550 840 510 C1020 485 1140 520 1200 505 L1200 675 L0 675 Z" fill="#2F4030"/>
+  <rect x="220" y="360" width="220" height="90" fill="#6B5238"/>
+  <path d="M200 360 L330 290 L460 360 Z" fill="#4A3828"/>
+  <rect x="300" y="400" width="28" height="50" fill="#2A1E14"/>
+  <rect x="540" y="380" width="180" height="80" fill="#5C4632"/>
+  <path d="M520 380 L630 320 L740 380 Z" fill="#3E2E20"/>
+  <rect x="600" y="410" width="24" height="50" fill="#2A1E14"/>
+  <path d="M820 470 L840 300 L860 470 Z" fill="#2A3A28"/>
+  <path d="M900 480 L930 280 L960 480 Z" fill="#334433"/>
+  <path d="M980 475 L1005 310 L1030 475 Z" fill="#2A3A28"/>
+  <circle cx="420" cy="470" r="14" fill="#8A6A3A"/>
+  <rect x="40" y="40" width="300" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Germanen</text>
+</svg>

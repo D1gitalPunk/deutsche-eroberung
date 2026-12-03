@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Eiszeitfloete aus Vogelknochen">
+  <rect width="1200" height="675" fill="#F6ECD2"/>
+  <rect x="70" y="70" width="1060" height="535" rx="20" fill="#EFE3C4" stroke="#8A6A3C" stroke-width="3"/>
+  <rect x="180" y="300" width="840" height="36" rx="18" fill="#D9C69A" stroke="#5A4030" stroke-width="3"/>
+  <circle cx="280" cy="318" r="10" fill="#2A1E14"/>
+  <circle cx="380" cy="318" r="10" fill="#2A1E14"/>
+  <circle cx="480" cy="318" r="10" fill="#2A1E14"/>
+  <circle cx="580" cy="318" r="10" fill="#2A1E14"/>
+  <circle cx="680" cy="318" r="9" fill="#2A1E14"/>
+  <ellipse cx="200" cy="318" rx="22" ry="16" fill="#C9A45C"/>
+  <ellipse cx="1000" cy="318" rx="16" ry="12" fill="#B89B6A"/>
+  <text x="110" y="140" fill="#8A2F2F" font-family="Georgia, serif" font-size="28" font-weight="700">Floete aus der Eiszeit</text>
+  <text x="110" y="175" fill="#6B5A45" font-family="Georgia, serif" font-size="16">Illustration - stilisiert nach Funden aus Vogelknochen / Elfenbein</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: bronzene Liege aus dem Fuerstengrab von Hochdorf">
+  <rect width="1200" height="675" fill="#F6ECD2"/>
+  <rect x="70" y="70" width="1060" height="535" rx="20" fill="#EFE3C4" stroke="#8A6A3C" stroke-width="3"/>
+  <ellipse cx="600" cy="480" rx="280" ry="40" fill="#B89B6A" opacity=".5"/>
+  <rect x="320" y="320" width="560" height="40" rx="8" fill="#C9A45C" stroke="#5A4030" stroke-width="3"/>
+  <rect x="360" y="250" width="480" height="70" rx="10" fill="#E8C46A" stroke="#5A4030" stroke-width="3"/>
+  <circle cx="360" cy="370" r="28" fill="#6B5A45" stroke="#2A1E14" stroke-width="3"/>
+  <circle cx="480" cy="370" r="28" fill="#6B5A45" stroke="#2A1E14" stroke-width="3"/>
+  <circle cx="720" cy="370" r="28" fill="#6B5A45" stroke="#2A1E14" stroke-width="3"/>
+  <circle cx="840" cy="370" r="28" fill="#6B5A45" stroke="#2A1E14" stroke-width="3"/>
+  <circle cx="360" cy="370" r="8" fill="#2A1E14"/>
+  <circle cx="480" cy="370" r="8" fill="#2A1E14"/>
+  <circle cx="720" cy="370" r="8" fill="#2A1E14"/>
+  <circle cx="840" cy="370" r="8" fill="#2A1E14"/>
+  <text x="110" y="140" fill="#8A2F2F" font-family="Georgia, serif" font-size="28" font-weight="700">Hochdorf</text>
+  <text x="110" y="175" fill="#6B5A45" font-family="Georgia, serif" font-size="16">Illustration - bronzene Liege mit Raedchen, stilisiert</text>
+</svg>

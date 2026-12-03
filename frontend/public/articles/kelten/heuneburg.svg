@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Heuneburg mit Lehmziegelmauer">
+  <rect width="1200" height="675" fill="#F0E5C9"/>
+  <rect x="60" y="60" width="1080" height="555" rx="24" fill="#EADBB5" stroke="#7A5A30" stroke-width="4"/>
+  <path d="M140 480 L140 280 L280 220 L900 220 L1040 280 L1040 480 Z" fill="#8A6A4A"/>
+  <rect x="200" y="300" width="80" height="180" fill="#C9A45C"/>
+  <rect x="320" y="300" width="80" height="180" fill="#B89B6A"/>
+  <rect x="440" y="300" width="80" height="180" fill="#C9A45C"/>
+  <rect x="560" y="300" width="80" height="180" fill="#B89B6A"/>
+  <rect x="680" y="300" width="80" height="180" fill="#C9A45C"/>
+  <rect x="800" y="300" width="80" height="180" fill="#B89B6A"/>
+  <rect x="520" y="400" width="40" height="80" fill="#2A1E14"/>
+  <path d="M100 500 Q600 560 1100 500" fill="none" stroke="#4A6A8A" stroke-width="14"/>
+  <text x="100" y="120" fill="#8A2F2F" font-family="Georgia, serif" font-size="28" font-weight="700">Heuneburg</text>
+  <text x="100" y="155" fill="#6B5A45" font-family="Georgia, serif" font-size="16">Illustration - fruehkeltischer Fuerstensitz an der Donau</text>
+</svg>

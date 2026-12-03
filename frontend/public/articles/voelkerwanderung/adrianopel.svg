@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Schlacht bei Adrianopel 378">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5A6A7A"/>
+      <stop offset="100%" stop-color="#B8A888"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <path d="M0 480 C300 450 600 510 900 470 C1050 450 1150 490 1200 480 L1200 675 L0 675 Z" fill="#3E5238"/>
+  <rect x="200" y="340" width="36" height="140" fill="#C9C4B8"/>
+  <rect x="280" y="360" width="36" height="120" fill="#C9C4B8"/>
+  <rect x="360" y="350" width="36" height="130" fill="#C9C4B8"/>
+  <circle cx="218" cy="330" r="14" fill="#8A2F2F"/>
+  <circle cx="298" cy="350" r="14" fill="#8A2F2F"/>
+  <circle cx="378" cy="340" r="14" fill="#8A2F2F"/>
+  <circle cx="700" cy="420" r="16" fill="#5A4632"/>
+  <circle cx="780" cy="400" r="15" fill="#6B5238"/>
+  <circle cx="860" cy="430" r="14" fill="#5A4632"/>
+  <text x="480" y="220" fill="#F0DCA0" font-family="Georgia, serif" font-size="32" font-weight="700">378 · Adrianopel</text>
+  <rect x="40" y="40" width="300" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Adrianopel</text>
+</svg>

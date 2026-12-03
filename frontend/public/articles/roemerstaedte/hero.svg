@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: roemische Stadt am Rhein">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6A8498"/>
+      <stop offset="100%" stop-color="#D4C49A"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <ellipse cx="160" cy="90" rx="45" ry="45" fill="#E2C878" opacity=".8"/>
+  <path d="M0 300 C200 280 400 320 600 290 C800 260 1000 300 1200 280 L1200 480 C1000 500 800 460 600 490 C400 520 200 480 0 500 Z" fill="#4A6A8A"/>
+  <path d="M0 500 C300 470 600 530 900 490 C1050 470 1150 505 1200 495 L1200 675 L0 675 Z" fill="#4A6340"/>
+  <rect x="220" y="320" width="80" height="140" fill="#8A7A68"/>
+  <rect x="320" y="300" width="100" height="160" fill="#7A6A55"/>
+  <rect x="440" y="330" width="70" height="130" fill="#8A7A68"/>
+  <rect x="540" y="290" width="120" height="170" fill="#6B5A45"/>
+  <rect x="250" y="360" width="24" height="36" fill="#EADBB5" opacity=".7"/>
+  <rect x="360" y="350" width="24" height="36" fill="#EADBB5" opacity=".65"/>
+  <rect x="580" y="340" width="30" height="50" fill="#EADBB5" opacity=".7"/>
+  <path d="M900 480 L940 320 L980 480 Z" fill="#2F4030"/>
+  <rect x="40" y="40" width="320" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Roemerstaedte</text>
+</svg>

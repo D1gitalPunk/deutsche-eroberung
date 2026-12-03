@@ -1,0 +1,90 @@
+import { useMemo, useRef, useState } from "react";
+import { Trophy, Check, X as XIcon } from "lucide-react";
+import { useStore } from "@/lib/store";
+import { OPPONENTS } from "@/lib/game";
+import { PageHead } from "@/components/PageHead";
+import { Guide } from "@/components/Guide";
+import { GameQuiz } from "@/components/GameQuiz";
+import { GameResult } from "@/components/GameResult";
+
+const rand = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const Avatar = ({ o, size = 48 }) => <span className="rounded-lg flex items-center justify-center text-white font-display font-extrabold shrink-0" style={{ width: size, height: size, background: o.color, fontSize: size / 2.2 }}>{o.name[0]}</span>;
+
+const Scoreboard = ({ opp, me, them, last }) => (
+  <div className="card-game p-3 flex items-center gap-3" data-testid="duel-scoreboard">
+    <div className="flex-1 text-center"><p className="text-[11px] font-extrabold uppercase text-[#7D6A52]">Du</p><p className="font-display font-extrabold text-2xl text-[#4F7A3A]" data-testid="duel-score-me">{me}</p></div>
+    <span className="font-display font-extrabold text-[#A8926A]">VS</span>
+    <div className="flex-1 flex items-center justify-center gap-2">
+      <Avatar o={opp} size={32} />
+      <div className="text-center"><p className="text-[11px] font-extrabold uppercase text-[#7D6A52] truncate max-w-[110px]">{opp.name}</p><p className="font-display font-extrabold text-2xl" style={{ color: opp.color }} data-testid="duel-score-opponent">{them}</p></div>
+      {last && <span data-testid="duel-opponent-last" className={`text-xs font-extrabold flex items-center ${last.ok ? "text-[#4F7A3A]" : "text-[#9E2F2A]"}`}>{last.ok ? <Check className="w-4 h-4" /> : <XIcon className="w-4 h-4" />}{last.time}s</span>}
+    </div>
+  </div>
+);
+
+export default function Duel() {
+  const { eras, finishDuel, player } = useStore();
+  const [opp, setOpp] = useState(null);
+  const [stage, setStage] = useState("pick");
+  const [score, setScore] = useState({ me: 0, them: 0, last: null });
+  const [res, setRes] = useState(null);
+  const [round, setRound] = useState(0);
+  const sc = useRef({ me: 0, them: 0 });
+  const pool = useMemo(() => eras.flatMap((e) => e.quests.flatMap((x) => x.questions)), [eras]);
+  const questions = useMemo(() => [...pool].sort(() => Math.random() - 0.5).slice(0, 5), [pool, round]); // eslint-disable-line react-hooks/exhaustive-deps
+  const plan = useMemo(() => opp ? questions.map(() => ({ ok: Math.random() < opp.skill, time: rand(...opp.speed) })) : [], [questions, opp]);
+
+  const start = (o) => { setOpp(o); setRound(round + 1); sc.current = { me: 0, them: 0 }; setScore({ me: 0, them: 0, last: null }); setStage("play"); };
+  const onAnswer = (i, ok, left) => {
+    const p = plan[i];
+    sc.current = { me: sc.current.me + (ok ? 100 + left * 5 : 0), them: sc.current.them + (p.ok ? 100 + (20 - p.time) * 5 : 0) };
+    setScore({ ...sc.current, last: p });
+  };
+  const finish = (r) => {
+    const { me, them } = sc.current;
+    const result = me > them ? "won" : me < them ? "lost" : "draw";
+    const xp = r.xp + (result === "won" ? 30 : 0);
+    finishDuel({ opponent: opp.name, result, correct: r.correct, xp, maxCombo: r.maxCombo, me, them });
+    setRes({ ...r, xp, result, me, them }); setStage("result");
+  };
+
+  if (stage === "play") return (
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#E9DCBC]">
+      <GameQuiz key={round} questions={questions} exitTo="/spiel/duell" color={opp.color} onAnswer={onAnswer} onFinish={finish} aside={<Scoreboard opp={opp} {...score} />} />
+    </div>
+  );
+  if (stage === "result") return (
+    <div className="fixed inset-0 z-50 overflow-y-auto">
+      <GameResult res={res} celebrate={res.result === "won"} title={res.result === "won" ? "Sieg!" : res.result === "lost" ? "Niederlage" : "Unentschieden"}
+        sub={`${res.me} : ${res.them} gegen ${opp.name} · ${res.result === "won" ? "+3 Trophäen" : res.result === "draw" ? "+1 Trophäe" : "Nächstes Mal!"}`}>
+        <button data-testid="duel-rematch" onClick={() => start(opp)} className="btn3d w-full py-4 bg-[#B8692A] [--edge:#844A1A] text-white">Revanche</button>
+        <button data-testid="duel-back" onClick={() => setStage("pick")} className="btn3d w-full py-4 bg-[#F5EAD0] border-2 border-[#B89B6A] text-[#6B5A45]">Anderer Gegner</button>
+      </GameResult>
+    </div>
+  );
+
+  return (
+    <>
+      <PageHead eyebrow="1 gegen 1" title="Duell">Gleiche 5 Fragen, wer ist schneller und genauer? <b>Gegner sind simuliert</b> – echte Duelle folgen mit Spielerkonten.</PageHead>
+      <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-6">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <Guide pose="happy" size={100} text="Wähle deinen Gegner – ich drücke dir die Daumen!" />
+          <div className="card-game px-5 py-3 flex items-center gap-3" data-testid="duel-record"><Trophy className="w-7 h-7 text-[#D4A648] fill-[#D4A648]" /><div><p className="font-display font-extrabold text-2xl leading-none">{player.duels.trophies}</p><p className="text-xs font-bold text-[#7D6A52]">{player.duels.won}S · {player.duels.draw}U · {player.duels.lost}N</p></div></div>
+        </div>
+        <div className="grid sm:grid-cols-2 gap-4">
+          {OPPONENTS.map((o) => (
+            <div key={o.id} className="card-game p-5 flex items-center gap-4" data-testid={`opponent-${o.id}`}>
+              <Avatar o={o} size={56} />
+              <div className="flex-1 min-w-0">
+                <p className="font-display font-extrabold text-xl leading-tight">{o.name}</p>
+                <p className="text-xs font-bold text-[#7D6A52]">Rang: {o.rank}</p>
+                <div className="flex gap-1 mt-2">{[0.5, 0.65, 0.8, 0.9].map((t) => <span key={t} className="h-2 w-6 rounded-full" style={{ background: o.skill >= t ? o.color : "#D9C7A0" }} />)}</div>
+              </div>
+              <button data-testid={`duel-challenge-${o.id}`} onClick={() => start(o)} className="btn3d px-4 py-3 text-white text-sm" style={{ background: o.color, "--edge": "#00000033" }}>Duell</button>
+            </div>
+          ))}
+        </div>
+      </div>
+    </>
+  );
+}

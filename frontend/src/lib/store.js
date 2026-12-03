@@ -1,0 +1,234 @@
+import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { toast } from "sonner";
+import { ERAS } from "@/data/eras";
+import { startMusic, stopMusic } from "@/lib/music";
+import { today, dayDiff, rankIndex, missionsFor, levelsFor, passed, rollReward, BADGES } from "@/lib/game";
+
+const Ctx = createContext(null);
+// Bump whenever shipped lexicon/SEO article data changes — localStorage otherwise keeps stale articles.
+const CONTENT_VERSION = "35";
+const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+
+function isRichArticle(art, minBlocks = 20) {
+  return Boolean(art?.blocks?.length && art.blocks.length >= minBlocks);
+}
+
+/** Shipped SEO lexicon articles that must exist as rich blocks in cache. */
+const RICH_SEO_GUARDS = [
+  { id: "neandertaler", minBlocks: 20 },
+  { id: "eiszeitkunst", minBlocks: 50 },
+  { id: "bandkeramik", minBlocks: 50 },
+  { id: "nebra", minBlocks: 55 },
+  { id: "kelten", minBlocks: 55 },
+  { id: "germanen", minBlocks: 40 },
+  { id: "kimbern-caesar", minBlocks: 40 },
+  { id: "varusschlacht", minBlocks: 40 },
+  { id: "limes", minBlocks: 40 },
+  { id: "roemerstaedte", minBlocks: 40 },
+  { id: "koeln-321", minBlocks: 35 },
+  { id: "voelkerwanderung", minBlocks: 40 },
+  { id: "burgunder", minBlocks: 35 },
+  { id: "chlodwig", minBlocks: 35 },
+  { id: "lex-salica", minBlocks: 30 },
+  { id: "hausmeier", minBlocks: 25 },
+  { id: "bonifatius", minBlocks: 25 },
+  { id: "pippin", minBlocks: 25 },
+  { id: "karl-feldzuege", minBlocks: 25 },
+  { id: "sachsenkriege", minBlocks: 25 },
+];
+
+function findCachedArticle(eras, id) {
+  for (const era of eras || []) {
+    const art = era?.articles?.find((a) => a.id === id);
+    if (art) return art;
+  }
+  return null;
+}
+
+function hasStaleSeoArticles(eras) {
+  return RICH_SEO_GUARDS.some(({ id, minBlocks }) =>
+    !isRichArticle(findCachedArticle(eras, id), minBlocks));
+}
+
+function loadEras() {
+  try {
+    const cachedVersion = localStorage.getItem("de-content-v");
+    if (cachedVersion !== CONTENT_VERSION) {
+      localStorage.setItem("de-content", JSON.stringify(ERAS));
+      localStorage.setItem("de-content-v", CONTENT_VERSION);
+      return ERAS;
+    }
+    const cached = JSON.parse(localStorage.getItem("de-content") || "null");
+    if (!Array.isArray(cached) || !cached.length) return ERAS;
+    if (hasStaleSeoArticles(cached)) {
+      localStorage.setItem("de-content", JSON.stringify(ERAS));
+      localStorage.setItem("de-content-v", CONTENT_VERSION);
+      return ERAS;
+    }
+    return cached;
+  } catch {
+    return ERAS;
+  }
+}
+
+const INITIAL = {
+  name: "Gast", xp: 0, streak: 0, bestStreak: 0, lastPlayed: null, days: [], freezes: 0, extraHearts: 0,
+  results: {}, periodic: {}, read: [], perfect: false, totalCorrect: 0,
+  missions: { date: null, progress: {}, claimed: [], chest: false },
+  chests: [], cards: [], duels: { won: 0, lost: 0, draw: 0, trophies: 0, history: [] },
+  milestones: [], seasonChests: [], pendingRanks: [], banner: "#8A2F2F", homeRegion: null,
+};
+
+const seasonDone = (era, results) => { const l = levelsFor(era); return l.length > 0 && l.every((x) => passed(results[x.quest.id])); };
+const addXp = (p, n) => {
+  const b = rankIndex(p.xp); const xp = p.xp + n; const a = rankIndex(xp);
+  const gained = Array.from({ length: Math.max(0, a - b) }, (_, k) => b + 1 + k);
+  return { ...p, xp, pendingRanks: [...(p.pendingRanks || []), ...gained] };
+};
+const addChest = (p, source) => ({ ...p, chests: [...p.chests, { id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`, source }] });
+const freshMissions = (p) => (p.missions.date === today() ? p : { ...p, missions: { date: today(), progress: {}, claimed: [], chest: false } });
+
+const track = (p0, type, v) => {
+  if (!v) return freshMissions(p0);
+  let p = freshMissions(p0);
+  const list = missionsFor(p.missions.date);
+  const progress = { ...p.missions.progress };
+  const claimed = [...p.missions.claimed];
+  list.filter((m) => m.type === type).forEach((m) => { progress[m.id] = m.max ? Math.max(progress[m.id] || 0, v) : (progress[m.id] || 0) + v; });
+  list.forEach((m) => { if (!claimed.includes(m.id) && (progress[m.id] || 0) >= m.goal) { claimed.push(m.id); p = addXp(p, m.xp); } });
+  p = { ...p, missions: { ...p.missions, progress, claimed } };
+  if (claimed.length === list.length && !p.missions.chest) p = addChest({ ...p, missions: { ...p.missions, chest: true } }, "Tagesmissionen");
+  return p;
+};
+
+const bump = (p) => {
+  const t = today();
+  if (p.lastPlayed === t) return p;
+  const gap = p.lastPlayed ? dayDiff(p.lastPlayed, t) : 99;
+  let streak = 1; let freezes = p.freezes;
+  if (gap === 1) streak = p.streak + 1;
+  else if (gap === 2 && freezes > 0) { streak = p.streak + 1; freezes -= 1; }
+  let n = { ...p, lastPlayed: t, streak, freezes, bestStreak: Math.max(p.bestStreak, streak), days: [...p.days, t].slice(-60) };
+  [3, 7, 30].forEach((m) => { if (streak >= m && !n.milestones.includes(m)) n = addChest({ ...n, milestones: [...n.milestones, m] }, `${m}-Tage-Serie`); });
+  return n;
+};
+
+export const StoreProvider = ({ children }) => {
+  const [player, setPlayer] = useState(() => ({ ...INITIAL, ...load("de-player-v2", INITIAL) }));
+  const [eras, setEras] = useState(() => loadEras());
+  const [muted, setMuted] = useState(() => localStorage.getItem("de-muted") === "1");
+  const ref = useRef(player);
+  useEffect(() => localStorage.setItem("de-player-v2", JSON.stringify(player)), [player]);
+  useEffect(() => {
+    localStorage.setItem("de-content", JSON.stringify(eras));
+    localStorage.setItem("de-content-v", CONTENT_VERSION);
+  }, [eras]);
+
+  // Hot reload / tab already open: force fresh ERAS when version or rich articles are missing.
+  useEffect(() => {
+    if (localStorage.getItem("de-content-v") !== CONTENT_VERSION || hasStaleSeoArticles(eras))
+      setEras(ERAS);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const apply = (fn) => {
+    const prev = ref.current; const next = fn(prev);
+    ref.current = next; setPlayer(next);
+    const list = missionsFor(next.missions.date || today());
+    next.missions.claimed.filter((id) => !(prev.missions.date === next.missions.date && prev.missions.claimed.includes(id)))
+      .forEach((id) => { const m = list.find((x) => x.id === id); if (m) toast.success(`Mission erfüllt: ${m.label}`, { description: `+${m.xp} XP` }); });
+    next.chests.filter((c) => !prev.chests.some((x) => x.id === c.id)).forEach((c) => toast(`Truhe erhalten! (${c.source})`, { description: "Öffne sie unter Missionen." }));
+    return next;
+  };
+
+  const finishQuest = (era, questId, { correct, total, stars, xp: raw, maxCombo }) => {
+    const xp = passed(ref.current.results[questId]) ? Math.round(raw / 2) : raw;
+    apply((p) => {
+    const prev = p.results[questId];
+    const results = { ...p.results, [questId]: { eraId: era.id, score: Math.max(correct, prev?.score || 0), total, stars: Math.max(stars, prev?.stars || 0) } };
+    let n = { ...p, results, perfect: p.perfect || stars === 3, totalCorrect: p.totalCorrect + correct };
+    n = addXp(n, xp);
+    n = track(n, "correct", correct); n = track(n, "combo", maxCombo);
+    n = track(n, "stars", Math.max(0, stars - (prev?.stars || 0)));
+    if (stars >= 1) n = track(n, "level", 1);
+    n = bump(n);
+    if (seasonDone(era, n.results) && !n.seasonChests.includes(era.id)) n = addChest({ ...n, seasonChests: [...n.seasonChests, era.id] }, `Saison ${era.num}`);
+    return n;
+    });
+    return xp;
+  };
+
+  const finishPeriodic = (key, { correct, xp, maxCombo }) => apply((p) => {
+    const repeat = Boolean(p.periodic[key]);
+    let n = { ...p, periodic: repeat ? p.periodic : { ...p.periodic, [key]: { correct } }, totalCorrect: p.totalCorrect + correct };
+    if (!repeat) n = addXp(n, xp);
+    n = track(n, "correct", correct); n = track(n, "combo", maxCombo);
+    return bump(n);
+  });
+
+  const finishDuel = ({ opponent, result, correct, xp, maxCombo, me, them }) => apply((p) => {
+    const d = p.duels;
+    const duels = { won: d.won + (result === "won"), lost: d.lost + (result === "lost"), draw: d.draw + (result === "draw"),
+      trophies: d.trophies + (result === "won" ? 3 : result === "draw" ? 1 : 0),
+      history: [{ opponent, result, me, them, date: today() }, ...d.history].slice(0, 10) };
+    let n = addXp({ ...p, duels, totalCorrect: p.totalCorrect + correct }, xp);
+    n = track(n, "duel", 1); n = track(n, "correct", correct); n = track(n, "combo", maxCombo);
+    return bump(n);
+  });
+
+  const markRead = (id) => {
+    if (ref.current.read.includes(id)) return false;
+    apply((p) => track(addXp({ ...p, read: [...p.read, id] }, 10), "read", 1));
+    return true;
+  };
+
+  const openChest = (id) => {
+    const reward = rollReward(ref.current.cards);
+    apply((p) => {
+      let n = { ...p, chests: p.chests.filter((c) => c.id !== id) };
+      if (reward.type === "xp") n = addXp(n, reward.amount);
+      if (reward.type === "freeze") n = { ...n, freezes: n.freezes + 1 };
+      if (reward.type === "heart") n = { ...n, extraHearts: n.extraHearts + 1 };
+      if (reward.type === "card") n = { ...n, cards: [...n.cards, reward.card.id] };
+      return n;
+    });
+    return reward;
+  };
+
+  const consumeExtraHeart = () => { if (ref.current.extraHearts < 1) return false; apply((p) => ({ ...p, extraHearts: p.extraHearts - 1 })); return true; };
+  const clearRank = () => apply((p) => ({ ...p, pendingRanks: (p.pendingRanks || []).slice(1) }));
+  const setBanner = (banner) => apply((p) => ({ ...p, banner }));
+  const setName = (name) => apply((p) => ({ ...p, name }));
+  const setHomeRegion = (homeRegion) => apply((p) => ({ ...p, homeRegion }));
+  const resetPlayer = () => { ref.current = INITIAL; setPlayer(INITIAL); };
+  useEffect(() => { const go = () => startMusic(); window.addEventListener("pointerdown", go, { once: true }); return () => window.removeEventListener("pointerdown", go); }, []);
+  const toggleMute = () => { const m = !muted; localStorage.setItem("de-muted", m ? "1" : "0"); setMuted(m); if (m) stopMusic(); else startMusic(); };
+  const updateEra = (id, patch) => setEras((list) => list.map((e) => (e.id === id ? { ...e, ...patch } : e)));
+  const resetContent = () => setEras(ERAS);
+  const isConquered = (era) => seasonDone(era, player.results);
+  const playedPeriod = (key) => Boolean(player.periodic[key]);
+
+  const stats = useMemo(() => {
+    const gap = player.lastPlayed ? dayDiff(player.lastPlayed, today()) : 99;
+    const streak = gap <= 1 || (gap === 2 && player.freezes > 0) ? player.streak : 0;
+    const stars = Object.values(player.results).reduce((a, r) => a + (r.stars || 0), 0);
+    const s = { xp: player.xp, rank: rankIndex(player.xp), streak, bestStreak: player.bestStreak, securedToday: player.lastPlayed === today(), stars,
+      conquered: eras.filter((e) => seasonDone(e, player.results)).length, perfect: player.perfect, articlesRead: player.read.length,
+      played: Object.keys(player.results).length + Object.keys(player.periodic).length + player.duels.history.length,
+      duelsWon: player.duels.won, cards: player.cards.length };
+    return { ...s, badges: BADGES.filter((b) => b.test(s)).map((b) => b.id) };
+  }, [player, eras]);
+
+  const missions = useMemo(() => {
+    const p = player.missions.date === today() ? player.missions : { progress: {}, claimed: [], chest: false };
+    return { list: missionsFor(today()).map((m) => ({ ...m, progress: Math.min(m.goal, p.progress[m.id] || 0), done: p.claimed.includes(m.id) })), chest: p.chest };
+  }, [player]);
+
+  return (
+    <Ctx.Provider value={{ player, eras, stats, missions, muted, finishQuest, finishPeriodic, finishDuel, markRead, openChest, consumeExtraHeart,
+      clearRank, setBanner, setName, setHomeRegion, resetPlayer, toggleMute, updateEra, resetContent, isConquered, playedPeriod }}>
+      {children}
+    </Ctx.Provider>
+  );
+};
+
+export const useStore = () => useContext(Ctx);

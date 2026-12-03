@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Illustration: Caesars Rheinbruecke">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6A8498"/>
+      <stop offset="100%" stop-color="#C8B890"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sky2)"/>
+  <path d="M0 280 C200 260 400 300 600 270 C800 240 1000 280 1200 260 L1200 520 C1000 540 800 500 600 530 C400 560 200 520 0 540 Z" fill="#4A6A8A"/>
+  <path d="M0 520 C300 490 600 550 900 510 C1050 490 1150 525 1200 515 L1200 675 L0 675 Z" fill="#4A6348"/>
+  <rect x="200" y="300" width="800" height="28" fill="#6B5238"/>
+  <rect x="260" y="328" width="18" height="90" fill="#5A4632"/>
+  <rect x="400" y="328" width="18" height="100" fill="#5A4632"/>
+  <rect x="540" y="328" width="18" height="95" fill="#5A4632"/>
+  <rect x="680" y="328" width="18" height="105" fill="#5A4632"/>
+  <rect x="820" y="328" width="18" height="90" fill="#5A4632"/>
+  <rect x="140" y="360" width="60" height="80" fill="#7A6A55"/>
+  <path d="M980 470 L1010 340 L1040 470 Z" fill="#2F4030"/>
+  <rect x="40" y="40" width="320" height="36" rx="6" fill="#2A1E14" opacity=".55"/>
+  <text x="52" y="64" fill="#F0DCA0" font-family="Georgia, serif" font-size="18" font-weight="700">Illustration - Rheinbruecke Caesar</text>
+</svg>
