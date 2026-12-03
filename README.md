@@ -2,6 +2,21 @@
 
 Free-to-play Browser-Lernspiel zur deutschen Geschichte: 12 Epochen, Levelpfade mit Herzen/Combo/Timer, XP und 10 Ränge (Knecht → Kaiser), Tagesmissionen, Serien, Schatztruhen, Geschichtskarten, Duelle und Lexikon. Zum Spielen ist ein **kostenloses Konto** nötig. **Startseite, Shop und Lexikon-Artikel** (Saison- und Artikelseiten) sind öffentlich lesbar.
 
+## Infrastruktur
+
+| Service | Link |
+|---|---|
+| GitHub | https://github.com/D1gitalPunk/deutsche-eroberung |
+| Live (DigitalOcean) | https://deutsche-eroberung-6w5tq.ondigitalocean.app |
+| Supabase | https://dsmuppbjgsfndseuvpts.supabase.co (project `deutsche-eroberung`, `eu-central-1`) |
+| App spec | `.do/app.yaml` |
+
+DO app id: `d5bee86c-fad6-422b-8033-de47333fae5c` · Supabase ref: `dsmuppbjgsfndseuvpts`
+
+Local env: copy `frontend/.env.example` → `frontend/.env` (Supabase URL + anon key). Auth UI still uses local storage until `auth.js` is switched to Supabase; `profiles` + RLS are already on the project.
+
+Redeploy note: App Platform currently clones via public git URL (no auto-deploy-on-push). After granting the DigitalOcean GitHub App access to this repo, switch sources to `github:` for deploy-on-push.
+
 ## Start (lokal)
 
 ```powershell

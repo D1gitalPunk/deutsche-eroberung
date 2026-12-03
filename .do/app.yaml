@@ -1,0 +1,65 @@
+# Reference App Platform spec for deutsche-eroberung.
+# Secrets (REACT_APP_SUPABASE_ANON_KEY, Printful, etc.) are set in the DO dashboard / MCP update, not committed.
+name: deutsche-eroberung
+region: fra
+alerts:
+  - rule: DEPLOYMENT_FAILED
+  - rule: DOMAIN_FAILED
+ingress:
+  rules:
+    - match:
+        path:
+          prefix: /api
+      component:
+        name: api
+        preserve_path_prefix: true
+    - match:
+        path:
+          prefix: /
+      component:
+        name: web
+static_sites:
+  - name: web
+    git:
+      repo_clone_url: https://github.com/D1gitalPunk/deutsche-eroberung.git
+      branch: main
+    source_dir: frontend
+    environment_slug: node-js
+    build_command: npm ci && npm run build
+    output_dir: build
+    catchall_document: index.html
+    envs:
+      - key: REACT_APP_SITE_URL
+        scope: BUILD_TIME
+        value: https://deutsche-eroberung-6w5tq.ondigitalocean.app
+      - key: REACT_APP_API_URL
+        scope: BUILD_TIME
+        value: ${api.PUBLIC_URL}
+      - key: REACT_APP_SUPABASE_URL
+        scope: BUILD_TIME
+        value: https://dsmuppbjgsfndseuvpts.supabase.co
+services:
+  - name: api
+    git:
+      repo_clone_url: https://github.com/D1gitalPunk/deutsche-eroberung.git
+      branch: main
+    source_dir: backend
+    environment_slug: python
+    run_command: uvicorn server:app --host 0.0.0.0 --port 8080
+    http_port: 8080
+    instance_size_slug: apps-s-1vcpu-0.5gb
+    instance_count: 1
+    health_check:
+      http_path: /api/
+      initial_delay_seconds: 10
+      period_seconds: 10
+      timeout_seconds: 5
+      success_threshold: 1
+      failure_threshold: 6
+    envs:
+      - key: CORS_ORIGINS
+        scope: RUN_TIME
+        value: ${web.PUBLIC_URL},https://deutsche-eroberung.de,https://deutsche-eroberung-6w5tq.ondigitalocean.app
+      - key: DB_NAME
+        scope: RUN_TIME
+        value: deutsche_eroberung
