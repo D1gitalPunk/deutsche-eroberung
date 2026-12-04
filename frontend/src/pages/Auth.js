@@ -1,9 +1,9 @@
-import { useMemo, useState } from "react";
-import { Link, Navigate, useNavigate, useSearchParams } from "react-router-dom";
+import { useEffect, useMemo, useState } from "react";
+import { Link, useNavigate, useSearchParams } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import { SiteLogo } from "@/components/site/brand";
 import { toast } from "sonner";
-import { useAuth } from "@/lib/auth";
+import { safeNext, useAuth } from "@/lib/auth";
 
 const fieldClass =
   "w-full rounded-lg border-2 border-[#B89B6A] bg-[#FBF6E8] px-3 py-2.5 text-sm font-semibold text-[#2A1E14] outline-none focus:border-[#8A2F2F]";
@@ -13,7 +13,7 @@ export default function Auth({ mode = "signup" }) {
   const { signUp, signIn, isAuthenticated, ready } = useAuth();
   const [params] = useSearchParams();
   const navigate = useNavigate();
-  const next = params.get("next") || "/spiel";
+  const next = safeNext(params.get("next"));
 
   const [displayName, setDisplayName] = useState("");
   const [email, setEmail] = useState("");
@@ -25,7 +25,18 @@ export default function Auth({ mode = "signup" }) {
     [isSignup],
   );
 
-  if (ready && isAuthenticated) return <Navigate to={next} replace />;
+  useEffect(() => {
+    if (ready && isAuthenticated) navigate(next, { replace: true });
+  }, [ready, isAuthenticated, next, navigate]);
+
+  if (!ready || isAuthenticated) {
+    return (
+      <div className="flex min-h-screen items-center justify-center gap-2 bg-[#F0E5C9] text-[#6B5A45]" data-testid="auth-redirect">
+        <Loader2 className="h-5 w-5 animate-spin" />
+        {isAuthenticated ? "Weiter zum Feldzug…" : "Sitzung wird geladen…"}
+      </div>
+    );
+  }
 
   const onSubmit = async (e) => {
     e.preventDefault();

@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useMemo, useState } from "react";
+import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { supabase } from "@/lib/supabase";
 
 /**
@@ -30,6 +30,14 @@ const DEV_USER = {
 
 const Ctx = createContext(null);
 
+/** Only in-app paths. Blocks open redirects and bouncing back onto the auth screens. */
+export function safeNext(raw) {
+  if (typeof raw !== "string" || !raw.startsWith("/") || raw.startsWith("//") || raw.includes("\\")) return "/spiel";
+  const path = raw.split("#")[0];
+  if (path.startsWith("/registrieren") || path.startsWith("/anmelden")) return "/spiel";
+  return path || "/spiel";
+}
+
 function mapUser(authUser) {
   if (!authUser) return null;
   const metaName = authUser.user_metadata?.display_name;
@@ -54,6 +62,7 @@ function friendlyAuthError(error) {
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(() => (AUTH_BYPASS ? DEV_USER : null));
   const [ready, setReady] = useState(AUTH_BYPASS);
+  const sessionGen = useRef(0);
 
   useEffect(() => {
     if (AUTH_BYPASS || !supabase) {
@@ -62,9 +71,13 @@ export function AuthProvider({ children }) {
     }
 
     let alive = true;
+    const genAtStart = sessionGen.current;
+    const timer = setTimeout(() => {
+      if (alive) setReady(true);
+    }, 4000);
 
     supabase.auth.getSession().then(({ data, error }) => {
-      if (!alive) return;
+      if (!alive || sessionGen.current !== genAtStart) return;
       if (error) console.warn("Supabase session:", error.message);
       setUser(mapUser(data.session?.user));
       setReady(true);
@@ -72,12 +85,14 @@ export function AuthProvider({ children }) {
 
     const { data } = supabase.auth.onAuthStateChange((_event, session) => {
       if (!alive) return;
+      if (sessionGen.current !== genAtStart && !session) return;
       setUser(mapUser(session?.user));
       setReady(true);
     });
 
     return () => {
       alive = false;
+      clearTimeout(timer);
       data.subscription.unsubscribe();
     };
   }, []);
@@ -106,7 +121,9 @@ export function AuthProvider({ children }) {
     }
 
     const sessionUser = mapUser(data.user);
+    sessionGen.current += 1;
     setUser(sessionUser);
+    setReady(true);
     return sessionUser;
   };
 
@@ -125,7 +142,9 @@ export function AuthProvider({ children }) {
     if (error) throw new Error(friendlyAuthError(error));
 
     const sessionUser = mapUser(data.user);
+    sessionGen.current += 1;
     setUser(sessionUser);
+    setReady(true);
     return sessionUser;
   };
 

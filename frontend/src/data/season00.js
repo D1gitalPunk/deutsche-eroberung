@@ -1,4 +1,5 @@
 import { IMG, q, articleQuestsFrom } from "@/data/helpers";
+import { withCheckpoints } from "@/data/articles/season00-checkpoints";
 import { ARTICLE_NEANDERTALER } from "@/data/articles/neandertaler";
 import { ARTICLE_EISZEITKUNST } from "@/data/articles/eiszeitkunst";
 import { ARTICLE_BANDKERAMIK } from "@/data/articles/bandkeramik";
@@ -27,7 +28,7 @@ const SEO_ARTICLES = [
   ARTICLE_KOELN_321,
   ARTICLE_VOELKERWANDERUNG,
   ARTICLE_BURGUNDER,
-];
+].map(withCheckpoints);
 
 const ep = (id, num, title, period, summary) => ({ id, num, title, period, summary });
 

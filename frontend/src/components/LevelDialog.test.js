@@ -40,9 +40,10 @@ describe("LevelDialog stars", () => {
     expect(html).not.toContain("rgba(255, 255, 255");
   });
 
-  it("keeps book icons on Erst lesen rows", () => {
+  it("keeps book icons and holds the boss until article checkpoints pass", () => {
     expect(html).toContain("Erst lesen?");
-    expect(html).toContain("Start");
-    expect(html).toContain("Fragen");
+    expect(html).toContain('data-testid="level-checkpoints-note"');
+    expect(html).toContain("Bestehe zuerst die Artikel-Abschnitte.");
+    expect(html).not.toContain('data-testid="level-start-button"');
   });
 });

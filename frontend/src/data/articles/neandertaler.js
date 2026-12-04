@@ -1,5 +1,48 @@
 import { q } from "@/data/helpers";
 
+const NEANDERTALER_CHECKPOINTS = [
+  {
+    id: "fund",
+    title: "Der Fund",
+    sections: ["steckbrief", "vorlaeufer", "fund-1856"],
+    questions: [
+      q("Wann lebten Neandertaler ungefähr?", ["nur vor 10.000 Jahren", "ca. 400.000–40.000 Jahre vor heute", "erst ab Christi Geburt", "nur in der Jungsteinzeit"], 1, "Gesamtrahmen der Neandertaler-Linie; die „klassischen“ Neandertaler liegen eher bei ca. 130.000–40.000 Jahren."),
+      q("Wo wurde der namensgebende Neandertaler gefunden?", ["Bei Heidelberg", "Bei Düsseldorf", "Bei Ulm", "Bei Halle"], 1, "1856 im Neandertal bei Mettmann, nahe Düsseldorf."),
+      q("Welcher Fund bei Heidelberg gehört zu den ältesten Menschenfunden Europas?", ["Der Unterkiefer von Mauer", "Der Ötzi", "Die Venus vom Hohle Fels", "Das Talheimer Grab"], 0, "Typusexemplar von Homo heidelbergensis, rund 600.000 Jahre alt."),
+    ],
+  },
+  {
+    id: "leben",
+    title: "Lebensweise",
+    sections: ["lebensweise"],
+    questions: [
+      q("Welche Werkzeugkultur wird eng mit Neandertalern verbunden?", ["Linearbandkeramik", "Moustérien", "Latène", "Hallstatt"], 1, "Abschläge, Schaber und Spitzen aus Feuerstein."),
+      q("Wovon ernährten sich Neandertaler vor allem?", ["Nur von Beeren", "Vor allem von Großwild, ergänzt durch Pflanzen und regional Fisch", "Nur von Brot", "Nur von Muscheln"], 1, "Isotopen und Knochen zeigen proteinreiche Jagd; Pflanzen und Fisch ergänzen das Bild."),
+      q("Was ist am Höhlenklischee falsch?", ["Sie kannten kein Feuer", "Viele Fundstellen sind kurze Stationen, kein Dauerwohnsitz", "Sie jagten nicht", "Sie lebten nur in Afrika"], 1, "Höhlen und Freilandlager waren Stationen auf Wegen durch die Landschaft."),
+    ],
+  },
+  {
+    id: "vergleich",
+    title: "Vergleich und Ende",
+    sections: ["vergleich", "aussterben"],
+    questions: [
+      q("Waren Neandertaler „dumme Vorstufen“ des modernen Menschen?", ["Ja, das ist Konsens", "Nein – sie hatten eigene Kulturtechnik und komplexes Verhalten", "Nur in Asien", "Nur vor 1856"], 1, "Das alte Klischee hält der Forschung nicht stand."),
+      q("Gab es eine einzelne Ursache für ihr Verschwinden?", ["Ja, ein Meteorit", "Nein – Klima, kleine Gruppen und Kontakt mit Homo sapiens", "Ja, nur eine Seuche", "Ja, nur Hunger in einem Jahr"], 1, "Die Forschung beschreibt ein Bündel von Faktoren, keinen Ein-Satz-Grund."),
+      q("Was bedeutet ihr „Aussterben“ hier?", ["Jedes Gen ist verschwunden", "Keine eigenständige Population mehr – Gene leben in vielen Menschen weiter", "Sie zogen alle nach Amerika", "Sie wurden zu Römern"], 1, "Aussterben heißt: keine eigene Neandertaler-Population mehr."),
+    ],
+  },
+  {
+    id: "erbe",
+    title: "Was bleibt",
+    sections: ["gene", "museen", "zeitleiste", "fazit"],
+    questions: [
+      q("Wie viel Neandertaler-DNA tragen viele Menschen außerhalb Afrikas typischerweise?", ["keine", "etwa 1–2 %", "etwa 50 %", "über 90 %"], 1, "Nachgewiesen durch Genomstudien."),
+      q("Was bedeutet Introgression hier?", ["Genfluss / Vermischung zwischen Populationen", "Eine Grabungsart", "Ein Steinwerkzeug", "Ein Klimazeitalter"], 0, "Hier: Vermischung von Neandertalern und Homo sapiens."),
+      q("Wo liegen die Knochen des Funds von 1856?", ["Sie sind verschollen", "Im LVR-LandesMuseum Bonn", "In der Himmelsscheibe von Nebra", "Im Pergamonmuseum"], 1, "Seit 1877 im heutigen LVR-LandesMuseum Bonn."),
+    ],
+  },
+];
+
 /** SEO long-form article: Neandertaler (Saison 00 / Folge 1) */
 export const ARTICLE_NEANDERTALER = {
   id: "neandertaler",
@@ -327,16 +370,8 @@ export const ARTICLE_NEANDERTALER = {
     "Stringer, C.: The Origin of Our Species (Penguin, 2012)",
     "Roebroeks, W. / Soressi, M.: Forschungsüberblicke zu Neandertaler-Verhalten und Demografie",
   ],
-  questions: [
-    q("Wo wurde der namensgebende Neandertaler gefunden?", ["Bei Heidelberg", "Bei Düsseldorf", "Bei Ulm", "Bei Halle"], 1, "1856 im Neandertal bei Mettmann, nahe Düsseldorf."),
-    q("Wann lebten Neandertaler ungefähr?", ["nur vor 10.000 Jahren", "ca. 400.000–40.000 Jahre vor heute", "erst ab Christi Geburt", "nur in der Jungsteinzeit"], 1, "Gesamtrahmen der Neandertaler-Linie; die „klassischen“ Neandertaler liegen eher bei ca. 130.000–40.000 Jahren."),
-    q("Welcher Fund bei Heidelberg gehört zu den ältesten Menschenfunden Europas?", ["Der Unterkiefer von Mauer", "Der Ötzi", "Die Venus vom Hohle Fels", "Das Talheimer Grab"], 0, "Typusexemplar von Homo heidelbergensis, rund 600.000 Jahre alt."),
-    q("Was sind die Schöninger Speere?", ["Römische Waffen", "Uralte hölzerne Jagdwaffen", "Keltische Lanzen", "Mittelalterliche Turnierlanzen"], 1, "Älteste vollständig erhaltene Jagdwaffen der Welt."),
-    q("Welche Werkzeugkultur wird eng mit Neandertalern verbunden?", ["Linearbandkeramik", "Moustérien", "Latène", "Hallstatt"], 1, "Abschläge, Schaber und Spitzen aus Feuerstein."),
-    q("Wie viel Neandertaler-DNA tragen viele Menschen außerhalb Afrikas typischerweise?", ["keine", "etwa 1–2 %", "etwa 50 %", "über 90 %"], 1, "Nachgewiesen durch Genomstudien."),
-    q("Waren Neandertaler „dumme Vorstufen“ des modernen Menschen?", ["Ja, das ist Konsens", "Nein – sie hatten eigene Kulturtechnik und komplexes Verhalten", "Nur in Asien", "Nur vor 1856"], 1, "Das alte Klischee hält der Forschung nicht stand."),
-    q("Was bedeutet Introgression hier?", ["Genfluss / Vermischung zwischen Populationen", "Eine Grabungsart", "Ein Steinwerkzeug", "Ein Klimazeitalter"], 0, "Hier: Vermischung von Neandertalern und Homo sapiens."),
-  ],
+  checkpoints: NEANDERTALER_CHECKPOINTS,
+  questions: NEANDERTALER_CHECKPOINTS.flatMap((step) => step.questions),
   // Fallback for admin editor / legacy renderers
   body: [
     "Der Unterkiefer von Mauer bei Heidelberg (Homo heidelbergensis) ist rund 600.000 Jahre alt und gehört zu den ältesten Menschenfunden Europas. Die Schöninger Speere aus Niedersachsen zählen zu den ältesten vollständig erhaltenen Jagdwaffen der Welt.",

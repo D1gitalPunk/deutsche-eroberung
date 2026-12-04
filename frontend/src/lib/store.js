@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { ERAS } from "@/data/eras";
+import { checkpointPassed, isCheckpointQuest, questCleared } from "@/lib/checkpoints";
 import { useAuth } from "@/lib/auth";
 import { startMusic, stopMusic } from "@/lib/music";
 import {
@@ -10,11 +11,11 @@ import {
   upsertPlayerProgress,
   writeLocalPlayer,
 } from "@/lib/player-sync";
-import { today, dayDiff, rankIndex, missionsFor, levelsFor, passed, rollReward, BADGES } from "@/lib/game";
+import { today, dayDiff, rankIndex, missionsFor, levelsFor, passed, rollReward, BADGES, VIDEO_XP } from "@/lib/game";
 
 const Ctx = createContext(null);
 // Bump whenever shipped lexicon/SEO article data changes — localStorage otherwise keeps stale articles.
-const CONTENT_VERSION = "58";
+const CONTENT_VERSION = "60";
 
 function isRichArticle(art, minBlocks = 20) {
   return Boolean(art?.blocks?.length && art.blocks.length >= minBlocks);
@@ -112,7 +113,7 @@ function loadEras() {
 
 const INITIAL = {
   name: "Gast", xp: 0, streak: 0, bestStreak: 0, lastPlayed: null, days: [], freezes: 0, extraHearts: 0,
-  results: {}, periodic: {}, read: [], perfect: false, totalCorrect: 0,
+  results: {}, periodic: {}, read: [], watched: [], perfect: false, totalCorrect: 0,
   missions: { date: null, progress: {}, claimed: [], chest: false },
   chests: [], cards: [], duels: { won: 0, lost: 0, draw: 0, trophies: 0, history: [] },
   milestones: [], seasonChests: [], pendingRanks: [], banner: "#8A2F2F", homeRegion: null,
@@ -199,9 +200,10 @@ export const StoreProvider = ({ children }) => {
       loadedForUser.current = null;
       try {
         const remote = await fetchRemotePlayerState(userId);
-        let next = remote && typeof remote === "object"
+        const loaded = remote && typeof remote === "object"
           ? { ...INITIAL, ...remote }
           : readLocalPlayer(userId, INITIAL);
+        let next = { ...loaded, watched: Array.isArray(loaded.watched) ? loaded.watched : [] };
         if (user?.displayName && (!next.name || next.name === "Gast"))
           next = { ...next, name: user.displayName };
         if (!cancelled) {
@@ -267,15 +269,16 @@ export const StoreProvider = ({ children }) => {
   };
 
   const finishQuest = (era, questId, { correct, total, stars, xp: raw, maxCombo }) => {
-    const xp = passed(ref.current.results[questId]) ? Math.round(raw / 2) : raw;
+    const xp = questCleared(questId, ref.current.results[questId]) ? Math.round(raw / 2) : raw;
+    const starsSaved = isCheckpointQuest(questId) && checkpointPassed({ score: correct, total }) ? Math.max(stars, 1) : stars;
     apply((p) => {
     const prev = p.results[questId];
-    const results = { ...p.results, [questId]: { eraId: era.id, score: Math.max(correct, prev?.score || 0), total, stars: Math.max(stars, prev?.stars || 0) } };
-    let n = { ...p, results, perfect: p.perfect || stars === 3, totalCorrect: p.totalCorrect + correct };
+    const results = { ...p.results, [questId]: { eraId: era.id, score: Math.max(correct, prev?.score || 0), total, stars: Math.max(starsSaved, prev?.stars || 0) } };
+    let n = { ...p, results, perfect: p.perfect || starsSaved === 3, totalCorrect: p.totalCorrect + correct };
     n = addXp(n, xp);
     n = track(n, "correct", correct); n = track(n, "combo", maxCombo);
-    n = track(n, "stars", Math.max(0, stars - (prev?.stars || 0)));
-    if (stars >= 1) n = track(n, "level", 1);
+    n = track(n, "stars", Math.max(0, starsSaved - (prev?.stars || 0)));
+    if (!isCheckpointQuest(questId) && starsSaved >= 1) n = track(n, "level", 1);
     n = bump(n);
     if (seasonDone(era, n.results) && !n.seasonChests.includes(era.id)) n = addChest({ ...n, seasonChests: [...n.seasonChests, era.id] }, `Saison ${era.num}`);
     return n;
@@ -304,6 +307,13 @@ export const StoreProvider = ({ children }) => {
   const markRead = (id) => {
     if (ref.current.read.includes(id)) return false;
     apply((p) => track(addXp({ ...p, read: [...p.read, id] }, 10), "read", 1));
+    return true;
+  };
+
+  const rewardVideo = (id) => {
+    if (!id || (ref.current.watched || []).includes(id)) return false;
+    apply((p) => bump(addXp({ ...p, watched: [...(p.watched || []), id] }, VIDEO_XP)));
+    toast.success("Video zu Ende gesehen", { description: `+${VIDEO_XP} XP` });
     return true;
   };
 
@@ -354,7 +364,7 @@ export const StoreProvider = ({ children }) => {
   }, [player]);
 
   return (
-    <Ctx.Provider value={{ player, eras, stats, missions, muted, finishQuest, finishPeriodic, finishDuel, markRead, openChest, consumeExtraHeart,
+    <Ctx.Provider value={{ player, eras, stats, missions, muted, finishQuest, finishPeriodic, finishDuel, markRead, rewardVideo, openChest, consumeExtraHeart,
       clearRank, setBanner, setName, setHomeRegion, resetPlayer, toggleMute, updateEra, resetContent, isConquered, playedPeriod }}>
       {children}
     </Ctx.Provider>

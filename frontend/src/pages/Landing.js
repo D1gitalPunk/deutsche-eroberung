@@ -375,7 +375,7 @@ const STEPS = [
 const STEP_COLORS = ["#5B7A3A", "#2F5D8A", "#9E2F2A", "#B8862A"];
 
 const FEATURES = [
-  { Icon: GiHearts, color: "#9E2F2A", title: "3 Herzen, 20 Sekunden", text: "Jede Frage läuft gegen die Uhr. Falsche Antworten kosten ein Herz – Combos und schnelle Antworten bringen Bonus-XP." },
+  { Icon: GiHearts, color: "#9E2F2A", title: "3 Herzen, 60 Sekunden", text: "Jede Frage läuft gegen die Uhr. Falsche Antworten kosten ein Herz – Combos und schnelle Antworten bringen Bonus-XP." },
   { Icon: GiOpenBook, color: "#2F5D8A", title: "Erst lesen, dann siegen", text: "Kurze Lexikon-Artikel mit Quellen bereiten dich auf jedes Level vor und geben +10 XP. Dein Begleiter aus der Epoche gibt dir vorher einen Tipp." },
   { Icon: GiOpenTreasureChest, color: "#B8862A", title: "Truhen, Karten & Duelle", text: "Für Saisonsiege, Tagesmissionen und Serien gibt es Schatztruhen mit Geschichtskarten. Im Duell trittst du gegen simulierte Gegner an." },
 ];

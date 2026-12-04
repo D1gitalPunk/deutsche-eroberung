@@ -1,5 +1,9 @@
+import { useEffect, useRef, useState } from "react";
 import { Inline } from "@/components/article/inline";
 import { PromoCard } from "@/components/article/promo";
+import { useAuth } from "@/lib/auth";
+import { VIDEO_XP } from "@/lib/game";
+import { useStore } from "@/lib/store";
 
 function facebookWatchUrl(block) {
   if (block?.href) return block.href;
@@ -16,7 +20,69 @@ function facebookWatchUrl(block) {
  * Portrait reel as a designed feature band (not a lonely tower in the text column).
  * md+: copy left + player right. Mobile: short pitch, then centered player.
  */
-export function ArticleVideo({ block }) {
+function videoSeconds(block) {
+  if (Number.isFinite(block?.durationSec) && block.durationSec > 0) return block.durationSec;
+  const match = String(block?.caption || "").match(/(\d+)\s*Sekunden/i);
+  return match ? Number(match[1]) : 90;
+}
+
+function messageSaysEnded(data) {
+  const text = typeof data === "string" ? data : JSON.stringify(data || "");
+  return /finishedPlaying|video_ended|videoEnded/i.test(text);
+}
+
+export function ArticleVideo({ block, articleId }) {
+  const { isAuthenticated } = useAuth();
+  const { player, rewardVideo } = useStore();
+  const frameRef = useRef(null);
+  const granted = useRef(false);
+  const rewardRef = useRef(rewardVideo);
+  rewardRef.current = rewardVideo;
+  const [loaded, setLoaded] = useState(false);
+  const alreadyWatched = Boolean(articleId && (player.watched || []).includes(articleId));
+  const seconds = videoSeconds(block);
+
+  useEffect(() => {
+    if (!isAuthenticated || !articleId || alreadyWatched || !loaded) return undefined;
+    const node = frameRef.current;
+    if (!node) return undefined;
+    let visible = false;
+    let elapsed = 0;
+    let last = 0;
+    let timer = 0;
+
+    const claim = () => {
+      if (granted.current) return;
+      granted.current = true;
+      rewardRef.current(articleId);
+    };
+
+    const tick = (now) => {
+      if (last && visible && document.visibilityState === "visible") elapsed += (now - last) / 1000;
+      last = now;
+      if (elapsed >= seconds) claim();
+      else timer = window.requestAnimationFrame(tick);
+    };
+
+    const observer = new IntersectionObserver(([entry]) => {
+      visible = Boolean(entry?.isIntersecting && entry.intersectionRatio >= 0.5);
+    }, { threshold: [0, 0.5, 1] });
+    observer.observe(node);
+    timer = window.requestAnimationFrame(tick);
+
+    const onMessage = (event) => {
+      if (!String(event.origin || "").includes("facebook.com")) return;
+      if (messageSaysEnded(event.data)) claim();
+    };
+    window.addEventListener("message", onMessage);
+
+    return () => {
+      observer.disconnect();
+      window.cancelAnimationFrame(timer);
+      window.removeEventListener("message", onMessage);
+    };
+  }, [alreadyWatched, articleId, isAuthenticated, loaded, seconds]);
+
   if (!block?.src) return null;
   const width = block.width || 267;
   const height = block.height || 476;
@@ -49,15 +115,22 @@ export function ArticleVideo({ block }) {
           {block.credit && (
             <p className="text-xs font-semibold text-[#8F7C62]">{block.credit}</p>
           )}
+          {isAuthenticated && articleId ? (
+            <p className="text-sm font-extrabold text-[#E8C56A]" data-testid="video-reward">
+              {alreadyWatched ? `Video zu Ende gesehen · +${VIDEO_XP} XP` : `Sieh es bis zum Ende · +${VIDEO_XP} XP`}
+            </p>
+          ) : null}
         </div>
 
         <div className="flex justify-center md:justify-end bg-[#120C08] px-4 pb-5 pt-1 md:p-0">
           <div
+            ref={frameRef}
             className="w-full max-w-[240px] overflow-hidden rounded-lg md:rounded-none md:max-w-none"
             style={{ aspectRatio: `${width} / ${height}` }}
           >
             <iframe
               src={block.src}
+              onLoad={() => setLoaded(true)}
               title={block.title || "Video"}
               width={width}
               height={height}
@@ -76,7 +149,7 @@ export function ArticleVideo({ block }) {
   );
 }
 
-export function ArticleBlocks({ blocks, promoProducts, basePath, skipVideo = false }) {
+export function ArticleBlocks({ blocks, promoProducts, basePath, skipVideo = false, articleId }) {
   if (!blocks?.length) return null;
   let h2Index = 0;
   const nodes = [];
@@ -197,7 +270,7 @@ export function ArticleBlocks({ blocks, promoProducts, basePath, skipVideo = fal
     }
 
     if (block.type === "video") {
-      nodes.push(<ArticleVideo key={i} block={block} />);
+      nodes.push(<ArticleVideo key={i} block={block} articleId={articleId} />);
       return;
     }
 

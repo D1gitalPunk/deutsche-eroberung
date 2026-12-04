@@ -18,6 +18,9 @@ import { ArticleSources } from "@/components/article/sources";
 import { FurtherReading } from "@/components/article/further-reading";
 import { Weiterlesen } from "@/components/article/weiterlesen";
 import { PromoStrip, PromoRow } from "@/components/article/promo";
+import { ArticleCampaign } from "@/components/article/article-campaign";
+import { useScene } from "@/components/SceneBackdrop";
+import { sceneForArticle } from "@/lib/scene-for";
 
 export default function ArticlePage() {
   const { eraId, articleId } = useParams();
@@ -25,6 +28,12 @@ export default function ArticlePage() {
   const { isAuthenticated } = useAuth();
   const era = eras.find((e) => e.id === eraId);
   const art = era?.articles.find((a) => a.id === articleId);
+
+  const fallbackId = art && !art.episode
+    ? era.quests?.find((quest) => quest.status === "aktiv" && !quest.article && quest.questions?.length)?.id
+    : null;
+  const scene = isAuthenticated && art ? sceneForArticle(art, era.num, fallbackId) : null;
+  useScene(scene?.art || null, scene?.testId);
 
   useEffect(() => {
     if (!art || !isAuthenticated) return;
@@ -46,6 +55,10 @@ export default function ArticlePage() {
   const questHref = isAuthenticated
     ? `/spiel/epoche/${era.id}/quest/${quest?.id}`
     : `/registrieren?next=${encodeURIComponent(`/spiel/epoche/${era.id}/quest/${quest?.id}`)}`;
+
+  if (isAuthenticated && art.checkpoints?.length) {
+    return <ArticleCampaign era={era} art={art} seo={seo} products={products} basePath={basePath} />;
+  }
 
   return (
     <article className="max-w-2xl mx-auto px-4 sm:px-6 pt-6 pb-10">
@@ -74,7 +87,7 @@ export default function ArticlePage() {
               <PromoStrip product={products[0]} basePath={basePath} />
               <AnswerBlock heading={art.answer?.heading} text={art.answer?.text} />
               <Takeaways items={art.takeaways} />
-              {featuredVideo && <ArticleVideo block={featuredVideo} />}
+              {featuredVideo && <ArticleVideo block={featuredVideo} articleId={art.id} />}
               <Glossary items={art.glossary} />
               <ArticleBlocks blocks={art.blocks} promoProducts={products} basePath={basePath} skipVideo />
               <PromoRow products={products.slice(1)} basePath={basePath} />

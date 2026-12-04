@@ -16,6 +16,9 @@ export const RANKS = [
 ];
 export const rankIndex = (xp) => RANKS.reduce((acc, r, i) => (xp >= r.xp ? i : acc), 0);
 
+/** Once per article, after the embedded reel is watched through. */
+export const VIDEO_XP = 30;
+
 export const SEASON_STYLE = {
   "00": { c: "#5B7A3A", d: "#3E5627", soft: "#DCE3C8" }, "01": { c: "#2F5D8A", d: "#1F4266", soft: "#D3DCE4" },
   "02": { c: "#8A2F2F", d: "#5E1E1E", soft: "#E8D0C8" }, "03": { c: "#2F6F6A", d: "#1F4B47", soft: "#D0E0DC" },
@@ -136,7 +139,7 @@ export const BADGES = [
 ];
 
 export const QUIZ_TYPES = {
-  taeglich: { label: "Tagesquiz", count: 5, seconds: 20, color: "#4F7A3A", edge: "#34522A", reward: "bis zu 150 XP" },
-  woechentlich: { label: "Wochenpokal", count: 8, seconds: 20, color: "#2F5D8A", edge: "#1F4266", reward: "bis zu 300 XP" },
-  monatlich: { label: "Monatsprobe", count: 12, seconds: 20, color: "#B8692A", edge: "#844A1A", reward: "bis zu 500 XP" },
+  taeglich: { label: "Tagesquiz", count: 5, seconds: 60, color: "#4F7A3A", edge: "#34522A", reward: "bis zu 150 XP" },
+  woechentlich: { label: "Wochenpokal", count: 8, seconds: 60, color: "#2F5D8A", edge: "#1F4266", reward: "bis zu 300 XP" },
+  monatlich: { label: "Monatsprobe", count: 12, seconds: 60, color: "#B8692A", edge: "#844A1A", reward: "bis zu 500 XP" },
 };

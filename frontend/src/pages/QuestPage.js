@@ -7,6 +7,8 @@ import { GuideSeason } from "@/lib/guide";
 import { Guide } from "@/components/Guide";
 import { GameQuiz } from "@/components/GameQuiz";
 import { GameResult } from "@/components/GameResult";
+import { useScene } from "@/components/SceneBackdrop";
+import { sceneForEpisode } from "@/lib/scene-for";
 
 const Quest = ({ eraId, questId }) => {
   const navigate = useNavigate();
@@ -22,9 +24,13 @@ const Quest = ({ eraId, questId }) => {
   const quest = era?.quests?.find((x) => x.id === questId);
   const isArticleQuiz = Boolean(quest?.article);
   const article = isArticleQuiz ? era.articles.find((a) => a.id === quest.article) : null;
-  const exitTo = isArticleQuiz
-    ? `/spiel/epoche/${era.id}/artikel/${quest.article}`
-    : `/spiel/epoche/${era.id}`;
+  const exitTo = era
+    ? (isArticleQuiz
+      ? `/spiel/epoche/${era.id}/artikel/${quest.article}`
+      : `/spiel/epoche/${era.id}`)
+    : "/spiel";
+  const scene = era ? sceneForEpisode(quest?.episode || level?.id, era.num) : null;
+  useScene(scene?.art || null, scene?.testId);
 
   if (!era || !quest || (!isArticleQuiz && !level))
     return <p className="p-10 font-bold">Level nicht verfügbar. <Link to="/spiel" className="text-[#1F4266]">Zur Karte</Link></p>;
@@ -52,7 +58,7 @@ const Quest = ({ eraId, questId }) => {
   };
 
   if (stage === "intro") return (
-    <div className="min-h-screen bg-[#E9DCBC] flex items-center justify-center px-4 py-10" data-testid="quest-intro">
+    <div className="min-h-screen flex items-center justify-center px-4 py-10" data-testid="quest-intro">
       <div className="max-w-lg w-full">
         <Link to={exitTo} className="text-[#8F7C62]" data-testid="quest-back-link"><X className="w-7 h-7" strokeWidth={3} /></Link>
         <Guide pose="happy" size={140} text={guideText} className="mt-4" testId="quest-intro-guide" />
@@ -65,7 +71,7 @@ const Quest = ({ eraId, questId }) => {
           </div>
           <div className="p-5 grid grid-cols-3 gap-2 text-center text-sm font-extrabold">
             <span className="flex flex-col items-center gap-1 text-[#9E2F2A]"><Heart className="w-6 h-6 fill-[#9E2F2A]" stroke="none" />{3 + (player.extraHearts > 0 ? 1 : 0)} Herzen</span>
-            <span className="flex flex-col items-center gap-1 text-[#2F5D8A]"><Timer className="w-6 h-6" />20 Sek.</span>
+            <span className="flex flex-col items-center gap-1 text-[#2F5D8A]"><Timer className="w-6 h-6" />60 Sek.</span>
             <span className="flex flex-col items-center gap-1 text-[#B8692A]"><Flame className="w-6 h-6" />Combo-Bonus</span>
           </div>
           {player.extraHearts > 0 && <p className="mx-5 mb-4 text-xs font-extrabold text-[#7A231F] bg-[#E8CFC4] rounded-xl px-3 py-2" data-testid="extra-heart-note">Ein Extra-Herz wird eingesetzt!</p>}

@@ -31,7 +31,7 @@ const TimerRing = ({ left, seconds }) => {
   );
 };
 
-export const GameQuiz = ({ questions: raw, hearts: startHearts = null, seconds = 20, sensitive, exitTo, onFinish, onAnswer, aside, color = "#4F7A3A" }) => {
+export const GameQuiz = ({ questions: raw, hearts: startHearts = null, seconds = 60, sensitive, exitTo, onFinish, onAnswer, aside, color = "#4F7A3A", embedded = false }) => {
   const questions = useMemo(() => shuffle(raw), [raw]);
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState(null);
@@ -83,9 +83,9 @@ export const GameQuiz = ({ questions: raw, hearts: startHearts = null, seconds =
   };
 
   return (
-    <div className="min-h-screen bg-[#E9DCBC] pb-56" data-testid="quiz-player">
-      <div className="max-w-3xl mx-auto px-4 pt-5 flex items-center gap-4">
-        <Link to={exitTo} data-testid="quiz-exit-button" className="text-[#8F7C62] hover:text-[#2A1E14]"><X className="w-7 h-7" strokeWidth={3} /></Link>
+    <div className={embedded ? "" : "min-h-screen bg-[#E9DCBC] pb-56"} data-testid="quiz-player">
+      <div className={embedded ? "flex items-center gap-4" : "max-w-3xl mx-auto px-4 pt-5 flex items-center gap-4"}>
+        {!embedded && <Link to={exitTo} data-testid="quiz-exit-button" className="text-[#8F7C62] hover:text-[#2A1E14]"><X className="w-7 h-7" strokeWidth={3} /></Link>}
         <div className="flex-1 h-4 rounded-full bg-[#D9C7A0] overflow-hidden">
           <div className="h-full rounded-full transition-[width] duration-500 relative" style={{ width: `${((i + (picked !== null ? 1 : 0)) / questions.length) * 100}%`, background: color }}>
             <div className="absolute inset-x-2 top-1 h-1 rounded-full bg-white/40" />
@@ -102,7 +102,7 @@ export const GameQuiz = ({ questions: raw, hearts: startHearts = null, seconds =
         )}
       </div>
 
-      <div className="max-w-3xl mx-auto px-4 mt-4 flex items-center justify-between text-sm font-extrabold">
+      <div className={`${embedded ? "mt-4" : "max-w-3xl mx-auto px-4 mt-4"} flex items-center justify-between text-sm font-extrabold`}>
         <span className="text-[#7D6A52]" data-testid="quiz-progress-label">Frage {i + 1} / {questions.length}</span>
         <AnimatePresence>
           {combo >= 2 && !sensitive && (
@@ -114,9 +114,9 @@ export const GameQuiz = ({ questions: raw, hearts: startHearts = null, seconds =
         <span className="flex items-center gap-1 text-[#9C7424]" data-testid="quiz-xp"><Zap className="w-4 h-4 fill-[#D4A648]" />{st.current.xp} XP</span>
       </div>
 
-      {aside && <div className="max-w-3xl mx-auto px-4 mt-4">{aside}</div>}
+      {aside && <div className={embedded ? "mt-4" : "max-w-3xl mx-auto px-4 mt-4"}>{aside}</div>}
 
-      <div className="max-w-3xl mx-auto px-4 mt-6">
+      <div className={embedded ? "mt-6" : "max-w-3xl mx-auto px-4 mt-6"}>
         <div className="card-game dots-bg p-5 sm:p-6 flex items-start gap-4">
           <h2 data-testid="quiz-question" className="flex-1 font-display font-bold text-xl sm:text-2xl leading-snug">{cur.question}</h2>
           <TimerRing left={left} seconds={seconds} />
@@ -141,7 +141,7 @@ export const GameQuiz = ({ questions: raw, hearts: startHearts = null, seconds =
 
       <AnimatePresence>
         {picked !== null && (
-          <motion.div data-testid="quiz-explanation" className={`fixed bottom-0 inset-x-0 z-50 border-t-2 ${ok ? "bg-[#D5E0C0] border-[#8FAF73]" : "bg-[#E8CFC4] border-[#B98377]"}`}
+          <motion.div data-testid="quiz-explanation" className={`${embedded ? "relative mt-4 rounded-xl border-2" : "fixed bottom-0 inset-x-0 z-50 border-t-2"} ${ok ? "bg-[#D5E0C0] border-[#8FAF73]" : "bg-[#E8CFC4] border-[#B98377]"}`}
             initial={{ y: 200 }} animate={{ y: 0 }} exit={{ y: 200 }} transition={{ type: "spring", stiffness: 260, damping: 26 }}>
             <div className="max-w-3xl mx-auto px-4 py-5 flex flex-col sm:flex-row sm:items-end gap-4">
               <Guide pose={ok ? "celebrating" : "surprised"} size={110} text={line} testId="quiz-reaction" className="flex-1" />

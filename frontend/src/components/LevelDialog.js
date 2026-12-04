@@ -3,6 +3,7 @@ import { BookOpen, Check, Star, Lock } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { useStore } from "@/lib/store";
 import { SEASON_STYLE } from "@/lib/game";
+import { checkpointPassed, checkpointQuestId, episodeCheckpointsReady } from "@/lib/checkpoints";
 
 export const LevelDialog = ({ era, level, unlocked, onClose }) => {
   const navigate = useNavigate();
@@ -10,6 +11,7 @@ export const LevelDialog = ({ era, level, unlocked, onClose }) => {
   if (!era) return null;
   const s = SEASON_STYLE[era.num];
   const r = level && player.results[level.quest.id];
+  const checkpointsReady = episodeCheckpointsReady(level, player.results);
   return (
     <Dialog open={Boolean(level)} onOpenChange={(o) => !o && onClose()}>
       <DialogContent className="max-h-[90vh] max-w-md overflow-y-auto rounded-xl border-2 border-[#B89B6A] p-0" data-testid="level-dialog">
@@ -36,19 +38,26 @@ export const LevelDialog = ({ era, level, unlocked, onClose }) => {
                 <div>
                   <p className="mb-2 text-xs font-extrabold uppercase tracking-wider text-[#7D6A52]">Erst lesen? (optional · +10 XP je Artikel)</p>
                   <div className="max-h-48 space-y-2 overflow-y-auto">
-                    {level.articles.map((a) => (
+                    {level.articles.map((a) => {
+                      const steps = a.checkpoints || [];
+                      const done = steps.filter((step) => checkpointPassed(player.results[checkpointQuestId(a.id, step.id)])).length;
+                      return (
                       <Link key={a.id} to={`/spiel/epoche/${era.id}/artikel/${a.id}`} data-testid={`level-article-${a.id}`} className="flex items-center gap-3 rounded-lg border-2 border-[#B89B6A] px-3 py-2 hover:bg-[#E9DCBC]">
                         {player.read.includes(a.id) ? <Check className="h-4 w-4 text-[#4F7A3A]" strokeWidth={3} /> : <BookOpen className="h-4 w-4" style={{ color: s.d }} />}
                         <span className={`text-sm font-bold ${a.parent ? "text-[#6B5A45]" : ""}`}>{a.title}</span>
+                        {steps.length > 0 && <span className="ml-auto text-xs font-extrabold text-[#7D6A52]">{done}/{steps.length}</span>}
                       </Link>
-                    ))}
+                      );
+                    })}
                   </div>
                 </div>
               )}
-              {unlocked ? (
+              {unlocked && checkpointsReady ? (
                 <button data-testid="level-start-button" onClick={() => navigate(`/spiel/epoche/${era.id}/quest/${level.quest.id}`)} className="btn3d w-full py-4 text-lg text-white" style={{ background: s.c, "--edge": s.d }}>
                   {r ? "Nochmal spielen" : "Start"} · {level.quest.questions.length} Fragen
                 </button>
+              ) : unlocked ? (
+                <p data-testid="level-checkpoints-note" className="flex items-center gap-2 rounded-lg bg-[#E3D4B0] p-3 font-bold text-[#7D6A52]"><Lock className="h-4 w-4" />Bestehe zuerst die Artikel-Abschnitte.</p>
               ) : (
                 <p data-testid="level-locked-note" className="flex items-center gap-2 rounded-lg bg-[#E3D4B0] p-3 font-bold text-[#7D6A52]"><Lock className="h-4 w-4" />Bestehe zuerst die vorherige Folge.</p>
               )}

@@ -9,6 +9,7 @@ import { LevelPath } from "@/components/LevelPath";
 import { LevelDialog } from "@/components/LevelDialog";
 import { SeasonReels } from "@/components/season/season-reels";
 import { useScene } from "@/components/SceneBackdrop";
+import { sceneForEpisode } from "@/lib/scene-for";
 import { seasonArt } from "@/assets/seasons";
 import { Seo } from "@/components/seo";
 import { buildSeasonSeo } from "@/lib/seo";
@@ -30,7 +31,10 @@ export default function SeasonPage() {
       setSel({ level: l, unlocked: i === 0 || passed(player.results[levels[i - 1].quest.id]) });
     }
   }, [eraId]); // eslint-disable-line react-hooks/exhaustive-deps
-  useScene(era ? seasonArt(era.num) : null, era ? `season-art-${era.num}` : undefined);
+  const levelScene = sel ? sceneForEpisode(sel.level.id, era?.num) : null;
+  const seasonScene = era ? { art: seasonArt(era.num), testId: `season-art-${era.num}` } : null;
+  const scene = levelScene?.art && levelScene.testId.startsWith("level-art-") ? levelScene : seasonScene;
+  useScene(scene?.art || null, scene?.testId);
   if (!era) return <p className="p-10 font-bold">Saison nicht gefunden.</p>;
   const s = SEASON_STYLE[era.num];
   const seo = buildSeasonSeo(era);

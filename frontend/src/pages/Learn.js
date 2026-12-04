@@ -10,6 +10,7 @@ import { rankProgress } from "@/components/Rank";
 import { LevelPath } from "@/components/LevelPath";
 import { LevelDialog } from "@/components/LevelDialog";
 import { ReichskartePanel } from "@/components/ReichskartePanel";
+import { CampaignBar } from "@/components/CampaignBar";
 
 const SWIPE_MIN_PX = 60;
 
@@ -39,7 +40,7 @@ function seasonEraEyebrow(era) {
 const pillClass =
   "rounded-[10px] border-2 border-[#7A5A30] bg-[#F6ECD2]/[0.96] px-3 py-2 shadow-[0_3px_0_#5A3E1E]";
 
-function TopStrip({ era, stats, missionDone, onOpenMap }) {
+function TopStrip({ era, stats, missionDone, onOpenMap, eras, results }) {
   const { current, next, pct } = rankProgress(stats.xp);
   return (
     <div
@@ -92,6 +93,8 @@ function TopStrip({ era, stats, missionDone, onOpenMap }) {
           Missionen {missionDone}/3
         </span>
       </Link>
+
+      <CampaignBar eras={eras} results={results} className="basis-full" />
     </div>
   );
 }
@@ -238,6 +241,8 @@ export default function Learn() {
           stats={stats}
           missionDone={missionDone}
           onOpenMap={() => setIsMapOpen(true)}
+          eras={eras}
+          results={player.results}
         />
       )}
 

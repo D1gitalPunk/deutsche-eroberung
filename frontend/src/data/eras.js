@@ -105,7 +105,7 @@ export const BADGES = [
 ];
 
 export const QUIZ_TYPES = {
-  taeglich: { label: "Tagesquiz", count: 5, seconds: 20, points: 20 },
-  woechentlich: { label: "Wochenpokal", count: 8, seconds: 25, points: 30 },
-  monatlich: { label: "Monatsprobe", count: 12, seconds: 30, points: 40 },
+  taeglich: { label: "Tagesquiz", count: 5, seconds: 60, points: 20 },
+  woechentlich: { label: "Wochenpokal", count: 8, seconds: 60, points: 30 },
+  monatlich: { label: "Monatsprobe", count: 12, seconds: 60, points: 40 },
 };
