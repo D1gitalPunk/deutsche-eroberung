@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { motion, useReducedMotion } from "framer-motion";
 import {
   GiPlayButton, GiHearts, GiOpenBook, GiOpenTreasureChest, GiKnightBanner, GiTreasureMap, GiStarsStack,
   GiCheckMark, GiPadlock, GiFlame, GiCrossedSwords, GiCardPickup, GiSwapBag, GiScrollUnfurled,
@@ -19,18 +20,50 @@ import { LandingDemoQuiz } from "@/components/site/landing-demo-quiz";
 
 export default function Landing() {
   return (
-    <div className="min-h-screen bg-[#F0E5C9] text-[#2A1E14]">
+    <div className="bg-[#F0E5C9] text-[#2A1E14]">
       <LandingHeader />
-      <Hero />
-      <LootStrip />
-      <HowItPlays />
-      <SeasonSelect />
-      <Reichskarte />
-      {SHOP_ENABLED ? <ShopTeaser /> : null}
-      <RankRoad />
-      <Faq />
-      <SiteFooter />
+      {/* Sticky hero stays pinned; parchment deck scrolls over it (Lovable fixed-bg + reveal). */}
+      <HeroSlide />
+      <div className="relative z-20 overflow-hidden rounded-t-[1.75rem] border-t-2 border-[#D9B45E] bg-[#F0E5C9] shadow-[0_-24px_60px_rgba(0,0,0,.45)] sm:rounded-t-[2.5rem]">
+        <Reveal>
+          <HowItPlays />
+        </Reveal>
+        <Reveal>
+          <SeasonSelect />
+        </Reveal>
+        <Reveal>
+          <Reichskarte />
+        </Reveal>
+        {SHOP_ENABLED ? (
+          <Reveal>
+            <ShopTeaser />
+          </Reveal>
+        ) : null}
+        <Reveal>
+          <RankRoad />
+        </Reveal>
+        <Reveal>
+          <Faq />
+        </Reveal>
+        <SiteFooter />
+      </div>
     </div>
+  );
+}
+
+function Reveal({ children, className = "" }) {
+  const reduceMotion = useReducedMotion();
+  if (reduceMotion) return <div className={className}>{children}</div>;
+  return (
+    <motion.div
+      className={className}
+      initial={{ opacity: 0, y: 36 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.18, margin: "0px 0px -8% 0px" }}
+      transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
+    >
+      {children}
+    </motion.div>
   );
 }
 
@@ -54,43 +87,51 @@ function LandingHeader() {
   );
 }
 
-function Hero() {
+/** Header is h-16 + 2px gold trim → 4.125rem. Hero fills the rest of the viewport. */
+const HERO_VIEWPORT = "min-h-[calc(100svh-4.125rem)] md:sticky md:top-[4.125rem] md:h-[calc(100svh-4.125rem)] md:min-h-0";
+
+/** Full-viewport first slide. Sticky from md up so the parchment deck slides over it on scroll. */
+function HeroSlide() {
   return (
-    <section className="relative overflow-hidden">
+    <section
+      data-testid="landing-hero-slide"
+      className={`relative z-0 flex flex-col overflow-x-clip ${HERO_VIEWPORT}`}
+    >
       <img src={heroImg} alt="Gemaltes Tal mit Burg, Dorf und Kathedrale im Morgenlicht" className="absolute inset-0 h-full w-full object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0F0C0A]/80 via-[#0F0C0A]/35 to-[#0F0C0A]/90" />
-      <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 pb-14 pt-8 sm:px-6 sm:pt-14 lg:grid-cols-[1.05fr_1fr] lg:gap-12 lg:pb-20 lg:pt-20">
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0F0C0A]/80 via-[#0F0C0A]/35 to-[#0F0C0A]/95" />
+      <div className="relative mx-auto flex w-full max-w-6xl flex-1 flex-col justify-center gap-5 px-4 py-6 sm:gap-6 sm:px-6 sm:py-8 lg:grid lg:grid-cols-[1.05fr_1fr] lg:items-center lg:gap-12 lg:py-6">
         <div className="text-center text-[#F6ECD2] lg:text-left">
           <p className="inline-flex items-center gap-2 rounded-full border border-[#E8C46A]/50 bg-[#0F0C0A]/60 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-[#F2D27A] sm:text-xs sm:tracking-[0.2em]">
             <GiCrossedSwords className="h-4 w-4" />Kostenloses Browser-Spiel · Deutsche Geschichte
           </p>
-          <h1 className="mt-4 leading-[0.9] drop-shadow-[0_4px_0_rgba(0,0,0,.6)]">
-            <span className="block bg-gradient-to-b from-[#FFF1C4] via-[#F2D27A] to-[#C9973F] bg-clip-text font-gothic text-6xl font-extrabold text-transparent sm:text-8xl">Deutsche</span>
-            <span className="mt-1 block font-display text-4xl font-black uppercase tracking-[0.12em] text-[#F6ECD2] sm:text-6xl">Eroberung</span>
+          <h1 className="mt-3 leading-[0.9] drop-shadow-[0_4px_0_rgba(0,0,0,.6)] sm:mt-4">
+            <span className="block bg-gradient-to-b from-[#FFF1C4] via-[#F2D27A] to-[#C9973F] bg-clip-text font-gothic text-5xl font-extrabold text-transparent sm:text-7xl lg:text-8xl">Deutsche</span>
+            <span className="mt-1 block font-display text-3xl font-black uppercase tracking-[0.12em] text-[#F6ECD2] sm:text-5xl lg:text-6xl">Eroberung</span>
           </h1>
-          <p className="mx-auto mt-5 max-w-xl text-base font-medium text-[#F6ECD2]/95 sm:text-lg lg:mx-0">
+          <p className="mx-auto mt-3 max-w-xl text-sm font-medium text-[#F6ECD2]/95 sm:mt-5 sm:text-base lg:mx-0 lg:text-lg">
             Erobere dich Folge für Folge durch über 2.000 Jahre Geschichte – vom Neandertaler bis zur Wiedervereinigung. Mit Herzen, Combos, Truhen und einem Begleiter aus jeder Epoche an deiner Seite.
           </p>
-          <div className="mt-6 flex flex-wrap justify-center gap-3 lg:justify-start" data-testid="landing-play-card">
+          <div className="mt-4 flex flex-wrap justify-center gap-3 sm:mt-5 lg:justify-start" data-testid="landing-play-card">
             <PlayButton />
             <Link to="/anmelden?next=%2Fspiel" className="chrome-btn px-6 py-4 font-semibold">Schon Konto? Anmelden</Link>
           </div>
-          <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-[#D8D0C2] lg:justify-start">
+          <ul className="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-[#D8D0C2] sm:mt-4 lg:justify-start">
             {TRUST.map((t) => <li key={t} className="flex items-center gap-1.5"><GiCheckMark className="h-4 w-4 text-[#9BD07A]" />{t}</li>)}
           </ul>
         </div>
-        <div className="mx-auto w-full max-w-lg">
+        <div className="mx-auto w-full max-w-lg lg:mx-0">
           <LandingDemoQuiz />
         </div>
       </div>
+      <LootStrip />
     </section>
   );
 }
 
 function LootStrip() {
   return (
-    <div className="chrome chrome-trim-b border-t-2 border-[#D9B45E]">
-      <dl className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-4 py-5 sm:grid-cols-4 sm:px-6" data-testid="landing-stats">
+    <div className="chrome relative z-10 mt-auto border-t-2 border-[#D9B45E]">
+      <dl className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-4 py-4 sm:grid-cols-4 sm:px-6 sm:py-5" data-testid="landing-stats">
         {STATS.map(({ value, label, Icon }) => (
           <div key={label} className="flex items-center gap-3 rounded-xl border border-white/10 bg-[#050403]/40 px-3 py-2.5 shadow-[inset_0_1px_2px_rgba(0,0,0,.4)]">
             <Icon className="icon-glint h-9 w-9 shrink-0 text-[#E8C46A]" />
@@ -192,7 +233,8 @@ function Reichskarte() {
     <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2">
       <div className="map-bg relative p-3">
         <img src={mapImg} alt="Handgezeichnete Karte Deutschlands als Spielbrett" className="w-full rounded-lg" loading="lazy" />
-        <span className="absolute left-6 top-6 flex items-center gap-1.5 rounded-full border-2 border-[#F6ECD2] bg-[#5B7A3A] px-3 py-1 text-sm font-semibold text-white shadow-[0_3px_0_rgba(0,0,0,.35)]"><GiKnightBanner className="h-4 w-4" />Saison 00 erobert</span>      </div>
+        <span className="absolute left-6 top-6 flex items-center gap-1.5 rounded-full border-2 border-[#F6ECD2] bg-[#5B7A3A] px-3 py-1 text-sm font-semibold text-white shadow-[0_3px_0_rgba(0,0,0,.35)]"><GiKnightBanner className="h-4 w-4" />Saison 00 erobert</span>
+      </div>
       <div>
         <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8A2F2F]">Reichskarte</p>
         <h2 className="mt-2 font-display text-4xl font-extrabold sm:text-5xl">Deine Eroberungen auf einen Blick</h2>
@@ -341,7 +383,8 @@ const FEATURES = [
 const PERKS = [
   { Icon: GiFlame, color: "#FFB25A", text: "Tages- und Serienziele mit Truhen-Belohnung" },
   { Icon: GiCrossedSwords, color: "#F2D27A", text: "Duelle gegen Lena, Max, Theophanu & den Kaiser-Bot" },
-  { Icon: GiCardPickup, color: "#E8C46A", text: "18 sammelbare Geschichtskarten im Profil" },];
+  { Icon: GiCardPickup, color: "#E8C46A", text: "18 sammelbare Geschichtskarten im Profil" },
+];
 
 const FAQ = [
   ["Kostet Deutsche Eroberung etwas?", "Nein. Das Spiel ist free-to-play. Du brauchst nur ein kostenloses Konto – keine Zahlung, keine Installation."],

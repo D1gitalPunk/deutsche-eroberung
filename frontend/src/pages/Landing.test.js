@@ -12,9 +12,11 @@ function renderLanding() {
 }
 
 describe("Landing", () => {
-  it("renders the chrome header, hero calls to action and stats", () => {
+  it("renders the chrome header, stretched hero slide, calls to action and stats", () => {
     const html = renderLanding();
     expect(html).toMatch(/<header class="chrome chrome-trim-b/);
+    expect(html).toContain('data-testid="landing-hero-slide"');
+    expect(html).toContain("min-h-[calc(100svh-4.125rem)]");
     expect(html).toContain('data-testid="landing-nav-play"');
     expect(html).toContain('data-testid="landing-play"');
     expect(html).toContain('data-testid="landing-stats"');
