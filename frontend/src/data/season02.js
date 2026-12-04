@@ -1,4 +1,34 @@
-import { IMG, q } from "@/data/helpers";
+import { IMG, q, articleQuestsFrom } from "@/data/helpers";
+import { withCheckpoints } from "@/data/articles/season02-checkpoints";
+import { ARTICLE_HEINRICH_I } from "@/data/articles/heinrich-i";
+import { ARTICLE_OTTO_GROSSE } from "@/data/articles/otto-grosse";
+import { ARTICLE_REICHSKIRCHE } from "@/data/articles/reichskirche";
+import { ARTICLE_THEOPHANU } from "@/data/articles/theophanu";
+import { ARTICLE_OTTO_III_HEINRICH_II } from "@/data/articles/otto-iii-heinrich-ii";
+import { ARTICLE_SALIER_SPEYER } from "@/data/articles/salier-speyer";
+import { ARTICLE_HEINRICH_III } from "@/data/articles/heinrich-iii";
+import { ARTICLE_CANOSSA } from "@/data/articles/canossa";
+import { ARTICLE_WORMSER_KONKORDAT } from "@/data/articles/wormser-konkordat";
+import { ARTICLE_BARBAROSSA } from "@/data/articles/barbarossa";
+import { ARTICLE_HEINRICH_LOEWE } from "@/data/articles/heinrich-loewe";
+import { ARTICLE_FRIEDRICH_II } from "@/data/articles/friedrich-ii";
+import { ARTICLE_ENDE_STAUFER } from "@/data/articles/ende-staufer";
+
+const SEO_ARTICLES = [
+  ARTICLE_HEINRICH_I,
+  ARTICLE_OTTO_GROSSE,
+  ARTICLE_REICHSKIRCHE,
+  ARTICLE_THEOPHANU,
+  ARTICLE_OTTO_III_HEINRICH_II,
+  ARTICLE_SALIER_SPEYER,
+  ARTICLE_HEINRICH_III,
+  ARTICLE_CANOSSA,
+  ARTICLE_WORMSER_KONKORDAT,
+  ARTICLE_BARBAROSSA,
+  ARTICLE_HEINRICH_LOEWE,
+  ARTICLE_FRIEDRICH_II,
+  ARTICLE_ENDE_STAUFER,
+].map(withCheckpoints);
 
 const ep = (id, num, title, period, summary) => ({ id, num, title, period, summary });
 
@@ -15,22 +45,11 @@ export const SEASON_02 = {
     ep("e02-6", 6, "Friedrich II. und das Ende der Staufer", "1194 – 1268", "Das „Staunen der Welt“ und ein jähes Ende."),
   ],
   articles: [
-    { id: "heinrich-i", episode: "e02-1", parent: null, title: "Heinrich I. – der erste Sachse auf dem Thron", summary: "919: Eine neue Dynastie.", body: ["919 wurde der Sachsenherzog Heinrich in Fritzlar zum König erhoben. Er verzichtete auf die kirchliche Salbung und band die Herzöge durch Freundschaftsbündnisse an sich.", "Gegen die ungarischen Reiterheere schloss er einen Waffenstillstand, baute Burgen aus und besiegte die Ungarn 933 bei Riade."], sources: ["Widukind von Corvey, Sachsengeschichte", "Giese, W.: Heinrich I., 2008"] },
-    { id: "otto-grosse", episode: "e02-1", parent: null, title: "Otto der Große", summary: "Lechfeld 955 und Kaiserkrönung 962.", body: ["Otto I. wurde 936 in Aachen gekrönt. 955 besiegte er die Ungarn auf dem Lechfeld bei Augsburg; danach endeten deren Streifzüge, und die Ungarn wurden im Karpatenbecken sesshaft.", "Am 2. Februar 962 krönte ihn Papst Johannes XII. in Rom zum Kaiser. 968 gründete Otto das Erzbistum Magdeburg; er starb 973 in Memleben."], sources: ["Althoff, G.: Die Ottonen, 2013", "Kulturhistorisches Museum Magdeburg"] },
-    { id: "reichskirche", episode: "e02-1", parent: "otto-grosse", title: "Das Reichskirchensystem", summary: "Bischöfe als Stützen des Königs.", body: ["Die Ottonen statteten Bischöfe und Reichsäbte mit Land und Rechten aus. Da geistliche Ämter nicht vererbt wurden, blieben diese Güter dem König verbunden.", "Die Forschung spricht vom „ottonisch-salischen Reichskirchensystem“ – ein Begriff, dessen Geschlossenheit heute kritisch diskutiert wird."], sources: ["Schieffer, R.: Der geschichtliche Ort der ottonisch-salischen Reichskirchenpolitik, 1998"] },
-    { id: "theophanu", episode: "e02-2", parent: null, title: "Theophanu – Kaiserin aus Byzanz", summary: "Eine Regentin mit Weitblick.", body: ["972 heiratete Otto II. in Rom die byzantinische Prinzessin Theophanu. Ihre prachtvolle Heiratsurkunde ist erhalten.", "Als Otto II. 983 starb, war Otto III. erst drei Jahre alt. Theophanu führte bis zu ihrem Tod 991 die Regentschaft und sicherte ihm den Thron."], sources: ["Niedersächsisches Landesarchiv Wolfenbüttel (Heiratsurkunde)", "Euw, A. v. (Hg.): Kaiserin Theophanu, 1991"] },
-    { id: "otto-iii-heinrich-ii", episode: "e02-2", parent: null, title: "Otto III. und Heinrich II.", summary: "Rom-Träume und Bamberg.", body: ["Otto III. träumte von einer Erneuerung des Römischen Reiches. Im Jahr 1000 reiste er nach Gnesen und förderte die Gründung des polnischen Erzbistums. Er starb 1002 mit nur 21 Jahren.", "Sein Nachfolger Heinrich II. gründete 1007 das Bistum Bamberg. Mit ihm und seiner Frau Kunigunde – beide später heiliggesprochen – endete 1024 die Dynastie der Ottonen."], sources: ["Staatsbibliothek Bamberg", "Weinfurter, S.: Heinrich II., 1999"] },
-    { id: "salier-speyer", episode: "e02-3", parent: null, title: "Die Salier und der Speyerer Dom", summary: "Eine Grablege für eine Dynastie.", body: ["1024 wählten die Großen den Franken Konrad II. zum König – der erste Salier. 1033 gewann er das Königreich Burgund hinzu.", "Um 1030 ließ Konrad den Dom zu Speyer beginnen, die größte erhaltene romanische Kirche der Welt und Grablege der salischen Kaiser. Seit 1981 ist er UNESCO-Welterbe."], sources: ["Domkapitel Speyer", "Weinfurter, S.: Das Jahrhundert der Salier, 2004"] },
-    { id: "heinrich-iii", episode: "e02-3", parent: "salier-speyer", title: "Heinrich III. und die Kirchenreform", summary: "Ein Kaiser setzt Päpste ab.", body: ["Heinrich III. ließ 1046 auf der Synode von Sutri drei rivalisierende Päpste absetzen und unterstützte reformorientierte Päpste aus dem Reich.", "Die von ihm geförderte Kirchenreform wandte sich bald gegen den Einfluss der Laien – auch des Kaisers – auf die Kirche."], sources: ["Boshof, E.: Die Salier, 2008"] },
-    { id: "canossa", episode: "e02-4", parent: null, title: "Der Gang nach Canossa (1077)", summary: "Buße im Schnee.", body: ["Papst Gregor VII. bestritt das Recht von Laien, Bischöfe einzusetzen (Investitur). Als Heinrich IV. ihn 1076 für abgesetzt erklärte, bannte der Papst den König.", "Im Januar 1077 erschien Heinrich als Büßer vor der Burg Canossa der Markgräfin Mathilde und wurde vom Bann gelöst. „Nach Canossa gehen“ wurde zum Sprichwort für eine demütigende Unterwerfung."], sources: ["Lampert von Hersfeld, Annalen", "Weinfurter, S.: Canossa, 2006"] },
-    { id: "wormser-konkordat", episode: "e02-4", parent: null, title: "Das Wormser Konkordat (1122)", summary: "Ein Kompromiss nach 50 Jahren Streit.", body: ["Heinrich V. und Papst Calixt II. einigten sich 1122 in Worms: Der Kaiser verzichtete auf die Investitur mit Ring und Stab, durfte Bischöfe aber mit dem Zepter in ihre weltlichen Rechte einsetzen.", "Mit Heinrich V. starben die Salier 1125 aus."], sources: ["MGH Constitutiones I, Nr. 107–108"] },
-    { id: "barbarossa", episode: "e02-5", parent: null, title: "Friedrich I. Barbarossa", summary: "Der Kaiser mit dem roten Bart.", body: ["1138 wurde Konrad III. erster König aus dem Haus der Staufer. Sein Neffe Friedrich I., wegen seines roten Bartes „Barbarossa“ genannt, wurde 1152 König und 1155 Kaiser.", "In Italien kämpfte er lange gegen die lombardischen Städte und unterlag ihnen 1176 bei Legnano. Auf dem Dritten Kreuzzug ertrank er 1190 im Fluss Saleph. Die Sage lässt ihn im Kyffhäuser schlafen."], sources: ["Görich, K.: Friedrich Barbarossa, 2011"] },
-    { id: "heinrich-loewe", episode: "e02-5", parent: "barbarossa", title: "Heinrich der Löwe", summary: "Der mächtigste Fürst neben dem Kaiser.", body: ["Der Welfe Heinrich der Löwe war Herzog von Sachsen und Bayern. 1158 wird München erstmals erwähnt, 1159 gründete er Lübeck neu.", "Nachdem er Barbarossa die Gefolgschaft verweigert hatte, wurden ihm 1180 seine Herzogtümer aberkannt. Sein Löwendenkmal steht bis heute in Braunschweig."], sources: ["Ehlers, J.: Heinrich der Löwe, 2008", "Burg Dankwarderode, Braunschweig"] },
-    { id: "friedrich-ii", episode: "e02-6", parent: null, title: "Friedrich II. – „Staunen der Welt“", summary: "Ein Kaiser zwischen Sizilien und Deutschland.", body: ["Friedrich II. (1194–1250) wuchs in Palermo auf. Er sprach mehrere Sprachen, schrieb ein Buch über die Falkenjagd und erwarb 1229 Jerusalem durch Verhandlungen statt durch Krieg.", "Den deutschen Fürsten überließ er wichtige Rechte (1220 und 1231/32) – ein Schritt zur Stärkung der Landesherrschaften."], sources: ["Stürner, W.: Friedrich II., 2009"] },
-    { id: "ende-staufer", episode: "e02-6", parent: "friedrich-ii", title: "Konradin und das Interregnum", summary: "Das Ende einer Dynastie.", body: ["Nach Friedrichs Tod 1250 zerfiel die staufische Macht. Der letzte Staufer Konradin wurde 1268 mit 16 Jahren in Neapel hingerichtet.", "Die Zeit bis 1273, in der kein allgemein anerkannter König regierte, nennt man Interregnum („Zwischenherrschaft“)."], sources: ["Hechelhammer, B.: Konradin, 2008"] },
+    ...SEO_ARTICLES,
   ],
   films: [{ title: "Canossa – der Gang im Schnee", status: "geplant" }, { title: "Barbarossa und der Kyffhäuser", status: "geplant" }],
   quests: [
+    ...articleQuestsFrom(SEO_ARTICLES),
     { id: "q02-1", episode: "e02-1", title: "Quest: Ein Sachse wird Kaiser", status: "aktiv", questions: [
       q("Wo wurde Heinrich I. 919 zum König erhoben?", ["Aachen", "Fritzlar", "Magdeburg", "Mainz"], 1, "In Fritzlar in Nordhessen."),
       q("Worauf verzichtete Heinrich I. bei seiner Erhebung?", ["Auf die Krone", "Auf die kirchliche Salbung", "Auf das Herzogtum Sachsen", "Auf ein Heer"], 1, "Er wollte sich nicht an die Kirche binden."),

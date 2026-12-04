@@ -58,7 +58,7 @@ function TrophyRecord({ trophies, won, draw, lost, className = "" }) {
 
 export default function Duel() {
   const { eras, finishDuel, player } = useStore();
-  const season = useGuideSeason();
+  const guide = useGuideSeason();
   useScene(DUELL_ART, "duel-backdrop");
   const [opp, setOpp] = useState(null);
   const [stage, setStage] = useState("pick");
@@ -143,7 +143,7 @@ export default function Duel() {
         <div className="mt-1 flex items-end justify-between gap-3 border-t-2 border-[#C9A45C]/60 pt-1.5 sm:mt-3 sm:pt-2">
           <div className="flex min-w-0 items-end gap-2 sm:gap-3" data-testid="duel-guide">
             <img
-              src={guideSrc({ pose: "happy", season })}
+              src={guideSrc({ pose: "happy", season: guide.season, episode: guide.episode })}
               alt="Dein Begleiter"
               className={`h-14 sm:h-20 ${GUIDE_IMG_CLASS}`}
               data-testid="duel-guide-img"

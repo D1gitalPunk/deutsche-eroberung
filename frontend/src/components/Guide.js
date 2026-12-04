@@ -5,8 +5,8 @@ export const GUIDE_IMG_CLASS =
   "shrink-0 select-none [filter:drop-shadow(0_0_1.5px_#F6ECD2)_drop-shadow(0_6px_8px_rgba(42,30,20,.3))]";
 
 export const Guide = ({ pose = "happy", text, size = 120, className = "", testId = "guide", season }) => {
-  const contextSeason = useGuideSeason();
-  const src = guideSrc({ pose, season: season || contextSeason });
+  const current = useGuideSeason();
+  const src = guideSrc({ pose, season: season || current.season, episode: current.episode });
   return (
     <div className={`flex items-end gap-3 ${className}`} data-testid={testId}>
       <motion.img key={src} src={src} alt="Dein Begleiter" style={{ height: size }} className={GUIDE_IMG_CLASS}

@@ -50,7 +50,7 @@ export const LevelPath = ({ era, onOpen }) => {
           >
             {current && (
               <img
-                src={guideSrc({ pose: "happy", season: era.num })}
+                src={guideSrc({ pose: "happy", season: era.num, episode: l.id })}
                 alt=""
                 aria-hidden="true"
                 data-testid="path-guide"

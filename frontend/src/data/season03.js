@@ -1,4 +1,32 @@
-import { IMG, q } from "@/data/helpers";
+import { IMG, q, articleQuestsFrom } from "@/data/helpers";
+import { withCheckpoints } from "@/data/articles/season03-checkpoints";
+import { ARTICLE_RUDOLF } from "@/data/articles/rudolf";
+import { ARTICLE_SACHSENSPIEGEL } from "@/data/articles/sachsenspiegel";
+import { ARTICLE_KARL_IV } from "@/data/articles/karl-iv";
+import { ARTICLE_GOLDENE_BULLE } from "@/data/articles/goldene-bulle";
+import { ARTICLE_HANSE } from "@/data/articles/hanse";
+import { ARTICLE_STRALSUND } from "@/data/articles/stralsund";
+import { ARTICLE_PEST } from "@/data/articles/pest";
+import { ARTICLE_POGROME } from "@/data/articles/pogrome";
+import { ARTICLE_UNIVERSITAETEN } from "@/data/articles/universitaeten";
+import { ARTICLE_KONSTANZ } from "@/data/articles/konstanz";
+import { ARTICLE_GUTENBERG } from "@/data/articles/gutenberg";
+import { ARTICLE_MAXIMILIAN } from "@/data/articles/maximilian";
+
+const SEO_ARTICLES = [
+  ARTICLE_RUDOLF,
+  ARTICLE_SACHSENSPIEGEL,
+  ARTICLE_KARL_IV,
+  ARTICLE_GOLDENE_BULLE,
+  ARTICLE_HANSE,
+  ARTICLE_STRALSUND,
+  ARTICLE_PEST,
+  ARTICLE_POGROME,
+  ARTICLE_UNIVERSITAETEN,
+  ARTICLE_KONSTANZ,
+  ARTICLE_GUTENBERG,
+  ARTICLE_MAXIMILIAN,
+].map(withCheckpoints);
 
 const ep = (id, num, title, period, summary) => ({ id, num, title, period, summary });
 
@@ -15,21 +43,11 @@ export const SEASON_03 = {
     ep("e03-6", 6, "Gutenberg und Maximilian", "1450 – 1500", "Buchdruck, „letzter Ritter“ und eine Reichsreform."),
   ],
   articles: [
-    { id: "rudolf", episode: "e03-1", parent: null, title: "Rudolf I. von Habsburg", summary: "Das Ende des Interregnums.", body: ["1273 wählten die Fürsten den schwäbischen Grafen Rudolf von Habsburg zum König – wohl auch, weil er ihnen nicht zu mächtig erschien.", "1278 besiegte er König Ottokar II. von Böhmen in der Schlacht auf dem Marchfeld (bei Dürnkrut). Danach gingen Österreich und die Steiermark an die Habsburger – der Grundstein ihrer jahrhundertelangen Macht."], sources: ["Krieger, K.-F.: Rudolf von Habsburg, 2003"] },
-    { id: "sachsenspiegel", episode: "e03-1", parent: "rudolf", title: "Der Sachsenspiegel", summary: "Das bekannteste Rechtsbuch des Mittelalters.", body: ["Eike von Repgow schrieb um 1220–1235 das in Sachsen geltende Gewohnheitsrecht auf – erstmals in deutscher Sprache statt in Latein.", "Bebilderte Handschriften zeigen, wie Recht damals verstanden wurde. Der Sachsenspiegel wirkte in Teilen bis ins 19. Jahrhundert nach."], sources: ["Universitätsbibliothek Heidelberg, Cod. Pal. germ. 164"] },
-    { id: "karl-iv", episode: "e03-2", parent: null, title: "Karl IV. und Prag", summary: "Ein Luxemburger baut eine Residenz.", body: ["Karl IV. aus dem Haus Luxemburg machte Prag zu seiner Residenz. 1348 gründete er dort die erste Universität Mitteleuropas.", "Unter ihm entstanden die Prager Neustadt, die Karlsbrücke und die Burg Karlštejn als Aufbewahrungsort der Reichskleinodien."], sources: ["Seibt, F.: Karl IV., 2003"] },
-    { id: "goldene-bulle", episode: "e03-2", parent: null, title: "Die Goldene Bulle (1356)", summary: "Das „Grundgesetz“ des Reiches.", body: ["Das 1356 in Nürnberg und Metz erlassene Gesetz legte fest: Sieben Kurfürsten wählen den König mit Mehrheit – die Erzbischöfe von Mainz, Köln und Trier, der König von Böhmen, der Pfalzgraf bei Rhein, der Herzog von Sachsen und der Markgraf von Brandenburg.", "Gewählt wurde in Frankfurt, gekrönt in Aachen. Ihren Namen hat die Urkunde vom goldenen Siegel. Seit 2013 gehört sie zum UNESCO-Weltdokumentenerbe."], sources: ["Hergemöller, B.-U.: Die Goldene Bulle, 2006", "Institut für Stadtgeschichte Frankfurt"] },
-    { id: "hanse", episode: "e03-3", parent: null, title: "Die Hanse", summary: "Ein Bund von Kaufleuten und Städten.", body: ["Die Hanse war ein Zusammenschluss von Kaufleuten und später fast 200 Städten im Nord- und Ostseeraum. Lübeck galt als „Königin der Hanse“; 1356 trat dort der erste allgemeine Hansetag zusammen.", "Wichtige Niederlassungen (Kontore) waren der Stalhof in London, Brügge, Bryggen in Bergen und der Peterhof in Nowgorod. Typisches Schiff war die Kogge."], sources: ["Europäisches Hansemuseum Lübeck", "Hammel-Kiesow, R.: Die Hanse, 2014"] },
-    { id: "stralsund", episode: "e03-3", parent: "hanse", title: "Stralsunder Frieden und Störtebeker", summary: "Macht und Piraterie auf See.", body: ["Im Krieg gegen den dänischen König Waldemar IV. setzte sich die Hanse durch. Der Stralsunder Frieden von 1370 markiert den Höhepunkt ihrer Macht.", "Die Seeräuber der Vitalienbrüder bedrohten den Handel. Ihr bekanntester Anführer, Klaus Störtebeker, wurde der Überlieferung nach um 1401 in Hamburg hingerichtet. Der letzte Hansetag fand 1669 statt."], sources: ["Puhle, M.: Die Vitalienbrüder, 2012"] },
-    { id: "pest", episode: "e03-4", parent: null, title: "Der Schwarze Tod", summary: "Die große Pest von 1347–1351.", body: ["Die Pest erreichte 1348/49 das Reich. In Europa starb etwa ein Drittel der Bevölkerung, in manchen Städten mehr.", "Geißler zogen durch das Land und versuchten, Gottes Strafe durch öffentliche Selbstgeißelung abzuwenden. Ganze Dörfer verödeten; Löhne stiegen, weil Arbeitskräfte fehlten."], sources: ["Bergdolt, K.: Der Schwarze Tod in Europa, 2017"] },
-    { id: "pogrome", episode: "e03-4", parent: "pest", title: "Die Pestpogrome 1348–1350", summary: "Verfolgung auf Grundlage einer Lüge.", body: ["Juden wurden fälschlich beschuldigt, Brunnen vergiftet zu haben. In zahlreichen Städten – etwa Straßburg, Erfurt, Mainz und Köln – wurden jüdische Gemeinden ermordet oder vertrieben, oft noch bevor die Pest die Stadt erreichte.", "Der 1998 entdeckte Erfurter Schatz wurde vermutlich 1349 von einem jüdischen Kaufmann versteckt. Die Alte Synagoge Erfurt gehört seit 2023 zum UNESCO-Welterbe."], sources: ["Haverkamp, A. (Hg.): Geschichte der Juden im Mittelalter, 2002", "Alte Synagoge Erfurt"] },
-    { id: "universitaeten", episode: "e03-5", parent: null, title: "Die ersten Universitäten", summary: "Von Prag bis Leipzig.", body: ["Nach Prag (1348) und Wien (1365) wurde 1386 in Heidelberg die älteste Universität im heutigen Deutschland gegründet. Es folgten Köln (1388), Erfurt (eröffnet 1392) und Leipzig (1409).", "Studiert wurden zunächst die „freien Künste“, danach Theologie, Recht oder Medizin – auf Latein."], sources: ["Universität Heidelberg, Universitätsarchiv", "Rüegg, W. (Hg.): Geschichte der Universität in Europa, Bd. 1, 1993"] },
-    { id: "konstanz", episode: "e03-5", parent: null, title: "Das Konzil von Konstanz (1414–1418)", summary: "Drei Päpste, ein Konzil.", body: ["Zeitweise beanspruchten drei Päpste die Kirchenführung. Auf Betreiben König Sigismunds trat in Konstanz ein Konzil zusammen, das 1417 mit Martin V. einen allgemein anerkannten Papst wählte.", "Der böhmische Reformer Jan Hus wurde 1415 trotz zugesichertem Geleit als Ketzer verbrannt. Daraufhin brachen in Böhmen die Hussitenkriege aus."], sources: ["Rosgartenmuseum Konstanz", "Braun, K.-H. u. a. (Hg.): Das Konstanzer Konzil, 2013"] },
-    { id: "gutenberg", episode: "e03-6", parent: null, title: "Gutenberg und der Buchdruck", summary: "Eine Medienrevolution aus Mainz.", body: ["Johannes Gutenberg entwickelte in Mainz den Druck mit beweglichen Metalllettern. Um 1454 war seine 42-zeilige Bibel fertig, gedruckt in etwa 180 Exemplaren.", "Der Buchdruck verbreitete sich rasch: Um 1500 gab es Druckereien in rund 250 europäischen Städten. Er war eine Voraussetzung für die schnelle Ausbreitung der Reformation."], sources: ["Gutenberg-Museum Mainz", "Füssel, S.: Gutenberg und seine Wirkung, 1999"] },
-    { id: "maximilian", episode: "e03-6", parent: null, title: "Maximilian I. und die Reichsreform", summary: "Der „letzte Ritter“.", body: ["1477 heiratete der Habsburger Maximilian Maria von Burgund und gewann damit reiche Gebiete in den Niederlanden. Er gilt als „letzter Ritter“, förderte aber zugleich moderne Kriegsführung und die Post.", "Der Wormser Reichstag von 1495 verkündete den Ewigen Landfrieden, der die Fehde verbot, und schuf das Reichskammergericht. Um diese Zeit kam die Bezeichnung „Heiliges Römisches Reich Deutscher Nation“ auf."], sources: ["Hollegger, M.: Maximilian I., 2005"] },
+    ...SEO_ARTICLES,
   ],
   films: [{ title: "Die Hanse – Macht der Kaufleute", status: "geplant" }, { title: "Gutenberg in 3 Minuten", status: "geplant" }],
   quests: [
+    ...articleQuestsFrom(SEO_ARTICLES),
     { id: "q03-1", episode: "e03-1", title: "Quest: Der Habsburger", status: "aktiv", questions: [
       q("Wann wurde Rudolf von Habsburg zum König gewählt?", ["1250", "1273", "1291", "1356"], 1, "Das Interregnum war damit beendet."),
       q("Woher stammten die Habsburger ursprünglich?", ["Aus Österreich", "Aus dem Südwesten des Reiches (Aargau/Schwaben)", "Aus Böhmen", "Aus Sachsen"], 1, "Die Habsburg liegt im heutigen Schweizer Kanton Aargau."),

@@ -31,10 +31,11 @@ describe("Landing", () => {
     expect(html).not.toContain('data-testid="landing-demo-result"');
   });
 
-  it("shows one season card per era with season art and a locked state for unplayable seasons", () => {
+  it("shows one season card per era with season art and playable level badges", () => {
     const html = renderLanding();
     ERAS.forEach((era) => expect(html).toContain(`data-testid="landing-era-${era.id}"`));
     expect(html).toContain("season-00-phone.webp");
-    expect(html).toContain("Demnächst");
+    expect(html).toContain("Level");
+    expect(html).not.toContain("Demnächst");
   });
 });

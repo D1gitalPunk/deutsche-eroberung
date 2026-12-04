@@ -6,6 +6,14 @@ import { ARTICLE_BONIFATIUS } from "@/data/articles/bonifatius";
 import { ARTICLE_PIPPIN } from "@/data/articles/pippin";
 import { ARTICLE_KARL_FELDZUEGE } from "@/data/articles/karl-feldzuege";
 import { ARTICLE_SACHSENKRIEGE } from "@/data/articles/sachsenkriege";
+import { ARTICLE_KARL_DER_GROSSE } from "@/data/articles/karl-der-grosse";
+import { ARTICLE_AACHEN } from "@/data/articles/aachen";
+import { ARTICLE_RENAISSANCE } from "@/data/articles/renaissance";
+import { ARTICLE_LUDWIG_FROMME } from "@/data/articles/ludwig-fromme";
+import { ARTICLE_VERDUN } from "@/data/articles/verdun";
+import { ARTICLE_OSTFRANKEN } from "@/data/articles/ostfranken";
+import { ARTICLE_NORMANNEN_UNGARN } from "@/data/articles/normannen-ungarn";
+import { withCheckpoints } from "@/data/articles/season01-checkpoints";
 
 const SEO_ARTICLES = [
   ARTICLE_CHLODWIG,
@@ -15,7 +23,14 @@ const SEO_ARTICLES = [
   ARTICLE_PIPPIN,
   ARTICLE_KARL_FELDZUEGE,
   ARTICLE_SACHSENKRIEGE,
-];
+  ARTICLE_KARL_DER_GROSSE,
+  ARTICLE_AACHEN,
+  ARTICLE_RENAISSANCE,
+  ARTICLE_LUDWIG_FROMME,
+  ARTICLE_VERDUN,
+  ARTICLE_OSTFRANKEN,
+  ARTICLE_NORMANNEN_UNGARN,
+].map(withCheckpoints);
 
 const ep = (id, num, title, period, summary) => ({ id, num, title, period, summary });
 
@@ -33,13 +48,6 @@ export const SEASON_01 = {
   ],
   articles: [
     ...SEO_ARTICLES,
-    { id: "karl-der-grosse", episode: "e01-4", parent: null, title: "Die Kaiserkrönung 800", summary: "Weihnachten in Rom.", body: ["Am 25. Dezember 800 krönte Papst Leo III. Karl in der Peterskirche zum Kaiser. Damit beanspruchte der Westen erstmals seit 476 wieder ein Kaisertum – zum Missfallen von Byzanz.", "Karl regierte über Grafen und kontrollierte sie durch Königsboten (missi dominici). Er starb 814 in Aachen."], sources: ["Fried, J.: Karl der Große, 2013"] },
-    { id: "aachen", episode: "e01-4", parent: "karl-der-grosse", title: "Aachen – Residenz des Kaisers", summary: "Pfalzkapelle und Machtzentrum.", body: ["Aachen wurde zur bevorzugten Pfalz Karls. Die Pfalzkapelle, heute Kern des Aachener Doms, ist seit 1978 UNESCO-Welterbe – als erstes deutsches Denkmal überhaupt.", "Bis 1531 wurden hier rund 30 deutsche Könige gekrönt."], sources: ["Domkapitel Aachen"] },
-    { id: "renaissance", episode: "e01-4", parent: null, title: "Die karolingische Renaissance", summary: "Schrift, Schulen und Gelehrte.", body: ["Mit der Admonitio generalis (789) forderte Karl Schulen an Klöstern und Bischofssitzen. An seinen Hof holte er Gelehrte wie Alkuin von York und Paulus Diaconus.", "Die neue karolingische Minuskel machte Texte besser lesbar – sie ist ein Vorläufer unserer heutigen Kleinbuchstaben. Viele antike Texte sind nur durch karolingische Abschriften erhalten."], sources: ["McKitterick, R.: Charlemagne, 2008"] },
-    { id: "ludwig-fromme", episode: "e01-5", parent: null, title: "Ludwig der Fromme", summary: "Ein Kaiser und seine streitenden Söhne.", body: ["Karls Sohn Ludwig regierte 814–840. Mit der Ordinatio imperii (817) wollte er die Reichseinheit unter seinem ältesten Sohn Lothar sichern.", "Als er seinem jüngsten Sohn Karl (dem Kahlen) ein Erbe verschaffen wollte, erhoben sich die älteren Söhne mehrfach gegen den Vater."], sources: ["Boshof, E.: Ludwig der Fromme, 1996"] },
-    { id: "verdun", episode: "e01-5", parent: null, title: "Straßburger Eide und Vertrag von Verdun", summary: "Die Dreiteilung des Karolingerreichs.", body: ["Nach der blutigen Schlacht von Fontenoy (841) verbündeten sich Ludwig der Deutsche und Karl der Kahle 842 mit den Straßburger Eiden – überliefert in Altfranzösisch und Althochdeutsch, frühe Zeugnisse beider Sprachen.", "843 teilten die Brüder das Reich in Verdun: Karl erhielt den Westen, Ludwig den Osten, Lothar I. das Mittelreich mit der Kaiserwürde."], sources: ["Nithard, Historiae", "Schieffer, R.: Die Karolinger, 2014"] },
-    { id: "ostfranken", episode: "e01-6", parent: null, title: "Das Ostfrankenreich", summary: "Von Ludwig dem Deutschen bis Heinrich I.", body: ["Ludwig der Deutsche herrschte bis 876. Mit den Verträgen von Meersen (870) und Ribemont (880) kam Lothringen weitgehend zum Osten.", "911 starb mit Ludwig dem Kind der letzte ostfränkische Karolinger. Die Großen wählten den Franken Konrad I.; 919 folgte der Sachsenherzog Heinrich I. – Beginn der Ottonen."], sources: ["Hartmann, W.: Ludwig der Deutsche, 2002"] },
-    { id: "normannen-ungarn", episode: "e01-6", parent: "ostfranken", title: "Normannen und Ungarn", summary: "Bedrohungen von außen.", body: ["845 plünderten Wikinger Hamburg, das Erzbistum wurde nach Bremen verlegt. Normannische Flotten fuhren Rhein und Seine hinauf.", "Ab 899 unternahmen ungarische Reiterkrieger Streifzüge bis nach Bayern, Sachsen und Burgund; 907 unterlag ein bayerisches Heer bei Pressburg. Die Abwehr dieser Gefahren stärkte die regionalen Herzogtümer."], sources: ["Bowlus, C.: The Battle of Lechfeld and its Aftermath, 2006"] },
   ],
   films: [{ title: "Karl der Große in 5 Minuten", status: "in Produktion" }, { title: "Verdun 843 – ein Reich zerfällt", status: "geplant" }],
   quests: [

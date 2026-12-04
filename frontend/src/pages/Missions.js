@@ -45,11 +45,11 @@ export default function Missions() {
 }
 
 function MissionsHead({ guideText }) {
-  const season = useGuideSeason();
+  const guide = useGuideSeason();
   return (
     <div className="card-game flex items-end gap-3 px-3 pt-2 sm:gap-4 sm:px-5 sm:pt-3" data-testid="missions-guide">
       <img
-        src={guideSrc({ pose: "thinking", season })}
+        src={guideSrc({ pose: "thinking", season: guide.season, episode: guide.episode })}
         alt="Dein Begleiter"
         className={`mb-2 h-16 sm:mb-3 sm:h-24 ${GUIDE_IMG_CLASS}`}
         data-testid="missions-guide-img"

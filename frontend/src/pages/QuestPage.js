@@ -104,9 +104,10 @@ const Quest = ({ eraId, questId }) => {
 export default function QuestPage() {
   const { eraId, questId } = useParams();
   const { eras } = useStore();
-  const seasonNum = eras.find((e) => e.id === eraId)?.num;
+  const era = eras.find((e) => e.id === eraId);
+  const quest = era?.quests?.find((item) => item.id === questId);
   return (
-    <GuideSeason num={seasonNum}>
+    <GuideSeason num={era?.num} episode={quest?.episode}>
       <Quest key={questId} eraId={eraId} questId={questId} />
     </GuideSeason>
   );

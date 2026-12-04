@@ -21,6 +21,7 @@ import { PromoStrip, PromoRow } from "@/components/article/promo";
 import { ArticleCampaign } from "@/components/article/article-campaign";
 import { useScene } from "@/components/SceneBackdrop";
 import { sceneForArticle } from "@/lib/scene-for";
+import { GuideSeason } from "@/lib/guide";
 
 export default function ArticlePage() {
   const { eraId, articleId } = useParams();
@@ -57,7 +58,11 @@ export default function ArticlePage() {
     : `/registrieren?next=${encodeURIComponent(`/spiel/epoche/${era.id}/quest/${quest?.id}`)}`;
 
   if (isAuthenticated && art.checkpoints?.length) {
-    return <ArticleCampaign era={era} art={art} seo={seo} products={products} basePath={basePath} />;
+    return (
+      <GuideSeason num={era.num} episode={art.episode}>
+        <ArticleCampaign era={era} art={art} seo={seo} products={products} basePath={basePath} />
+      </GuideSeason>
+    );
   }
 
   return (

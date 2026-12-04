@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { seasonArt } from "@/assets/seasons";
 import { DUELL_ART, MISSIONEN_ART, PROFIL_ART, RANGLISTE_ART } from "@/assets/scenes";
 import { preloadImage, preloadScene } from "@/components/SceneBackdrop";
-import { GUIDE_POSES, guideSrc, useCurrentSeasonNum } from "@/lib/guide";
+import { GUIDE_POSES, guideSrc, useCurrentLevel } from "@/lib/guide";
 
 /**
  * Once the game shell is idle, fetch the art the next tab switch will need:
@@ -10,7 +10,7 @@ import { GUIDE_POSES, guideSrc, useCurrentSeasonNum } from "@/lib/guide";
  * the Profil palace and the current guide's poses.
  */
 export function useWarmGameArt() {
-  const season = useCurrentSeasonNum();
+  const { season, episode } = useCurrentLevel();
 
   useEffect(() => {
     const warm = () => {
@@ -19,7 +19,7 @@ export function useWarmGameArt() {
       preloadScene(DUELL_ART);
       preloadScene(RANGLISTE_ART);
       preloadScene(PROFIL_ART);
-      GUIDE_POSES.forEach((pose) => preloadImage(guideSrc({ pose, season })));
+      GUIDE_POSES.forEach((pose) => preloadImage(guideSrc({ pose, season, episode })));
     };
     if ("requestIdleCallback" in window) {
       const id = window.requestIdleCallback(warm, { timeout: 1500 });
@@ -27,5 +27,5 @@ export function useWarmGameArt() {
     }
     const timer = window.setTimeout(warm, 300);
     return () => window.clearTimeout(timer);
-  }, [season]);
+  }, [season, episode]);
 }

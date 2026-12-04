@@ -28,11 +28,45 @@ function wordCount(text) {
 }
 
 describe("buildSeasonSeo", () => {
-  it("marks empty seasons as noindex", () => {
-    const empty = ERAS.find((e) => e.id === "epoche-05");
-    const seo = buildSeasonSeo(empty);
+  it("marks seasons without articles as noindex", () => {
+    const seo = buildSeasonSeo({
+      id: "epoche-xx",
+      num: "xx",
+      title: "Leere Test-Saison",
+      overview: "Nur für den noindex-Test.",
+      articles: [],
+    });
     expect(seo.noindex).toBe(true);
-    expect(seo.title).toContain("Absolutismus");
+  });
+
+  it("indexes the filled Bundesrepublik heute season", () => {
+    const era = ERAS.find((e) => e.id === "epoche-11");
+    const seo = buildSeasonSeo(era);
+    expect(seo.noindex).toBe(false);
+    expect(seo.title).toMatch(/Bundesrepublik|heute/);
+    expect(era.articles.length).toBe(9);
+  });
+
+  it("indexes the filled Weimar season", () => {
+    const era = ERAS.find((e) => e.id === "epoche-08");
+    const seo = buildSeasonSeo(era);
+    expect(seo.noindex).toBe(false);
+    expect(seo.title).toContain("Weimar");
+  });
+
+  it("indexes the filled NS-Zeit season", () => {
+    const era = ERAS.find((e) => e.id === "epoche-09");
+    const seo = buildSeasonSeo(era);
+    expect(seo.noindex).toBe(false);
+    expect(seo.title).toMatch(/NS|Weltkrieg/);
+    expect(era.sensitive).toBe(true);
+  });
+
+  it("indexes the filled Kaiserreich season", () => {
+    const era = ERAS.find((e) => e.id === "epoche-07");
+    const seo = buildSeasonSeo(era);
+    expect(seo.noindex).toBe(false);
+    expect(seo.title).toContain("Kaiserreich");
   });
 
   it("indexes seasons with articles", () => {

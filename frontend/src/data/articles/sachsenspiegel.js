@@ -1,0 +1,144 @@
+import { q } from "@/data/helpers";
+
+/** SEO long-form article: Der Sachsenspiegel (Saison 03 / Folge 1) */
+export const ARTICLE_SACHSENSPIEGEL = {
+  id: "sachsenspiegel",
+  episode: "e03-1",
+  parent: "rudolf",
+  title: "Der Sachsenspiegel",
+  headline: "Sachsenspiegel: Eike von Repgow, deutsche Rechtssprache und Handschriften",
+  summary:
+    "Eike von Repgow schrieb um 1220–1235 das in Sachsen geltende Gewohnheitsrecht auf – erstmals in deutscher Sprache statt in Latein. Bebilderte Handschriften zeigen Rechtsvorstellungen der Zeit; Teile wirkten bis ins 19. Jahrhundert nach.",
+  seo: {
+    title: "Sachsenspiegel: Eike von Repgow & deutsches Recht | Deutsche Eroberung",
+    description:
+      "Der Sachsenspiegel des Eike von Repgow (um 1220–1235): Gewohnheitsrecht auf Deutsch, bebilderte Handschriften und Nachwirkung bis ins 19. Jahrhundert.",
+    image: "/articles/sachsenspiegel/hero.svg",
+    published: "2026-12-04",
+    updated: "2026-12-04",
+  },
+  answer: {
+    heading: "Was ist der Sachsenspiegel?",
+    text:
+      "Der Sachsenspiegel ist das bekannteste Rechtsbuch des Mittelalters im deutschsprachigen Raum. Eike von Repgow zeichnete um 1220–1235 sächsisches Gewohnheitsrecht erstmals auf Deutsch auf; bebilderte Handschriften erklären die Rechtsvorstellungen der Zeit.",
+  },
+  takeaways: [
+    "Autor ist Eike von Repgow; Entstehung um 1220–1235.",
+    "Er schrieb geltendes Gewohnheitsrecht in Sachsen auf.",
+    "Neu war die deutsche Sprache statt Latein.",
+    "Bebilderte Handschriften zeigen, wie Recht verstanden wurde.",
+    "Teile des Sachsenspiegels wirkten bis ins 19. Jahrhundert nach.",
+  ],
+  glossary: [
+    { term: "Eike von Repgow", text: "Verfasser des Sachsenspiegels; schrieb um 1220–1235." },
+    { term: "Gewohnheitsrecht", text: "Recht, das durch Übung und Überlieferung gilt – hier für Sachsen aufgezeichnet." },
+    { term: "Sachsenspiegel", text: "Rechtsbuch; „Spiegel“ meint Abbild des geltenden Rechts." },
+    { term: "Cod. Pal. germ. 164", text: "Bebilderte Handschrift in der Universitätsbibliothek Heidelberg." },
+  ],
+  promo: {
+    products: ["chronistin-tee", "reichskarte-hoodie", "banner-poster", "kaiser-tasse"],
+  },
+  blocks: [
+    {
+      type: "p",
+      text: "Während Rudolf von Habsburg das Königtum neu ordnet, gehört zur gleichen Epoche ein älteres, aber lange wirksames Werk: der **Sachsenspiegel**. Er ist kein Reichsgesetz, sondern eine Aufzeichnung von **Gewohnheitsrecht**.",
+    },
+    {
+      type: "p",
+      text: "Vertiefung zu Folge 1 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03), Parent-Thema [Rudolf I. von Habsburg](/spiel/epoche/epoche-03/artikel/rudolf).",
+    },
+    { type: "h2", id: "steckbrief", text: "Steckbrief: Sachsenspiegel" },
+    {
+      type: "table",
+      caption: "Quiz-Fakten auf einen Blick",
+      headers: ["Feld", "Angabe"],
+      rows: [
+        ["Werk", "Sachsenspiegel"],
+        ["Autor", "Eike von Repgow"],
+        ["Zeit", "um 1220–1235"],
+        ["Gegenstand", "Sächsisches Gewohnheitsrecht"],
+        ["Sprache", "Deutsch (statt Latein)"],
+        ["Besonderheit", "Bebilderte Handschriften"],
+      ],
+    },
+    {
+      type: "p",
+      text: "„Spiegel“ heißt: Das Buch will das Recht **abbilden**, das man ohnehin übt – nicht ein neues Gesetz „erfinden“.",
+    },
+    { type: "h2", id: "eike", text: "Eike von Repgow" },
+    {
+      type: "p",
+      text: "**Eike von Repgow** schreibt um **1220–1235** das in Sachsen geltende Gewohnheitsrecht auf. Er ist der Name, den Quiz und Schule mit dem Sachsenspiegel verbinden – nicht Walther von der Vogelweide, nicht Einhard.",
+    },
+    {
+      type: "p",
+      text: "Der Text steht in der Tradition mündlich und lokal geübten Rechts. Die Schriftform macht Regeln vergleichbarer und lehrbarer – ein Schritt von Brauch zu Buch.",
+    },
+    { type: "h2", id: "deutsch", text: "Erstmals auf Deutsch" },
+    {
+      type: "p",
+      text: "Das Neue: Der Sachsenspiegel entsteht **in deutscher Sprache**. Rechtsbücher waren sonst meist **lateinisch**. Damit wird Recht für eine breitere Schicht von Hörern und Lesern zugänglich, die Latein nicht beherrschen.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Kern: Autor = **Eike von Repgow**, Neuheit = **auf Deutsch geschrieben**.",
+    },
+    { type: "h2", id: "handschriften", text: "Bebilderte Handschriften" },
+    {
+      type: "p",
+      text: "**Bebilderte Handschriften** zeigen, wie Recht damals verstanden wurde. Bilder erklären Verfahren, Stände und Streitfälle – visuelle Didaktik vor dem Buchdruck.",
+    },
+    {
+      type: "p",
+      text: "Ein bekanntes Exemplar verwahrt die Universitätsbibliothek Heidelberg (**Cod. Pal. germ. 164**). Die Bilder sind keine Dekoration allein: Sie transportieren Rechtsvorstellungen der Zeit.",
+    },
+    {
+      type: "callout",
+      title: "Bilder = Rechtsverständnis",
+      text: "Im Quiz: Bebilderte Handschriften zeigen Rechtsvorstellungen – keine Landkarten, Kochrezepte oder Sternbilder.",
+    },
+    { type: "h2", id: "nachwirkung", text: "Nachwirkung bis ins 19. Jahrhundert" },
+    {
+      type: "p",
+      text: "Der Sachsenspiegel wirkte in Teilen **bis ins 19. Jahrhundert** nach. Er blieb Bezugspunkt für Rechtspraxis und Rechtsgeschichte – weit über das Mittelalter hinaus.",
+    },
+    {
+      type: "p",
+      text: "Er galt nicht „in ganz Europa“ und stammte nicht vom Papst. Sein Raum ist der sächsisch geprägte Rechtskreis und dessen Ausstrahlung.",
+    },
+    { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
+    {
+      type: "p",
+      text: "Zurück zur Politik: [Rudolf I.](/spiel/epoche/epoche-03/artikel/rudolf) und die Habsburger. Später setzen Universitäten und Buchdruck neue Formen der Wissensverbreitung – Folge 5 und 6 dieser Saison.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte: Eike von Repgow um 1220–1235; Recht auf Deutsch; bebilderte Handschriften. Dann: Wissen beweisen.",
+    },
+  ],
+  faq: [
+    { q: "Wer schrieb den Sachsenspiegel?", a: "Eike von Repgow, um 1220–1235." },
+    { q: "Was war am Sachsenspiegel neu?", a: "Er war auf Deutsch geschrieben statt auf Latein." },
+    { q: "Was zeigen die bebilderten Handschriften?", a: "Rechtsvorstellungen der Zeit." },
+    { q: "Wie lange wirkte der Sachsenspiegel nach?", a: "In Teilen bis ins 19. Jahrhundert." },
+    { q: "Was zeichnete Eike auf?", a: "Das in Sachsen geltende Gewohnheitsrecht." },
+  ],
+  sources: [
+    "Universitätsbibliothek Heidelberg, Cod. Pal. germ. 164",
+    "Deutsche Eroberung Lexikon: Saison 03 / Folge 1",
+  ],
+  questions: [
+    q("Wer schrieb den Sachsenspiegel?", ["Walther von der Vogelweide", "Eike von Repgow", "Widukind", "Einhard"], 1, "Um 1220–1235."),
+    q("Was war am Sachsenspiegel neu?", ["Er war auf Deutsch geschrieben", "Er war gedruckt", "Er galt in ganz Europa", "Er stammte vom Papst"], 0, "Rechtsbücher waren sonst meist lateinisch."),
+    q("Was zeigen die bebilderten Handschriften des Sachsenspiegels?", ["Landkarten", "Rechtsvorstellungen der Zeit", "Kochrezepte", "Sternbilder"], 1, "Bilder erklärten das Recht."),
+    q("Wann entstand der Sachsenspiegel etwa?", ["Um 800", "Um 1220–1235", "Um 1450", "Um 1517"], 1, "Im 13. Jahrhundert."),
+    q("Was zeichnete Eike von Repgow auf?", ["Kirchenrecht aus Rom", "Sächsisches Gewohnheitsrecht", "Hanseordnungen", "Die Goldene Bulle"], 1, "Geltendes Recht in Sachsen."),
+    q("In welcher Sprache waren Rechtsbücher sonst meist verfasst?", ["Deutsch", "Latein", "Griechisch", "Französisch"], 1, "Der Sachsenspiegel weicht davon ab."),
+    q("Wie lange wirkte der Sachsenspiegel in Teilen nach?", ["Nur ein Jahr", "Bis ins 19. Jahrhundert", "Nur bis 1273", "Gar nicht"], 1, "Lange Rechtsnachwirkung."),
+    q("Zu welchem Parent-Thema gehört dieser Artikel?", ["Karl IV.", "Rudolf I. von Habsburg", "Gutenberg", "Die Hanse"], 1, "Vertiefung von Folge 1."),
+  ],
+  body: [
+    "Eike von Repgow schrieb um 1220–1235 das in Sachsen geltende Gewohnheitsrecht auf – erstmals in deutscher Sprache statt in Latein.",
+    "Bebilderte Handschriften zeigen, wie Recht damals verstanden wurde. Der Sachsenspiegel wirkte in Teilen bis ins 19. Jahrhundert nach.",
+  ],
+};
