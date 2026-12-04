@@ -3,11 +3,22 @@ import { ShoppingBag } from "lucide-react";
 import { SiteFooter, SiteLogo } from "@/components/site/brand";
 import { CartDrawer } from "@/components/shop/CartDrawer";
 import { SHOP_ENABLED } from "@/lib/features";
+import { SceneHost } from "@/components/SceneBackdrop";
 
 export function PublicLayout() {
   const { pathname } = useLocation();
   return (
-    <div className="min-h-screen bg-[#F0E5C9] text-[#2A1E14] flex flex-col">
+    <div className="isolate min-h-screen bg-[#F0E5C9] text-[#2A1E14] flex flex-col">
+      <SceneHost offsetClassName="">
+      <PublicChrome pathname={pathname} />
+      </SceneHost>
+    </div>
+  );
+}
+
+function PublicChrome({ pathname }) {
+  return (
+    <>
       <header className="chrome chrome-trim-b sticky top-0 z-30">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
           <SiteLogo to="/" testId="public-nav-logo" />
@@ -34,6 +45,6 @@ export function PublicLayout() {
       </main>
       <SiteFooter />
       {SHOP_ENABLED ? <CartDrawer checkoutPath="/shop/checkout" /> : null}
-    </div>
+    </>
   );
 }

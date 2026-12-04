@@ -8,8 +8,12 @@ import { reelsFromArticles } from "@/lib/films";
 import { LevelPath } from "@/components/LevelPath";
 import { LevelDialog } from "@/components/LevelDialog";
 import { SeasonReels } from "@/components/season/season-reels";
+import { useScene } from "@/components/SceneBackdrop";
+import { seasonArt } from "@/assets/seasons";
 import { Seo } from "@/components/seo";
 import { buildSeasonSeo } from "@/lib/seo";
+
+const SECTION_PILL = "inline-block rounded-[10px] border-2 border-[#7A5A30] bg-[#F6ECD2]/[0.96] px-3 py-1.5 font-display text-2xl font-extrabold shadow-[0_3px_0_#5A3E1E]";
 
 export default function SeasonPage() {
   const { eraId } = useParams();
@@ -26,6 +30,7 @@ export default function SeasonPage() {
       setSel({ level: l, unlocked: i === 0 || passed(player.results[levels[i - 1].quest.id]) });
     }
   }, [eraId]); // eslint-disable-line react-hooks/exhaustive-deps
+  useScene(era ? seasonArt(era.num) : null, era ? `season-art-${era.num}` : undefined);
   if (!era) return <p className="p-10 font-bold">Saison nicht gefunden.</p>;
   const s = SEASON_STYLE[era.num];
   const seo = buildSeasonSeo(era);
@@ -42,7 +47,7 @@ export default function SeasonPage() {
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-6">
       <Seo {...seo} />
-      <Link to={backTo} data-testid="era-back-link" className="inline-flex items-center gap-2 text-sm font-extrabold text-[#7D6A52] hover:text-[#2A1E14]">
+      <Link to={backTo} data-testid="era-back-link" className="inline-flex items-center gap-2 rounded-[10px] border-2 border-[#7A5A30] bg-[#F6ECD2]/[0.96] px-3 py-1.5 text-sm font-extrabold text-[#5A3E1E] shadow-[0_3px_0_#5A3E1E] hover:text-[#2A1E14]">
         <ArrowLeft className="w-4 h-4" />{backLabel}
       </Link>
       <div
@@ -76,7 +81,7 @@ export default function SeasonPage() {
       </div>
       {levels.length > 0 ? (
         <>
-          <h2 className="font-display font-extrabold text-2xl mt-10">Level ({levels.length})</h2>
+          <h2 className="mt-10"><span className={SECTION_PILL}>Level ({levels.length})</span></h2>
           <LevelPath era={era} onOpen={(level, unlocked) => setSel({ level, unlocked })} />
         </>
       ) : (
@@ -86,7 +91,7 @@ export default function SeasonPage() {
       )}
       {era.articles.length > 0 && (
         <>
-          <h2 className="font-display font-extrabold text-2xl mt-10 mb-3">Lexikon</h2>
+          <h2 className="mt-10 mb-3"><span className={SECTION_PILL}>Lexikon</span></h2>
           <div className="space-y-4" data-testid="era-articles">
             {episodeGroups.map(({ episode, articles }) => (
               <div key={episode?.id || "all"} className="card-game overflow-hidden">
@@ -124,14 +129,14 @@ export default function SeasonPage() {
         <SeasonReels era={era} accent={s.d} />
       ) : (
         <>
-          <h2 className="font-display font-extrabold text-2xl mt-10 mb-3">Saisonfilme</h2>
+          <h2 className="mt-10 mb-3"><span className={SECTION_PILL}>Saisonfilme</span></h2>
           {era.films.length ? era.films.map((f, i) => (
             <div key={i} data-testid={`film-item-${i}`} className="card-game flex items-center gap-3 p-4 mb-3">
               <Film className="w-5 h-5" style={{ color: s.d }} />
               <span className="font-bold flex-1">{f.title}</span>
               <span className="text-[11px] font-extrabold uppercase text-[#7D6A52]">{f.status}</span>
             </div>
-          )) : <p className="font-semibold text-[#7D6A52]">Filme in Planung.</p>}
+          )) : <p className="card-game p-4 font-semibold text-[#7D6A52]">Filme in Planung.</p>}
         </>
       )}
       <LevelDialog era={era} level={sel?.level} unlocked={sel?.unlocked} onClose={() => setSel(null)} />

@@ -10,11 +10,11 @@ const SceneContext = createContext(null);
  * Owns the full-screen scene behind game pages. Lives in the game shell, outside the animated
  * page container, so a tab switch crossfades the art instead of re-animating it with the page.
  */
-export function SceneHost({ children }) {
+export function SceneHost({ children, offsetClassName = "lg:left-64" }) {
   const [scene, setScene] = useState(null);
   return (
     <SceneContext.Provider value={setScene}>
-      <div aria-hidden="true" className="pointer-events-none fixed inset-0 -z-10 lg:left-64">
+      <div aria-hidden="true" className={`pointer-events-none fixed inset-0 -z-10 ${offsetClassName}`}>
         <AnimatePresence initial={false}>
           {scene && (
             <motion.div

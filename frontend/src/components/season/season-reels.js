@@ -68,22 +68,26 @@ function ReelCard({ reel, eraId, accent }) {
  * Season film hub: article Facebook reels grouped by Folge.
  * Falls back to null when no article videos exist (caller may show planned films).
  */
+const PARCHMENT_TAG = "inline-block rounded-[10px] border-2 border-[#7A5A30] bg-[#F6ECD2]/[0.96] px-3 py-1.5 shadow-[0_3px_0_#5A3E1E]"
+
 export function SeasonReels({ era, accent }) {
   const groups = reelsByEpisode(era)
   if (!groups.length) return null
 
   return (
     <section data-testid="season-reels" className="mt-10">
-      <h2 className="font-display font-extrabold text-2xl mb-1">Saisonfilme</h2>
-      <p className="text-sm font-semibold text-[#7D6A52] mb-5">
-        Kurzvideos zu den Lexikon-Artikeln — nach Folge sortiert.
-      </p>
+      <div className={`${PARCHMENT_TAG} mb-5`}>
+        <h2 className="font-display font-extrabold text-2xl">Saisonfilme</h2>
+        <p className="text-sm font-semibold text-[#7D6A52]">
+          Kurzvideos zu den Lexikon-Artikeln — nach Folge sortiert.
+        </p>
+      </div>
 
       <div className="space-y-8">
         {groups.map(({ episode, reels }) => (
           <div key={episode?.id || "other"}>
             {episode ? (
-              <div className="mb-3">
+              <div className={`${PARCHMENT_TAG} mb-3`}>
                 <p className="text-[11px] font-extrabold uppercase tracking-widest" style={{ color: accent }}>
                   Folge {episode.num}
                   {episode.period ? ` · ${episode.period}` : ""}
@@ -91,7 +95,7 @@ export function SeasonReels({ era, accent }) {
                 <p className="font-display font-extrabold text-lg leading-tight mt-0.5">{episode.title}</p>
               </div>
             ) : (
-              <p className="mb-3 font-display font-extrabold text-lg">Weitere Videos</p>
+              <p className={`${PARCHMENT_TAG} mb-3 font-display font-extrabold text-lg`}>Weitere Videos</p>
             )}
 
             <div className="-mx-4 flex gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0 snap-x snap-mandatory">
