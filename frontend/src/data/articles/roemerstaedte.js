@@ -15,7 +15,7 @@ export const ARTICLE_ROEMERSTAEDTE = {
       "Römische Städte in Deutschland: Trier (Augusta Treverorum, Porta Nigra), Köln 50 n. Chr., Mainz (Mogontiacum), Augsburg (Augusta Vindelicum) – Leben in der Provinz erklärt.",
     image: "/articles/roemerstaedte/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-04T07:12:00+02:00",
   },
   takeaways: [
     "Viele deutsche Städte gehen auf römische Gründungen zurück – darunter Trier, Köln, Mainz und Augsburg.",
@@ -34,6 +34,16 @@ export const ARTICLE_ROEMERSTAEDTE = {
     products: ["chronistin-tee", "lexikon-tote", "banner-poster", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1469705075351459%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/1469705075351459/",
+      width: 267,
+      height: 476,
+      title: "Römerstädte am Rhein und an der Donau",
+      caption: "90 Sekunden Einstieg: Trier, Köln, Mainz und Augsburg – römische Gründungen.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/roemerstaedte/hero.svg",

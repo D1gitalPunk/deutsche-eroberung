@@ -15,7 +15,7 @@ export const ARTICLE_VOELKERWANDERUNG = {
       "Völkerwanderung erklärt: Hunnen ab 375, Adrianopel 378, Plünderung Roms 410, Rheinüberquerung 406/407, Ende Westroms 476 – quellenbasiert für Schule und Quiz.",
     image: "/articles/voelkerwanderung/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-04T07:16:00+02:00",
   },
   takeaways: [
     "Um 375 drangen die Hunnen nach Westen vor und lösten große Wanderungsbewegungen aus.",
@@ -34,6 +34,16 @@ export const ARTICLE_VOELKERWANDERUNG = {
     products: ["chronistin-tee", "banner-poster", "lexikon-tote", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1553511440259518%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/1553511440259518/",
+      width: 267,
+      height: 476,
+      title: "Die Völkerwanderung",
+      caption: "90 Sekunden Einstieg: Von den Hunnen 375 bis zum Ende Westroms 476.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/voelkerwanderung/hero.svg",

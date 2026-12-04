@@ -14,7 +14,7 @@ import { today, dayDiff, rankIndex, missionsFor, levelsFor, passed, rollReward, 
 
 const Ctx = createContext(null);
 // Bump whenever shipped lexicon/SEO article data changes — localStorage otherwise keeps stale articles.
-const CONTENT_VERSION = "43";
+const CONTENT_VERSION = "56";
 const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 
 function isRichArticle(art, minBlocks = 20) {
@@ -25,17 +25,17 @@ function isRichArticle(art, minBlocks = 20) {
 const RICH_SEO_GUARDS = [
   { id: "neandertaler", minBlocks: 20, requireBlockTypes: ["video"] },
   { id: "eiszeitkunst", minBlocks: 50, requireBlockTypes: ["video"] },
-  { id: "bandkeramik", minBlocks: 50 },
-  { id: "nebra", minBlocks: 55 },
-  { id: "kelten", minBlocks: 55 },
-  { id: "germanen", minBlocks: 40 },
-  { id: "kimbern-caesar", minBlocks: 40 },
-  { id: "varusschlacht", minBlocks: 40 },
-  { id: "limes", minBlocks: 40 },
-  { id: "roemerstaedte", minBlocks: 40 },
-  { id: "koeln-321", minBlocks: 35 },
-  { id: "voelkerwanderung", minBlocks: 40 },
-  { id: "burgunder", minBlocks: 35 },
+  { id: "bandkeramik", minBlocks: 50, requireBlockTypes: ["video"] },
+  { id: "nebra", minBlocks: 55, requireBlockTypes: ["video"] },
+  { id: "kelten", minBlocks: 55, requireBlockTypes: ["video"] },
+  { id: "germanen", minBlocks: 40, requireBlockTypes: ["video"] },
+  { id: "kimbern-caesar", minBlocks: 40, requireBlockTypes: ["video"] },
+  { id: "varusschlacht", minBlocks: 40, requireBlockTypes: ["video"] },
+  { id: "limes", minBlocks: 40, requireBlockTypes: ["video"] },
+  { id: "roemerstaedte", minBlocks: 40, requireBlockTypes: ["video"] },
+  { id: "koeln-321", minBlocks: 35, requireBlockTypes: ["video"] },
+  { id: "voelkerwanderung", minBlocks: 40, requireBlockTypes: ["video"] },
+  { id: "burgunder", minBlocks: 35, requireBlockTypes: ["video"] },
   { id: "chlodwig", minBlocks: 35 },
   { id: "lex-salica", minBlocks: 30 },
   { id: "hausmeier", minBlocks: 25 },

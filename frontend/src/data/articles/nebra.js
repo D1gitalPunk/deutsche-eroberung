@@ -15,7 +15,7 @@ export const ARTICLE_NEBRA = {
       "Himmelsscheibe von Nebra erklärt: ca. 3600 Jahre, Mittelberg, Sonne/Mond, Plejaden, Raubgrabung 1999, Polizeiaktion 2002, UNESCO-Weltdokumentenerbe 2013 – für Schule und Quiz.",
     image: "/articles/nebra/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-04T06:44:00+02:00",
   },
   takeaways: [
     "Die Himmelsscheibe von Nebra ist rund 3600 Jahre alt und stammt aus der frühen Bronzezeit.",
@@ -34,6 +34,16 @@ export const ARTICLE_NEBRA = {
     products: ["banner-poster", "chronistin-tee", "lexikon-tote", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1597290775746285%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/1597290775746285/",
+      width: 267,
+      height: 476,
+      title: "Der älteste Blick auf den Himmel",
+      caption: "90 Sekunden Einstieg: Himmelsscheibe von Nebra – Bronze, Gold und UNESCO-Weltdokumentenerbe.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/nebra/hero.svg",

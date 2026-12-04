@@ -15,7 +15,7 @@ export const ARTICLE_LIMES = {
       "Obergermanisch-Raetischer Limes erklärt: ca. 550 km zwischen Rhein und Donau, Wachtürme, Kastelle (Saalburg), Limesfall um 260 n. Chr., UNESCO seit 2005 – für Schule und Quiz.",
     image: "/articles/limes/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-04T06:57:00+02:00",
   },
   takeaways: [
     "Der Obergermanisch-Raetische Limes verlief rund 550 Kilometer zwischen Rhein und Donau.",
@@ -34,6 +34,16 @@ export const ARTICLE_LIMES = {
     products: ["chronistin-tee", "banner-poster", "lexikon-tote", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F4537705246470056%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/4537705246470056/",
+      width: 267,
+      height: 476,
+      title: "Der Limes",
+      caption: "90 Sekunden Einstieg: 550 km Grenze, Saalburg und UNESCO-Welterbe.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/limes/hero.svg",

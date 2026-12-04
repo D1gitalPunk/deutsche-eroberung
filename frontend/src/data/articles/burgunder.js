@@ -15,7 +15,7 @@ export const ARTICLE_BURGUNDER = {
       "Burgunderreich am Mittelrhein, Untergang 436, historischer Kern des Nibelungenlieds (um 1200) – Sage und Spätantike quellenbasiert getrennt erklärt.",
     image: "/articles/burgunder/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-04T07:17:00+02:00",
   },
   takeaways: [
     "Die Burgunder gründeten am Mittelrhein – vermutlich um Worms – ein Reich der Völkerwanderungszeit.",
@@ -34,6 +34,16 @@ export const ARTICLE_BURGUNDER = {
     products: ["chronistin-tee", "lexikon-tote", "banner-poster", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1462467229287907%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/1462467229287907/",
+      width: 267,
+      height: 476,
+      title: "Burgunder und Nibelungenlied",
+      caption: "90 Sekunden Einstieg: Untergang 436 am Rhein – und der Kern der Sage um 1200.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/burgunder/hero.svg",

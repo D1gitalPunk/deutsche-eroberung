@@ -15,7 +15,7 @@ export const ARTICLE_GERMANEN = {
       "Wer waren die Germanen? Römischer Sammelbegriff (Caesar, Tacitus’ Germania 98 n. Chr.), Stämme wie Cherusker und Sueben, Langhäuser, Handel mit Rom – und der Mythos Germanen = Deutsche.",
     image: "/articles/germanen/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-04T06:50:00+02:00",
   },
   takeaways: [
     "„Germanen“ ist vor allem eine römische Fremdbezeichnung – keine Selbstbezeichnung einer einheitlichen Nation.",
@@ -34,6 +34,16 @@ export const ARTICLE_GERMANEN = {
     products: ["chronistin-tee", "lexikon-tote", "banner-poster", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F29282461464747552%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/29282461464747552/",
+      width: 267,
+      height: 476,
+      title: "Wer waren die Germanen?",
+      caption: "90 Sekunden Einstieg: Römischer Sammelbegriff, Tacitus und der Mythos einer Nation.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/germanen/hero.svg",

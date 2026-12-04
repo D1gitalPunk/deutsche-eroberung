@@ -15,7 +15,7 @@ export const ARTICLE_VARUSSCHLACHT = {
       "Varusschlacht erklärt: 9 n. Chr., Arminius (Cherusker), Varus, Legionen XVII–XIX, Kalkriese bei Osnabrück und das Hermannsdenkmal 1875 – quellenbasiert für Schule und Quiz.",
     image: "/articles/varusschlacht/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-04T06:54:00+02:00",
   },
   takeaways: [
     "Im Jahr 9 n. Chr. lockte Arminius den Statthalter Publius Quinctilius Varus in einen Hinterhalt.",
@@ -34,6 +34,16 @@ export const ARTICLE_VARUSSCHLACHT = {
     products: ["chronistin-tee", "lexikon-tote", "banner-poster", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1686021763052232%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/1686021763052232/",
+      width: 267,
+      height: 476,
+      title: "Die Varusschlacht 9 n. Chr.",
+      caption: "90 Sekunden Einstieg: Arminius, drei Legionen und Kalkriese – Hinterhalt und Mythos.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/varusschlacht/hero.svg",

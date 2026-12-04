@@ -15,7 +15,7 @@ export const ARTICLE_KIMBERN_CAESAR = {
       "Kimbern und Teutonen ab 113 v. Chr., Siege des Marius 102/101, Caesars Rheinbrücke 55 v. Chr. und De bello Gallico – erste Zusammenstöße Roms mit germanischen Gruppen erklärt.",
     image: "/articles/kimbern-caesar/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-04T06:52:00+02:00",
   },
   takeaways: [
     "Ab 113 v. Chr. ziehen Kimbern und Teutonen durch Europa und besiegen mehrere römische Heere.",
@@ -34,6 +34,16 @@ export const ARTICLE_KIMBERN_CAESAR = {
     products: ["chronistin-tee", "banner-poster", "lexikon-tote", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1698052508618790%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/1698052508618790/",
+      width: 267,
+      height: 476,
+      title: "Kimbern, Teutonen und Caesar",
+      caption: "90 Sekunden Einstieg: Erste Zusammenstöße am Rhein – Marius, Caesar und die Brücke von 55 v. Chr.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/kimbern-caesar/hero.svg",

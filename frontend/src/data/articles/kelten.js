@@ -15,7 +15,7 @@ export const ARTICLE_KELTEN = {
       "Kelten in Süddeutschland erklärt: Heuneburg (6. Jh. v. Chr.), Fürstengrab Hochdorf mit Bronzeliege, Oppida wie Manching – quellenbasiert für Schule und Quiz.",
     image: "/articles/kelten/hero.svg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-04T06:46:00+02:00",
   },
   takeaways: [
     "In der Eisenzeit entstanden in Süddeutschland keltische Machtzentren – darunter die Heuneburg an der Donau (6. Jh. v. Chr.).",
@@ -34,6 +34,16 @@ export const ARTICLE_KELTEN = {
     products: ["chronistin-tee", "banner-poster", "lexikon-tote", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "video",
+      src: "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2265795117317717%2F&show_text=false&width=267&t=0",
+      href: "https://www.facebook.com/reel/2265795117317717/",
+      width: 267,
+      height: 476,
+      title: "Kelten in Süddeutschland",
+      caption: "90 Sekunden Einstieg: Heuneburg, Hochdorf und Oppida – Macht in der Eisenzeit.",
+      credit: "Facebook Reel · Deutsche Eroberung",
+    },
     {
       type: "figure",
       src: "/articles/kelten/hero.svg",

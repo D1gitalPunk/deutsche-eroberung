@@ -13,9 +13,9 @@ export const ARTICLE_EISZEITKUNST = {
     title: "Eiszeitkunst Schwäbische Alb: Venus, Flöten & UNESCO | Deutsche Eroberung",
     description:
       "Eiszeitkunst der Schwäbischen Alb erklärt: Venus vom Hohle Fels, Flöten, Löwenmensch, Vogelherd und UNESCO-Welterbe 2017 – quellenbasiert für Schule und Quiz.",
-    image: "/articles/eiszeitkunst/hero.svg",
+    image: "/articles/eiszeitkunst/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03T14:58:00+02:00",
+    updated: "2026-12-03T15:05:00+02:00",
   },
   takeaways: [
     "In Höhlen der Schwäbischen Alb entstanden vor rund 40.000 Jahren Figuren und Flöten – die ältesten sicher datierten Kunstwerke der Menschheit.",
@@ -46,12 +46,12 @@ export const ARTICLE_EISZEITKUNST = {
     },
     {
       type: "figure",
-      src: "/articles/eiszeitkunst/hero.svg",
-      alt: "Illustration einer Höhle der Schwäbischen Alb mit stilisierten Eiszeitfiguren",
+      src: "/articles/eiszeitkunst/hero.jpg",
+      alt: "Höhle der Schwäbischen Alb in der Eiszeit: Mensch schnitzt Elfenbein, Mammut im Tal",
       width: 1200,
       height: 675,
-      caption: "Illustration: Höhlen der Schwäbischen Alb – Schauplatz der ältesten Kunst Europas.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "Schwäbische Alb in der Eiszeit: Höhlen als Werkstatt – und Schauplatz der ältesten Kunst Europas.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -104,12 +104,12 @@ export const ARTICLE_EISZEITKUNST = {
     { type: "h2", id: "venus", text: "Die Venus vom Hohle Fels" },
     {
       type: "figure",
-      src: "/articles/eiszeitkunst/venus.svg",
-      alt: "Stilisierte Illustration der Venus vom Hohle Fels",
+      src: "/articles/eiszeitkunst/venus.jpg",
+      alt: "Rekonstruktion der Venus vom Hohle Fels aus Mammutelfenbein mit Ringkopf",
       width: 1200,
       height: 675,
-      caption: "Illustration: Venus vom Hohle Fels – stilisiert, kein Originalfoto.",
-      credit: "Eigenes Spielmaterial · Fund 2008, Hohle Fels bei Schelklingen",
+      caption: "Venus vom Hohle Fels: winzige Elfenbeinfigur mit Ringkopf – älteste bekannte Menschendarstellung.",
+      credit: "Illustration · Deutsche Eroberung · nach Fund 2008, Hohle Fels",
     },
     {
       type: "p",
@@ -130,12 +130,12 @@ export const ARTICLE_EISZEITKUNST = {
     { type: "h2", id: "floeten", text: "Die ältesten Flöten der Welt" },
     {
       type: "figure",
-      src: "/articles/eiszeitkunst/flute.svg",
-      alt: "Illustration einer stilisierten Eiszeitflöte mit Grifflöchern",
+      src: "/articles/eiszeitkunst/flute.jpg",
+      alt: "Eiszeitflöte aus Vogelknochen mit Grifflöchern neben Feuersteinwerkzeugen",
       width: 1200,
       height: 675,
-      caption: "Illustration: Flöte mit Grifflöchern – nach Funden aus Vogelknochen und Elfenbein.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      caption: "Knochenflöte mit Grifflöchern – nach Aurignacien-Funden aus Hohle Fels und Geißenklösterle.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -151,6 +151,15 @@ export const ARTICLE_EISZEITKUNST = {
     },
     { type: "promo", slot: "mid", index: 2 },
     { type: "h2", id: "loewenmensch", text: "Löwenmensch und Tierfiguren" },
+    {
+      type: "figure",
+      src: "/articles/eiszeitkunst/loewenmensch.jpg",
+      alt: "Rekonstruktion des Löwenmenschen aus Mammutelfenbein – Mensch-Löwe-Hybridfigur",
+      width: 1200,
+      height: 675,
+      caption: "Löwenmensch vom Hohlenstein-Stadel: Elfenbeinfigur mit Löwenkopf und menschlichem Körper.",
+      credit: "Illustration · Deutsche Eroberung · nach Fund Lonetal",
+    },
     {
       type: "p",
       text: "Im **Hohlenstein-Stadel** im Lonetal fand man den **Löwenmenschen** – eine Figur, die menschliche und tierische Züge verbindet (Löwe/Mensch). Sie ist aus Mammutelfenbein und gehört in denselben Zeithorizont wie die Venus. Hybridwesen deuten auf Vorstellungswelten hin, in denen Menschen und Tiere in Mythen oder Ritualen verschmelzen können. Das ist keine „naive Naturbeobachtung“, sondern symbolisches Denken.",
