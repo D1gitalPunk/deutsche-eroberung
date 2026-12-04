@@ -11,7 +11,7 @@ export function PublicLayout() {
       <header className="chrome chrome-trim-b sticky top-0 z-30">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
           <SiteLogo to="/" testId="public-nav-logo" />
-          <nav className="hidden md:flex items-center gap-5 font-extrabold text-sm text-[#C9D3EA]">
+          <nav className="hidden md:flex items-center gap-5 font-extrabold text-sm text-[#D8D0C2]">
             <Link to="/#epochen" className="hover:text-[#F7DA8A]">Epochen</Link>
             {SHOP_ENABLED ? (
               <Link to="/shop" className="hover:text-[#F7DA8A] inline-flex items-center gap-1.5">

@@ -47,7 +47,7 @@ export default function Auth({ mode = "signup" }) {
       <header className="chrome chrome-trim-b">
         <div className="mx-auto flex h-16 max-w-lg items-center justify-between px-4">
           <SiteLogo testId="auth-logo" />
-          <Link to="/" className="text-sm font-semibold text-[#C9D3EA] hover:text-[#F7DA8A]">Startseite</Link>
+          <Link to="/" className="text-sm font-semibold text-[#D8D0C2] hover:text-[#F7DA8A]">Startseite</Link>
         </div>
       </header>
 

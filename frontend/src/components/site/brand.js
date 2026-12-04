@@ -52,7 +52,7 @@ export function SiteLogo({ dark = false, to = "/", testId = "site-logo", sub = "
 
 export function SiteFooter() {
   return (
-    <footer className="chrome chrome-trim-t text-[#C9D3EA]">
+    <footer className="chrome chrome-trim-t text-[#D8D0C2]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-6">
         <SiteLogo />
         <nav className="flex flex-wrap justify-center gap-5 text-sm font-bold">

@@ -50,26 +50,26 @@ body {
 .wood { background: linear-gradient(180deg, #3A2A1C, #24180F); }
 .chrome {
     background:
-        radial-gradient(120% 160% at 50% -30%, rgba(74,116,206,.35), rgba(74,116,206,0) 60%),
-        linear-gradient(180deg, #1E3366 0%, #15264C 55%, #0F1B38 100%);
-    color: #EEF2FB;
+        radial-gradient(120% 160% at 50% -30%, rgba(217,180,94,.10), rgba(217,180,94,0) 60%),
+        linear-gradient(180deg, #2A2420 0%, #1A1613 55%, #0F0C0A 100%);
+    color: #D8D0C2;
 }
-.chrome-trim-b { border-bottom: 2px solid #D9B45E; box-shadow: 0 2px 0 #0A132A, 0 8px 18px -6px rgba(8,14,34,.55); }
-.chrome-trim-t { border-top: 2px solid #D9B45E; box-shadow: 0 -2px 0 #0A132A, 0 -8px 18px -6px rgba(8,14,34,.45); }
-.chrome-trim-r { border-right: 2px solid #D9B45E; box-shadow: 2px 0 0 #0A132A, 6px 0 22px rgba(8,14,34,.45); }
+.chrome-trim-b { border-bottom: 2px solid #D9B45E; box-shadow: 0 2px 0 #9E2A24, 0 8px 18px -6px rgba(0,0,0,.55); }
+.chrome-trim-t { border-top: 2px solid #D9B45E; box-shadow: 0 -2px 0 #9E2A24, 0 -8px 18px -6px rgba(0,0,0,.45); }
+.chrome-trim-r { border-right: 2px solid #D9B45E; box-shadow: 2px 0 0 #9E2A24, 6px 0 22px rgba(0,0,0,.45); }
 .chrome-btn {
     display: inline-flex; align-items: center; justify-content: center; gap: .375rem;
     border-radius: 8px; border: 1.5px solid rgba(217,180,94,.55); color: #F3E3B5;
     background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.02));
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 2px 0 #0A132A;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 2px 0 #050403;
     transition: background .15s ease, border-color .15s ease;
 }
 .chrome-btn:hover { background: rgba(255,255,255,.14); border-color: #E8C46A; }
 .chrome-active {
-    color: #1A2547;
-    background: linear-gradient(180deg, #FBE39A 0%, #E8C46A 48%, #C9973F 100%);
-    border-color: #FFF1C4;
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 3px 0 #7A5520, 0 6px 14px -4px rgba(232,196,106,.55);
+    color: #FFF4D6;
+    background: linear-gradient(180deg, #C8402F 0%, #9E2A24 55%, #7A1C17 100%);
+    border-color: #F2D27A;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.25), 0 3px 0 #4A100D, 0 6px 14px -4px rgba(158,42,36,.55);
 }
 .icon-glint { filter: drop-shadow(0 1px 0 rgba(0,0,0,.45)); }
 /* Mirrored tiles: each image repeats seamlessly top to bottom. */

@@ -26,7 +26,7 @@ export function MusicToggle() {
       aria-pressed={muted}
       aria-label={muted ? "Musik einschalten" : "Musik ausschalten"}
       title={muted ? "Musik an" : "Musik aus"}
-      className="fixed bottom-40 lg:bottom-20 right-4 z-40 flex items-center gap-2 rounded-lg chrome border-2 border-[#D9B45E] text-[#F3E3B5] text-sm font-semibold p-3 sm:px-4 shadow-[0_4px_0_#0A132A] active:translate-y-1 active:shadow-none transition-transform hover:brightness-110"
+      className="fixed bottom-40 lg:bottom-20 right-4 z-40 flex items-center gap-2 rounded-lg chrome border-2 border-[#D9B45E] text-[#F3E3B5] text-sm font-semibold p-3 sm:px-4 shadow-[0_4px_0_#050403] active:translate-y-1 active:shadow-none transition-transform hover:brightness-110"
     >
       {muted ? <GiSpeakerOff className="w-5 h-5 shrink-0" /> : <GiSpeaker className="w-5 h-5 shrink-0" />}
       <span className="hidden sm:inline">{muted ? "Musik an" : "Musik aus"}</span>

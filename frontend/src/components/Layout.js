@@ -25,13 +25,13 @@ const SIDE_NAV = [
   NAV[4],
 ];
 
-const STAT_CHIP = "flex items-center gap-1 rounded-full border border-white/10 bg-[#0A132A]/45 py-0.5 pl-1.5 pr-2.5 font-display text-lg font-extrabold leading-none tabular-nums shadow-[inset_0_1px_2px_rgba(0,0,0,.4)]";
+const STAT_CHIP = "flex items-center gap-1 rounded-full border border-white/10 bg-[#1A1613]/45 py-0.5 pl-1.5 pr-2.5 font-display text-lg font-extrabold leading-none tabular-nums shadow-[inset_0_1px_2px_rgba(0,0,0,.4)]";
 
 const Stats = () => {
   const { stats, muted, toggleMute, player } = useStore();
   return (
     <div className="flex items-center gap-1.5 sm:gap-3">
-      <span data-testid="header-streak" title="Serie" className={`${STAT_CHIP} ${stats.streak ? "text-[#FFB25A]" : "text-[#7F8DB0]"}`}><GiFlame className="icon-glint h-[22px] w-[22px]" />{stats.streak}</span>
+      <span data-testid="header-streak" title="Serie" className={`${STAT_CHIP} ${stats.streak ? "text-[#FFB25A]" : "text-[#A79E90]"}`}><GiFlame className="icon-glint h-[22px] w-[22px]" />{stats.streak}</span>
       <span data-testid="header-xp" title="Erfahrung" className={`${STAT_CHIP} text-[#F2D27A]`}><GiPowerLightning className="icon-glint h-[22px] w-[22px]" />{stats.xp}</span>
       {player.chests.length > 0 && <Link to="/spiel/missionen" data-testid="header-chests" title={`${player.chests.length} Truhe${player.chests.length > 1 ? "n" : ""}`} className="flex items-center gap-1 rounded-full border border-[#F2D27A] bg-gradient-to-b from-[#C2453A] to-[#8A2420] py-0.5 pl-1.5 pr-2 text-sm font-bold text-[#FFF4D6] shadow-[0_2px_0_#4A120F]"><GiChest className="icon-glint h-[18px] w-[18px]" />{player.chests.length}<span className="hidden sm:inline">&nbsp;Truhe{player.chests.length > 1 ? "n" : ""}</span></Link>}
       {SHOP_ENABLED ? <CartButton /> : null}
@@ -73,10 +73,10 @@ export default function Layout() {
         <nav className="mt-5 space-y-1.5 flex-1">
           {SIDE_NAV.map(({ to, label, Icon, id }) => (
             <NavLink key={to} to={to} end={to === "/spiel"} data-testid={`nav-${id}-link`}
-              className={({ isActive }) => `group flex items-center gap-3.5 rounded-xl border-2 px-3 py-2.5 font-display text-[19px] font-bold uppercase tracking-[0.06em] transition-colors ${isActive ? "chrome-active" : "border-transparent text-[#C9D3EA] hover:bg-white/[.07] hover:text-[#F3E3B5]"}`}>
+              className={({ isActive }) => `group flex items-center gap-3.5 rounded-xl border-2 px-3 py-2.5 font-display text-[19px] font-bold uppercase tracking-[0.06em] transition-colors ${isActive ? "chrome-active" : "border-transparent text-[#D8D0C2] hover:bg-white/[.07] hover:text-[#F3E3B5]"}`}>
               {({ isActive }) => (
                 <>
-                  <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-lg ${isActive ? "bg-[#1A2547]/10" : "bg-[#0A132A]/40 text-[#E8C46A] group-hover:text-[#F7DA8A]"}`}><Icon className="icon-glint h-6 w-6" /></span>
+                  <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-lg ${isActive ? "bg-[#2A1E14]/10" : "bg-[#1A1613]/40 text-[#E8C46A] group-hover:text-[#F7DA8A]"}`}><Icon className="icon-glint h-6 w-6" /></span>
                   {label}
                 </>
               )}
@@ -84,14 +84,14 @@ export default function Layout() {
           ))}
         </nav>
         {isAdmin && (
-          <NavLink to="/spiel/redaktion" data-testid="nav-admin-link" className="flex items-center gap-3 rounded-md px-4 py-2 text-sm font-semibold text-[#9DAED6] hover:text-[#F3E3B5]"><GiScrollQuill className="h-[18px] w-[18px]" />Redaktion</NavLink>
+          <NavLink to="/spiel/redaktion" data-testid="nav-admin-link" className="flex items-center gap-3 rounded-md px-4 py-2 text-sm font-semibold text-[#A79E90] hover:text-[#F3E3B5]"><GiScrollQuill className="h-[18px] w-[18px]" />Redaktion</NavLink>
         )}
-        <Link to="/" data-testid="nav-home-link" className="flex items-center gap-3 rounded-md px-4 py-2 text-sm font-semibold text-[#9DAED6] hover:text-[#F3E3B5]"><GiCastle className="h-[18px] w-[18px]" />Startseite</Link>
+        <Link to="/" data-testid="nav-home-link" className="flex items-center gap-3 rounded-md px-4 py-2 text-sm font-semibold text-[#A79E90] hover:text-[#F3E3B5]"><GiCastle className="h-[18px] w-[18px]" />Startseite</Link>
       </aside>
       <header className="chrome chrome-trim-b sticky top-0 z-30 lg:ml-64">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
           <div className="lg:hidden"><Logo /></div>
-          <p className="hidden lg:block text-sm font-medium italic text-[#9DAED6]">Prototyp · Fortschritt wird lokal gespeichert</p>
+          <p className="hidden lg:block text-sm font-medium italic text-[#A79E90]">Prototyp · Fortschritt wird lokal gespeichert</p>
           <Stats />
         </div>
       </header>
@@ -99,7 +99,7 @@ export default function Layout() {
       <nav className="chrome chrome-trim-t lg:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-5 px-1 pb-[env(safe-area-inset-bottom)]" data-testid="phone-tab-bar">
         {NAV.map(({ to, label, Icon, id }) => (
           <NavLink key={to} to={to} end={to === "/spiel"} data-testid={`tab-${id}`}
-            className={({ isActive }) => `flex flex-col items-center justify-center gap-1 min-h-11 pb-2 pt-1.5 font-display text-[13px] font-bold uppercase leading-none tracking-[0.04em] ${isActive ? "text-[#F7DA8A]" : "text-[#8FA0C8]"}`}>
+            className={({ isActive }) => `flex flex-col items-center justify-center gap-1 min-h-11 pb-2 pt-1.5 font-display text-[13px] font-bold uppercase leading-none tracking-[0.04em] ${isActive ? "text-[#F7DA8A]" : "text-[#A79E90]"}`}>
             {({ isActive }) => (
               <>
                 <span className={`grid h-8 w-12 place-items-center rounded-lg border-2 transition-transform ${isActive ? "chrome-active -translate-y-0.5" : "border-transparent"}`}><Icon className="icon-glint h-6 w-6" /></span>

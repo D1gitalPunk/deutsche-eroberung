@@ -58,7 +58,7 @@ export function LandingDemoQuiz() {
       {hasAnswered ? (
         <div className="pop-in mt-3 rounded-lg border-2 border-[#C9A45C]/70 bg-[#FBF4E0] p-3" data-testid="landing-demo-result" aria-live="polite">
           <p className={`flex items-center gap-2 font-display text-lg font-extrabold ${isCorrect ? "text-[#3E6B2C]" : "text-[#A2322A]"}`}>
-            {isCorrect ? <>Richtig! <span className="ml-auto flex items-center gap-1 rounded-full bg-[#1E3366] px-2.5 py-0.5 text-base text-[#F2D27A]"><GiPowerLightning className="h-4 w-4" />+{DEMO_XP} XP</span></> : "Knapp daneben – ein Herz weg."}
+            {isCorrect ? <>Richtig! <span className="ml-auto flex items-center gap-1 rounded-full bg-[#1A1613] px-2.5 py-0.5 text-base text-[#F2D27A]"><GiPowerLightning className="h-4 w-4" />+{DEMO_XP} XP</span></> : "Knapp daneben – ein Herz weg."}
           </p>
           <p className="mt-1 text-sm font-medium text-[#6B5A45]">{question.explanation}</p>
           <Link to="/registrieren?next=%2Fspiel" data-testid="landing-demo-cta" className="btn3d mt-3 flex w-full items-center justify-center gap-2 bg-[#4F7A3A] px-5 py-3 text-white [--edge:#34522A]">
@@ -73,7 +73,7 @@ export function LandingDemoQuiz() {
 }
 
 function optionTone({ i, picked, answer }) {
-  if (picked === null) return "border-[#B89B6A] bg-[#FBF4E0] text-[#2A1E14] hover:border-[#1E3366] hover:bg-white";
+  if (picked === null) return "border-[#B89B6A] bg-[#FBF4E0] text-[#2A1E14] hover:border-[#9E2A24] hover:bg-white";
   if (i === answer) return "border-[#3E6B2C] bg-[#DDEBCB] text-[#24401A]";
   if (i === picked) return "border-[#A2322A] bg-[#F4D3CC] text-[#5E1E1E]";
   return "border-[#D9C7A0] bg-[#F3EAD3] text-[#8F7C62] opacity-70";

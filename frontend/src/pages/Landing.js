@@ -39,11 +39,11 @@ function LandingHeader() {
     <header className="chrome chrome-trim-b sticky top-0 z-30">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <SiteLogo testId="landing-logo" />
-        <nav className="hidden items-center gap-6 font-display text-[17px] font-bold uppercase tracking-[0.06em] text-[#C9D3EA] md:flex">
+        <nav className="hidden items-center gap-6 font-display text-[17px] font-bold uppercase tracking-[0.06em] text-[#D8D0C2] md:flex">
           {NAV_LINKS.map(([href, label]) => <a key={href} href={href} className="hover:text-[#F7DA8A]">{label}</a>)}
         </nav>
         <div className="flex items-center gap-2">
-          <Link to="/anmelden?next=%2Fspiel" className="hidden text-sm font-semibold text-[#C9D3EA] hover:text-[#F7DA8A] sm:inline">Anmelden</Link>
+          <Link to="/anmelden?next=%2Fspiel" className="hidden text-sm font-semibold text-[#D8D0C2] hover:text-[#F7DA8A] sm:inline">Anmelden</Link>
           {SHOP_ENABLED ? (
             <Link to="/shop" data-testid="landing-nav-shop" className="chrome-btn hidden px-3 py-2 text-sm font-semibold sm:inline-flex"><GiSwapBag className="h-4 w-4" />Shop</Link>
           ) : null}
@@ -58,13 +58,13 @@ function Hero() {
   return (
     <section className="relative overflow-hidden">
       <img src={heroImg} alt="Gemaltes Tal mit Burg, Dorf und Kathedrale im Morgenlicht" className="absolute inset-0 h-full w-full object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0F1B38]/80 via-[#0F1B38]/35 to-[#0F1B38]/90" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0F0C0A]/80 via-[#0F0C0A]/35 to-[#0F0C0A]/90" />
       <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 pb-14 pt-8 sm:px-6 sm:pt-14 lg:grid-cols-[1.05fr_1fr] lg:gap-12 lg:pb-20 lg:pt-20">
         <div className="text-center text-[#F6ECD2] lg:text-left">
-          <p className="inline-flex items-center gap-2 rounded-full border border-[#E8C46A]/50 bg-[#0F1B38]/60 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-[#F2D27A] sm:text-xs sm:tracking-[0.2em]">
+          <p className="inline-flex items-center gap-2 rounded-full border border-[#E8C46A]/50 bg-[#0F0C0A]/60 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-[#F2D27A] sm:text-xs sm:tracking-[0.2em]">
             <GiCrossedSwords className="h-4 w-4" />Kostenloses Browser-Spiel · Deutsche Geschichte
           </p>
-          <h1 className="mt-4 leading-[0.9] drop-shadow-[0_4px_0_rgba(8,14,34,.6)]">
+          <h1 className="mt-4 leading-[0.9] drop-shadow-[0_4px_0_rgba(0,0,0,.6)]">
             <span className="block bg-gradient-to-b from-[#FFF1C4] via-[#F2D27A] to-[#C9973F] bg-clip-text font-gothic text-6xl font-extrabold text-transparent sm:text-8xl">Deutsche</span>
             <span className="mt-1 block font-display text-4xl font-black uppercase tracking-[0.12em] text-[#F6ECD2] sm:text-6xl">Eroberung</span>
           </h1>
@@ -75,7 +75,7 @@ function Hero() {
             <PlayButton />
             <Link to="/anmelden?next=%2Fspiel" className="chrome-btn px-6 py-4 font-semibold">Schon Konto? Anmelden</Link>
           </div>
-          <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-[#DCE4F5] lg:justify-start">
+          <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-[#D8D0C2] lg:justify-start">
             {TRUST.map((t) => <li key={t} className="flex items-center gap-1.5"><GiCheckMark className="h-4 w-4 text-[#9BD07A]" />{t}</li>)}
           </ul>
         </div>
@@ -92,12 +92,12 @@ function LootStrip() {
     <div className="chrome chrome-trim-b border-t-2 border-[#D9B45E]">
       <dl className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-4 py-5 sm:grid-cols-4 sm:px-6" data-testid="landing-stats">
         {STATS.map(({ value, label, Icon }) => (
-          <div key={label} className="flex items-center gap-3 rounded-xl border border-white/10 bg-[#0A132A]/40 px-3 py-2.5 shadow-[inset_0_1px_2px_rgba(0,0,0,.4)]">
+          <div key={label} className="flex items-center gap-3 rounded-xl border border-white/10 bg-[#050403]/40 px-3 py-2.5 shadow-[inset_0_1px_2px_rgba(0,0,0,.4)]">
             <Icon className="icon-glint h-9 w-9 shrink-0 text-[#E8C46A]" />
             <div className="min-w-0">
               <dt className="sr-only">{label}</dt>
               <dd className="font-display text-2xl font-extrabold leading-none text-[#F2D27A]">{value}</dd>
-              <dd className="mt-1 text-[11px] font-semibold uppercase leading-tight tracking-wider text-[#C9D3EA]">{label}</dd>
+              <dd className="mt-1 text-[11px] font-semibold uppercase leading-tight tracking-wider text-[#D8D0C2]">{label}</dd>
             </div>
           </div>
         ))}
@@ -116,7 +116,7 @@ function HowItPlays() {
           <li key={text} className="relative flex items-center gap-4 sm:flex-col sm:text-center">
             <span className="relative grid h-14 w-14 shrink-0 place-items-center rounded-full border-[3px] border-[#F6ECD2] text-white shadow-[0_0_0_3px_#B8862A,0_5px_0_3px_#5A3E1E]" style={{ background: STEP_COLORS[i] }}>
               <Icon className="icon-glint h-7 w-7" />
-              <span className="absolute -right-1.5 -top-1.5 grid h-6 w-6 place-items-center rounded-full border-2 border-[#F6ECD2] bg-[#1E3366] font-display text-sm font-extrabold text-[#F2D27A]">{i + 1}</span>
+              <span className="absolute -right-1.5 -top-1.5 grid h-6 w-6 place-items-center rounded-full border-2 border-[#F6ECD2] bg-[#1A1613] font-display text-sm font-extrabold text-[#F2D27A]">{i + 1}</span>
             </span>
             <span className="font-display text-lg font-bold leading-tight">{text}</span>
           </li>
@@ -144,7 +144,7 @@ function SeasonSelect() {
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#F2D27A]">12 Saisons</p>
           <h2 className="mt-2 font-display text-4xl font-extrabold text-[#F6ECD2] sm:text-5xl">Von der Steinzeit bis heute</h2>
-          <p className="mt-3 font-medium text-[#C9D3EA]">Vier Saisons sind bereits voll spielbar, weitere folgen. Die NS-Zeit wird faktisch, quellenbasiert und kritisch behandelt.</p>
+          <p className="mt-3 font-medium text-[#D8D0C2]">Vier Saisons sind bereits voll spielbar, weitere folgen. Die NS-Zeit wird faktisch, quellenbasiert und kritisch behandelt.</p>
         </div>
         <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4">
           {ERAS.map((era) => <SeasonCard key={era.id} era={era} />)}
@@ -164,22 +164,22 @@ function SeasonCard({ era }) {
       to={`/spiel/epoche/${era.id}`}
       data-testid={`landing-era-${era.id}`}
       aria-label={`Saison ${era.num}: ${era.title} – ${isPlayable ? "Saison öffnen" : "Überblick ansehen"}`}
-      className="group relative block aspect-[3/4] overflow-hidden rounded-xl border-2 border-[#D9B45E] bg-[#0F1B38] bg-cover bg-center shadow-[0_4px_0_#0A132A,0_14px_24px_-10px_rgba(0,0,0,.7)] transition-transform hover:-translate-y-1"
+      className="group relative block aspect-[3/4] overflow-hidden rounded-xl border-2 border-[#D9B45E] bg-[#0F0C0A] bg-cover bg-center shadow-[0_4px_0_#050403,0_14px_24px_-10px_rgba(0,0,0,.7)] transition-transform hover:-translate-y-1"
       style={{ backgroundImage: `url(${art.phoneLqip})` }}
     >
       <img src={art.phone} alt="" loading="lazy" className={`absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${isPlayable ? "" : "grayscale-[.65] brightness-75"}`} />
-      <div className="absolute inset-0 bg-gradient-to-b from-[#0A132A]/10 via-transparent to-[#0A132A]/95" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#050403]/10 via-transparent to-[#050403]/95" />
       <span className="absolute left-2 top-2 grid h-11 w-10 place-items-center rounded-b-lg rounded-t-sm border-2 border-[#F6ECD2] font-display text-lg font-extrabold text-white shadow-[0_3px_0_rgba(0,0,0,.45)]" style={{ background: style.c }}>{era.num}</span>
       {isPlayable ? (
         <span className="absolute right-2 top-2 flex items-center gap-1 rounded-full border border-[#CFE8B8] bg-[#4F7A3A] px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-white"><GiTreasureMap className="h-3.5 w-3.5" />{levels.length} Level</span>
       ) : (
-        <span className="absolute right-2 top-2 flex items-center gap-1 rounded-full bg-[#0A132A]/85 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#C9D3EA]"><GiPadlock className="h-3.5 w-3.5" />Demnächst</span>
+        <span className="absolute right-2 top-2 flex items-center gap-1 rounded-full bg-[#050403]/85 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#D8D0C2]"><GiPadlock className="h-3.5 w-3.5" />Demnächst</span>
       )}
       <div className="absolute inset-x-0 bottom-0 p-3 sm:p-4">
         <p className="text-[11px] font-semibold uppercase tracking-widest text-[#F2D27A]">{era.period}</p>
         <h3 className="mt-0.5 font-display text-lg font-extrabold leading-tight text-[#F6ECD2] sm:text-xl">{era.title}</h3>
-        <p className="mt-1 hidden text-sm font-medium leading-snug text-[#C9D3EA] line-clamp-2 sm:block">{era.focus}</p>
-        <span className={`mt-2 inline-flex items-center gap-1 text-sm font-semibold ${isPlayable ? "text-[#F7DA8A]" : "text-[#9DAED6]"}`}>
+        <p className="mt-1 hidden text-sm font-medium leading-snug text-[#D8D0C2] line-clamp-2 sm:block">{era.focus}</p>
+        <span className={`mt-2 inline-flex items-center gap-1 text-sm font-semibold ${isPlayable ? "text-[#F7DA8A]" : "text-[#A79E90]"}`}>
           {isPlayable ? "Saison öffnen" : "Überblick ansehen"}<GiPlainArrow className="h-3.5 w-3.5 -rotate-90 transition-transform group-hover:translate-x-0.5" />
         </span>
       </div>
@@ -200,7 +200,7 @@ function Reichskarte() {
         <ul className="mt-6 space-y-3">
           {PERKS.map(({ Icon, text, color }) => (
             <li key={text} className="flex items-center gap-3 font-semibold">
-              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg border-2 border-[#D9B45E] bg-[#15264C] shadow-[0_3px_0_#0A132A]"><Icon className="icon-glint h-6 w-6" style={{ color }} /></span>
+              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg border-2 border-[#D9B45E] bg-[#1A1613] shadow-[0_3px_0_#050403]"><Icon className="icon-glint h-6 w-6" style={{ color }} /></span>
               {text}
             </li>
           ))}
@@ -274,11 +274,11 @@ function Faq() {
           </details>
         ))}
       </div>
-      <div className="chrome relative mt-14 overflow-visible rounded-2xl border-2 border-[#D9B45E] px-6 pb-8 pt-10 text-center shadow-[0_5px_0_#0A132A,0_18px_30px_-12px_rgba(8,14,34,.6)] sm:px-10">
+      <div className="chrome relative mt-14 overflow-visible rounded-2xl border-2 border-[#D9B45E] px-6 pb-8 pt-10 text-center shadow-[0_5px_0_#050403,0_18px_30px_-12px_rgba(0,0,0,.6)] sm:px-10">
         <img src={guideSrc({ pose: "celebrating", season: "00" })} alt="" className={`absolute -top-14 left-1/2 h-24 -translate-x-1/2 ${GUIDE_IMG_CLASS}`} />
         <GiOpenTreasureChest className="icon-glint mx-auto mt-4 h-10 w-10 text-[#F2D27A]" />
         <h2 className="mt-2 font-display text-4xl font-extrabold text-[#F6ECD2]">Bereit für deine erste Eroberung?</h2>
-        <p className="mt-2 font-medium text-[#C9D3EA]">Saison 00 wartet: Jäger, Sammler, erste Bauern.</p>
+        <p className="mt-2 font-medium text-[#D8D0C2]">Saison 00 wartet: Jäger, Sammler, erste Bauern.</p>
         <PlayButton className="mt-6" testId="landing-play-final" />
       </div>
     </section>
@@ -341,7 +341,7 @@ const FEATURES = [
 const PERKS = [
   { Icon: GiFlame, color: "#FFB25A", text: "Tages- und Serienziele mit Truhen-Belohnung" },
   { Icon: GiCrossedSwords, color: "#F2D27A", text: "Duelle gegen Lena, Max, Theophanu & den Kaiser-Bot" },
-  { Icon: GiCardPickup, color: "#9FC2F0", text: "18 sammelbare Geschichtskarten im Profil" },];
+  { Icon: GiCardPickup, color: "#E8C46A", text: "18 sammelbare Geschichtskarten im Profil" },];
 
 const FAQ = [
   ["Kostet Deutsche Eroberung etwas?", "Nein. Das Spiel ist free-to-play. Du brauchst nur ein kostenloses Konto – keine Zahlung, keine Installation."],
