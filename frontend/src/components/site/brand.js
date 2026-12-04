@@ -66,7 +66,7 @@ export function SiteFooter() {
         <p className="text-xs font-semibold text-center sm:text-right">Prototyp · Fortschritt wird lokal gespeichert<br />© 2026 Deutsche Eroberung</p>
       </div>
       <p className="text-center text-[11px] pb-5 px-4 flex items-center justify-center gap-1">
-        <MapIcon className="w-3 h-3" /> Originales Lernspiel – nicht mit InnoGames verbunden. Artwork: eigenes Spielmaterial. Icons: <a href="https://game-icons.net" target="_blank" rel="noreferrer" className="underline hover:text-[#F7DA8A]">game-icons.net</a> (CC BY 3.0).
+        <MapIcon className="w-3 h-3" /> Originales Lernspiel. Artwork: eigenes Spielmaterial. Icons: <a href="https://game-icons.net" target="_blank" rel="noreferrer" className="underline hover:text-[#F7DA8A]">game-icons.net</a> (CC BY 3.0).
       </p>
     </footer>
   );
