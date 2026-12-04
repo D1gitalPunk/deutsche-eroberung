@@ -10,12 +10,17 @@ export const ARTICLE_NEANDERTALER = {
   summary:
     "Steckbrief, Fundgeschichte, Lebensweise und Aussterben – und warum ein Teil ihrer Gene in uns weiterlebt. Mit Quellen und Quiz-Anschluss an Saison 00.",
   seo: {
-    title: "Neandertaler: Steckbrief, Lebensweise & Aussterben | Deutsche Eroberung",
+    title: "Neandertaler: Steckbrief & Aussterben | Deutsche Eroberung",
     description:
-      "Wer waren die Neandertaler? Steckbrief, Fundort Neandertal 1856, Unterschied zu Homo sapiens, Aussterben und Neandertaler-Gene – quellenbasiert erklärt.",
+      "Wann lebten die Neandertaler, warum starben sie aus und wie viel Neandertaler-DNA steckt in uns? Steckbrief, Fund 1856 und Quellen.",
     image: "/articles/neandertaler/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03T14:05:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
+  },
+  answer: {
+    heading: "Wer waren die Neandertaler?",
+    text:
+      "Neandertaler (Homo neanderthalensis) waren eine Menschenform, die etwa 400.000 bis rund 40.000 Jahre vor heute in Europa und Westasien lebte; der Name kommt vom Fund 1856 im Neandertal bei Düsseldorf. Sie jagten Großwild, nutzten Feuer und bestatteten Tote. Ihr Verschwinden hing mit Klima, kleinen Gruppen und Kontakt zu Homo sapiens zusammen; viele Menschen außerhalb Afrikas tragen heute 1–2 % Neandertaler-DNA.",
   },
   takeaways: [
     "Neandertaler (Homo neanderthalensis) lebten rund 400.000 bis etwa 40.000 Jahre vor heute in Europa und Westasien.",
@@ -228,7 +233,7 @@ export const ARTICLE_NEANDERTALER = {
       type: "callout",
       text: "„Aussterben“ heißt hier: keine eigenständige Neandertaler-Population mehr. Genetisch leben sie in vielen heutigen Menschen weiter.",
     },
-    { type: "h2", id: "gene", text: "Was von ihnen bleibt: unsere Gene" },
+    { type: "h2", id: "gene", text: "Neandertaler-Gene: Was von ihnen in uns bleibt" },
     {
       type: "p",
       text: "Seit der Entschlüsselung des Neandertaler-Genoms (Max-Planck-Institut für evolutionäre Anthropologie, Leipzig) wissen wir: Menschen mit Wurzeln außerhalb Afrikas tragen typischerweise etwa **1–2 %** Neandertaler-DNA. Manche Varianten beeinflussen Immunsystem, Haut oder Stoffwechsel – mit Vor- und Nachteilen. Die Zahlen sind Durchschnitte; Individuen und Regionen unterscheiden sich. Menschen mit ausschließlich tiefer afrikanischer Herkunft tragen in der Regel **deutlich weniger** klassische Neandertaler-DNA (aber nicht zwingend keine) – ein Hinweis auf die Ausbreitungsgeschichte von Homo sapiens.",
@@ -278,32 +283,36 @@ export const ARTICLE_NEANDERTALER = {
   ],
   faq: [
     {
-      q: "Wann lebten die Neandertaler?",
-      a: "Großer Rahmen: etwa 400.000 bis rund 40.000 Jahre vor heute. Regional und methodisch gibt es Spannbreiten; entscheidend ist: Sie verschwinden aus der Überlieferung, während Homo sapiens Europa dauerhaft besiedelt.",
+      q: "Wann und wo lebten die Neandertaler?",
+      a: "Neandertaler lebten etwa 400.000 bis rund 40.000 Jahre vor heute in Europa und Westasien. Regional und methodisch gibt es Spannbreiten. Entscheidend ist: Sie verschwinden aus der Überlieferung, während Homo sapiens Europa dauerhaft besiedelt. Der namengebende Fundort liegt im Neandertal bei Mettmann.",
     },
     {
       q: "Wo wurde der Neandertaler gefunden?",
-      a: "Der namengebende Fund stammt von **1856** aus dem **Neandertal** bei Mettmann (nahe Düsseldorf). Vergleichbare Funde gibt es in ganz Europa und im Nahen Osten.",
+      a: "Der namengebende Fund stammt von **1856** aus dem **Neandertal** bei Mettmann (nahe Düsseldorf). Steinbrucharbeiter bargen Knochen in der Kleinen Feldhofer Grotte; Johann Carl Fuhlrott erkannte ihre Bedeutung. Vergleichbare Funde gibt es in ganz Europa und im Nahen Osten. Das Originalskelett liegt seit 1877 im LVR-LandesMuseum Bonn.",
     },
     {
       q: "Was ist der Unterschied zwischen Neandertaler und Homo sapiens?",
-      a: "Unterschiede liegen vor allem in Schädel- und Körperbau sowie in demografischen und kulturellen Mustern. Beide jagten, nutzten Feuer und Werkzeuge; Homo sapiens setzte sich langfristig durch, mischte sich aber genetisch mit Neandertalern.",
+      a: "Unterschiede liegen vor allem in Schädel- und Körperbau sowie in demografischen Mustern: kräftiger Bau, Überaugenwülste, teils andere Gliedmaßenproportionen. Beide jagten, nutzten Feuer und Werkzeuge des Moustérien bzw. eigener Traditionen. Zeitweise lebten sie parallel in Europa. Homo sapiens setzte sich langfristig durch, mischte sich aber genetisch mit Neandertalern.",
     },
     {
       q: "Warum sind die Neandertaler ausgestorben?",
-      a: "Wahrscheinlich ein Zusammenspiel aus Klima, kleinen Populationsgrößen und Konkurrenz bzw. Kontakt mit Homo sapiens. Es war kein einzelnes „Katastrophenjahr“.",
+      a: "Forschung nennt ein Zusammenspiel aus Klima, kleinen Populationsgrößen und Konkurrenz bzw. Kontakt mit Homo sapiens. Klimaschwankungen in der letzten Kaltzeit veränderten Lebensräume; kleine Gruppen waren anfällig. Es war kein einzelnes „Katastrophenjahr“. Assimilation und Verdrängung konnten parallel laufen, bis die Neandertaler aus der Überlieferung verschwinden.",
     },
     {
       q: "Haben Menschen heute noch Neandertaler-Gene?",
-      a: "Ja. Außerhalb Afrikas typischerweise etwa **1–2 %** Neandertaler-DNA – Nachweis durch Genomstudien des Max-Planck-Instituts und Folgestudien.",
+      a: "Ja. Außerhalb Afrikas tragen viele Menschen typischerweise etwa **1–2 %** Neandertaler-DNA. Das zeigen Genomstudien des Max-Planck-Instituts und Folgestudien. Manche Varianten beeinflussen Immunsystem, Haut oder Stoffwechsel. Introgression bedeutet Genfluss: Vermischung, nicht „halbe Neandertaler“. Genetisch lebt ein Teil von ihnen in uns weiter.",
     },
     {
       q: "Waren Neandertaler dumm?",
-      a: "Nein. Gehirnvolumen, Werkzeuge, Jagd und Bestattungen sprechen gegen das alte Klischee. „Anders“ heißt nicht „weniger intelligent“.",
+      a: "Nein. Gehirnvolumen, Werkzeuge, Jagd und Bestattungen sprechen gegen das alte Klischee. Feuer, Speere und Pflege Verletzter zeigen soziales Verhalten. „Anders“ heißt nicht „weniger intelligent“. Die Forschung sieht komplexe Kulturtechnik, keine misslungene Vorstufe des modernen Menschen. Das Populärbild vom Rohling hält der Quellenlage nicht stand.",
     },
     {
       q: "Was sind die Schöninger Speere?",
-      a: "Hölzerne Jagdwaffen aus Niedersachsen, ca. 300.000–200.000 Jahre alt (Datierung umstritten) – die ältesten vollständig erhaltenen Speere der Welt. Sie gehören in den mittelpaläolithischen Kontext der Neandertaler-Zeit in Mitteleuropa.",
+      a: "Hölzerne Jagdwaffen aus Niedersachsen, ca. 300.000–200.000 Jahre alt (Datierung umstritten) – die ältesten vollständig erhaltenen Speere der Welt. Sie gehören in den mittelpaläolithischen Kontext der Neandertaler-Zeit in Mitteleuropa und zeigen geplante Großwildjagd aus nächster Nähe. Zwischen Mauer und klassischen Neandertalern liegt eine lange Entwicklungsgeschichte.",
+    },
+    {
+      q: "Wie groß waren Neandertaler und wie sahen sie aus?",
+      a: "Neandertaler wirkten kräftig, oft mit kürzeren Gliedmaßen, ausgeprägten Überaugenwülsten und großem Gehirnvolumen. Breite Nasen und muskulöse Körper passten zu kühlen Klimaphasen. Das Bild kommt aus Skelettvergleichen, nicht aus Fotos. Genaue Körpergröße in Zentimetern hängt von einzelnen Funden ab und wird hier ohne zusätzliche Quelle nicht beziffert.",
     },
   ],
   sources: [

@@ -54,8 +54,14 @@ function articleBodyHtml(art) {
 
 function renderArticleShell(era, art) {
   const title = art.headline || art.title;
+  const answer = art.answer?.heading && art.answer?.text
+    ? `<section><h2>${esc(art.answer.heading)}</h2><p>${inlineToHtml(art.answer.text)}</p></section>`
+    : "";
   const takeaways = (art.takeaways || []).map((t) => `<li>${inlineToHtml(t)}</li>`).join("");
   const faq = (art.faq || []).map((f) => `<details><summary>${esc(f.q)}</summary><p>${inlineToHtml(f.a)}</p></details>`).join("");
+  const weiter = (art.weiterlesen || [])
+    .map((l) => `<li><a href="/spiel/epoche/${esc(era.id)}/artikel/${esc(l.id)}">${esc(l.label)}</a></li>`)
+    .join("");
   const sources = (art.sources || []).map((s) => `<li>${esc(s)}</li>`).join("");
   return `
 <main>
@@ -63,9 +69,11 @@ function renderArticleShell(era, art) {
     <p>Saison ${esc(era.num)} · ${esc(era.title)}</p>
     <h1>${esc(title)}</h1>
     <p>${esc(art.summary || "")}</p>
+    ${answer}
     ${takeaways ? `<section><h2>Das Wichtigste</h2><ol>${takeaways}</ol></section>` : ""}
     ${articleBodyHtml(art)}
     ${faq ? `<section><h2>Häufige Fragen</h2>${faq}</section>` : ""}
+    ${weiter ? `<section><h2>Weiterlesen</h2><ul>${weiter}</ul></section>` : ""}
     ${sources ? `<section><h2>Quellen</h2><ul>${sources}</ul></section>` : ""}
   </article>
 </main>`;

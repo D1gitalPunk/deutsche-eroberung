@@ -12,11 +12,20 @@ export const ARTICLE_KIMBERN_CAESAR = {
   seo: {
     title: "Kimbern, Teutonen & Caesar am Rhein | Deutsche Eroberung",
     description:
-      "Kimbern und Teutonen ab 113 v. Chr., Siege des Marius 102/101, Caesars Rheinbrücke 55 v. Chr. und De bello Gallico – erste Zusammenstöße Roms mit germanischen Gruppen erklärt.",
+      "Wer waren Kimbern und Teutonen, wie besiegte Marius sie 102/101 v. Chr. und warum baute Caesar 55 v. Chr. eine Brücke über den Rhein?",
     image: "/articles/kimbern-caesar/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T06:52:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
   },
+  answer: {
+    heading: "Wer waren die Kimbern und Teutonen?",
+    text:
+      "Kimbern und Teutonen waren Gruppen aus dem Norden, die ab etwa 113 v. Chr. nach Süden zogen und mehrere römische Heere besiegten, bis Gaius Marius sie 102 und 101 v. Chr. schlug. Die Namen stammen aus römischer Überlieferung; die genaue Herkunft bleibt umstritten. Später setzt Caesar den Rhein als Grenze und baut 55 v. Chr. eine Brücke als Machtdemonstration.",
+  },
+  weiterlesen: [
+    { id: "germanen", label: "Germanen: Sammelbegriff und Alltag" },
+    { id: "varusschlacht", label: "Varusschlacht 9 n. Chr." },
+  ],
   takeaways: [
     "Ab 113 v. Chr. ziehen Kimbern und Teutonen durch Europa und besiegen mehrere römische Heere.",
     "Gaius Marius schlägt sie 102 und 101 v. Chr. vernichtend – ein Wendepunkt für Rom.",
@@ -105,7 +114,7 @@ export const ARTICLE_KIMBERN_CAESAR = {
       type: "p",
       text: "Wichtig gegen Mythen: Das war kein „deutscher Ursprungsfeldzug“. Es waren historische Wander- und Kriegskonflikte der späten Republik – in römischen Worten erzählt. Nationale Umdeutungen des 19. Jahrhunderts gehören nicht in die Antike zurückprojiziert.",
     },
-    { type: "h2", id: "marius", text: "Marius siegt: 102 und 101 v. Chr." },
+    { type: "h2", id: "marius", text: "Marius siegt: Aquae Sextiae 102 und Vercellae 101 v. Chr." },
     {
       type: "figure",
       src: "/articles/kimbern-caesar/marius.jpg",
@@ -216,32 +225,28 @@ export const ARTICLE_KIMBERN_CAESAR = {
   ],
   faq: [
     {
-      q: "Wer waren Kimbern und Teutonen?",
-      a: "Gruppen, die ab dem späten 2. Jahrhundert v. Chr. durch Europa zogen und römische Heere besiegten, bis Marius sie 102/101 v. Chr. schlug. Die Namen stammen aus römischer Überlieferung.",
-    },
-    {
       q: "Wann besiegte Marius Kimbern und Teutonen?",
-      a: "102 v. Chr. die Teutonen, 101 v. Chr. die Kimbern.",
+      a: "Gaius Marius besiegte die Teutonen 102 v. Chr. und die Kimbern 101 v. Chr. Die Siege beendeten die unmittelbare Bedrohung und machten Marius in der römischen Erzählung zum Retter. Für Schule und Quiz reichen Jahre und Name; Schlachtfelddetails schwanken je nach Quelle.",
     },
     {
-      q: "Was schreibt Caesar über den Rhein?",
-      a: "In De bello Gallico beschreibt er den Rhein als Grenze zwischen Galliern und Germanen – eine politisch nützliche Linie.",
+      q: "Was schreibt Caesar in „De bello Gallico“ über die Germanen?",
+      a: "In „De bello Gallico“ beschreibt Caesar den Rhein als Grenze zwischen Galliern und Germanen – eine politisch nützliche Linie. Ob der Fluss ethnisch klar trennte, ist zweifelhaft; politisch funktioniert die Karte hervorragend. Wer jenseits des Rheins kämpfte, galt als besonders gefährlich. Das Werk prägt das römische Germanenbild nachhaltig.",
     },
     {
       q: "Warum baute Caesar 55 v. Chr. eine Rheinbrücke?",
-      a: "Vor allem als Machtdemonstration: kurze Überquerung, danach Abriss – kein Dauerübergang.",
+      a: "Vor allem als Machtdemonstration: kurze Überquerung, danach Abriss – kein Dauerübergang. Caesar zeigte, dass Rom den Rhein jederzeit überschreiten konnte, wie schon 58 v. Chr. gegen Ariovist. Die Brücke war Signal, nicht Handelsstraße oder Festungsbau. Im Quiz ist genau diese Pointe prüfungsrelevant: Überqueren und wieder abreißen.",
     },
     {
       q: "Gehören Kimbern zum Germanen-Thema?",
-      a: "Ja als frühe Begegnung Roms mit Gruppen aus dem Norden/Osten – thematisch vor und neben dem späteren Germanen-Diskurs.",
+      a: "Ja als frühe Begegnung Roms mit Gruppen aus dem Norden und Osten – thematisch vor und neben dem späteren Germanen-Diskurs. Ab etwa 113 v. Chr. zogen sie nach Süden und besiegten mehrere römische Heere, unter anderem bei Noreia und Arausio. Mehr zur Sammelbezeichnung im [Germanen-Artikel](/spiel/epoche/epoche-00/artikel/germanen).",
     },
     {
       q: "Ist das der Ursprung der Deutschen?",
-      a: "Nein. Nationale Gleichsetzungen des 19. Jahrhunderts sind Mythen, keine antike Kontinuität.",
+      a: "Nein. Nationale Gleichsetzungen des 19. Jahrhunderts sind Mythen, keine antike Kontinuität. Kimbern und Teutonen erklären römische Krisen und Grenzpolitik, nicht eine Ursprungsnation. Marius’ Siege 102/101 v. Chr. beendeten die unmittelbare Bedrohung. Caesars Rhein-Linie folgt später; geradlinige Nationsgeschichten hält die Forschung nicht.",
     },
     {
-      q: "Was lesen nach diesem Artikel?",
-      a: "Den Germanen-Überblick (Parent) und danach die Varusschlacht – nächste große Eskalation am Rhein/Germanien.",
+      q: "Wer war Ariovist?",
+      a: "Ariovist war ein suebischer Anführer, den Caesar 58 v. Chr. im Elsass besiegte – der erste große Rheinkonflikt in „De bello Gallico“. Er zeigt Caesars Germanenpolitik vor der Rheinbrücke von 55 v. Chr. und gehört zur frühen Begegnung Roms mit Gruppen östlich des Rheins.",
     },
   ],
   sources: [

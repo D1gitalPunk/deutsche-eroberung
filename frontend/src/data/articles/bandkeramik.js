@@ -10,12 +10,17 @@ export const ARTICLE_BANDKERAMIK = {
   summary:
     "Um 5500 v. Chr. kommen Ackerbau, Viehzucht und Langhäuser nach Mitteleuropa. Was die Linearbandkeramik war, wie sie lebte – und warum Funde wie Talheim auch Gewalt zeigen.",
   seo: {
-    title: "Bandkeramiker: Erste Bauern, Langhäuser & Talheim | Deutsche Eroberung",
+    title: "Bandkeramiker: die ersten Bauern | Deutsche Eroberung",
     description:
-      "Linearbandkeramik erklärt: Jungsteinzeit ab ca. 5500 v. Chr., Langhäuser, verzierte Gefäße, Lössböden und das Massengrab von Talheim – quellenbasiert für Schule und Quiz.",
+      "Wer waren die Bandkeramiker? Erste Bauern ab ca. 5500 v. Chr., Langhäuser, Lössböden, Talheim – und was die Neolithische Revolution veränderte.",
     image: "/articles/bandkeramik/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03T16:42:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
+  },
+  answer: {
+    heading: "Wer waren die Bandkeramiker?",
+    text:
+      "Die Bandkeramiker (Linearbandkeramik) waren die ersten bäuerlichen Gemeinschaften Mitteleuropas, etwa 5500–4900 v. Chr. Ihr Name kommt von bandförmigen Linien auf Tongefäßen; sie lebten in Langhäusern auf Lössböden, bauten Emmer und Einkorn an und hielten Rind, Schaf, Ziege und Schwein. Die Kultur breitete sich aus dem Karpatenbecken aus und markiert den Start der Jungsteinzeit in der Region.",
   },
   takeaways: [
     "Um 5500 v. Chr. erreichten Ackerbau und Viehzucht Mitteleuropa – der Beginn der Jungsteinzeit (Neolithikum) in der Region.",
@@ -114,7 +119,7 @@ export const ARTICLE_BANDKERAMIK = {
       type: "callout",
       text: "„Bandkeramik“ und „Linearbandkeramik“ meinen im Schul- und Spielkontext meist dieselbe frühneolithische Kultur Mitteleuropas (LBK).",
     },
-    { type: "h2", id: "neolithikum", text: "Was die Jungsteinzeit verändert" },
+    { type: "h2", id: "neolithikum", text: "Neolithische Revolution: Was die Jungsteinzeit veränderte" },
     {
       type: "p",
       text: "Das **Neolithikum** (Jungsteinzeit) steht für einen Bündel von Veränderungen: Pflanzenanbau, Tierhaltung, sesshafte Siedlungen, oft Keramik und neue Steinwerkzeuge (geschliffene Beile). In der Forschung spricht man vom **neolithischen Paket** – nicht jede Region übernimmt alles gleichzeitig, aber die Richtung ist klar: vom Jagen und Sammeln zum Produzieren von Nahrung.",
@@ -238,7 +243,7 @@ export const ARTICLE_BANDKERAMIK = {
     },
     {
       type: "p",
-      text: "Zwischen der letzten Eiszeitkunst und dem Start der LBK liegen viele Jahrtausende mit mesolithischen Jäger-Sammler-Gruppen. Der Artikel springt bewusst zum Quiz-relevanten Umbruch: **Wann kommt die Landwirtschaft?** Antwort: ungefähr **um 5500 v. Chr.** mit den Bandkeramikern.",
+      text: "Zwischen der letzten Eiszeitkunst und dem Start der LBK liegen viele Jahrtausende mit mesolithischen Jäger-Sammler-Gruppen. Der Artikel springt bewusst zum Quiz-relevanten Umbruch: **Wann kommt die Landwirtschaft?** Antwort: ungefähr **um 5500 v. Chr.** mit den Bandkeramikern. Später folgt in der Eisenzeit der Blick auf die [Kelten in Süddeutschland](/spiel/epoche/epoche-00/artikel/kelten).",
     },
     {
       type: "p",
@@ -285,32 +290,28 @@ export const ARTICLE_BANDKERAMIK = {
   ],
   faq: [
     {
-      q: "Wer waren die Bandkeramiker?",
-      a: "Frühneolithische Bauern Mitteleuropas (Linearbandkeramik). Sie betrieben ab ca. 5500 v. Chr. Ackerbau und Viehzucht und lebten in Langhäusern.",
-    },
-    {
-      q: "Wann erreichte die Landwirtschaft Mitteleuropa?",
-      a: "Ungefähr um 5500 v. Chr. – mit der Linearbandkeramik beginnt hier die Jungsteinzeit im engen Sinn.",
+      q: "Wann lebten die Bandkeramiker?",
+      a: "Die Bandkeramiker lebten etwa von 5500 bis 4900 v. Chr. Mit ihnen beginnt in Mitteleuropa die Jungsteinzeit im engen Sinn: Ackerbau, Viehzucht und Sesshaftigkeit. Die Kultur breitet sich entlang von Donau und Lössgürteln aus; spätere neolithische Formen lösen sie ab. Regional gibt es Spannbreiten; die Orientierungswerte reichen für Schule und Quiz.",
     },
     {
       q: "Woher hat die Linearbandkeramik ihren Namen?",
-      a: "Von den bandförmigen Linienmustern auf Tongefäßen – nicht von Waffen oder Grabhügeln.",
+      a: "Der Name kommt von den bandförmigen Linienmustern auf Tongefäßen – nicht von Waffen oder Grabhügeln. Archäologinnen datieren und zuordnen Kulturen oft über solche Scherben. Die Verzierungen sind das Erkennungszeichen der Kultur und der Grund, warum man von Linearbandkeramik oder Bandkeramikern spricht. Typische Langhäuser sind bildlich wichtig, heißen die Kultur aber nicht so.",
     },
     {
       q: "Wie wohnten die ersten Bauern?",
-      a: "Typischerweise in großen Langhäusern aus Holz, oft 20 bis über 30 Meter lang.",
+      a: "Typischerweise in großen Langhäusern aus Holz, oft 20 bis über 30 Meter lang. Pfostenlöcher und Gruben sind heute oft die einzigen Befunde. Unter einem Dach lagen Wohnen und Wirtschaft. Die Häuser standen in Siedlungen auf fruchtbaren Lössböden und prägten das Dorfbild der Linearbandkeramik.",
     },
     {
-      q: "Was ist das Massengrab von Talheim?",
-      a: "Ein bandkeramikzeitlicher Fund in Baden-Württemberg mit vielen menschlichen Überresten und Gewaltspuren – Hinweis auf Konflikte.",
+      q: "Was geschah beim Massaker von Talheim?",
+      a: "In Talheim (Baden-Württemberg) fand man ein bandkeramikzeitliches Massengrab mit vielen menschlichen Überresten und Gewaltspuren. Der Fund zeigt Konflikte unter frühen Bauern – das Zusammenleben war nicht immer friedlich. Sesshaftigkeit und Vorräte konnten Begehrlichkeiten wecken. Er gehört zu den dunkelsten Kapiteln der LBK.",
     },
     {
       q: "Was bauten und hielten Bandkeramiker?",
-      a: "Getreide (u. a. Emmer, Einkorn) und Haustiere wie Rind, Schaf, Ziege und Schwein; ergänzend Jagd und Sammeln.",
+      a: "Sie bauten Getreide an, darunter Emmer und Einkorn, und hielten Haustiere wie Rind, Schaf, Ziege und Schwein. Dazu kamen Steinbeile, Mahlsteine und Keramik im Alltag. Ergänzend blieben Jagd und Sammeln. Felder und Herden erklärten, warum Langhäuser und Lössböden so wichtig wurden.",
     },
     {
       q: "Sind Bandkeramiker mit Neandertalern verwandt?",
-      a: "Nein als eigene Art: Bandkeramiker sind anatomisch moderne Menschen (Homo sapiens). Neandertaler sind eine frühere Menschenform; zeitlich liegen Jahrtausende dazwischen.",
+      a: "Nein als eigene Art: Bandkeramiker sind anatomisch moderne Menschen (Homo sapiens). Neandertaler sind eine frühere Menschenform; zeitlich liegen Jahrtausende dazwischen. Dazwischen liegen mesolithische Jäger-Sammler und die Eiszeitkunst der sapiens. Der Unterschied liegt in Zeitstellung, Wirtschaft und Kultur – nicht in einer gemeinsamen Art. Mehr dazu im [Neandertaler-Artikel](/spiel/epoche/epoche-00/artikel/neandertaler).",
     },
   ],
   sources: [

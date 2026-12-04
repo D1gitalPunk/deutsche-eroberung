@@ -10,12 +10,17 @@ export const ARTICLE_KOELN_321 = {
   summary:
     "Ein Erlass Kaiser Konstantins von 321 erlaubte, Juden in den Stadtrat von Köln zu berufen. Er gilt als ältester schriftlicher Beleg jüdischen Lebens nördlich der Alpen. 2021 wurde „1700 Jahre jüdisches Leben in Deutschland“ begangen.",
   seo: {
-    title: "321: Jüdisches Leben in Köln | Deutsche Eroberung",
+    title: "Köln 321: 1700 Jahre jüdisches Leben | Deutsche Eroberung",
     description:
-      "Erlass Konstantins 321: Juden im Stadtrat von Köln – ältester schriftlicher Beleg jüdischen Lebens nördlich der Alpen. Codex Theodosianus 16,8,3 und Jubiläum 2021 erklärt.",
+      "Was geschah 321 in Köln? Der Erlass Konstantins, der älteste Beleg jüdischen Lebens nördlich der Alpen, und warum 2021 „1700 Jahre“ gefeiert wurde.",
     image: "/articles/koeln-321/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T07:14:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
+  },
+  answer: {
+    heading: "Was geschah 321 in Köln?",
+    text:
+      "321 erlaubte Kaiser Konstantin, Juden in den Stadtrat von Köln zu berufen (Codex Theodosianus 16,8,3) – der älteste schriftliche Beleg jüdischen Lebens nördlich der Alpen. Der Erlass zeigt Präsenz und Teilhabe, erzählt aber nicht die ganze Geschichte; spätantisches Recht bleibt ambivalent. 2021 wurde deshalb „1700 Jahre jüdisches Leben in Deutschland“ begangen.",
   },
   takeaways: [
     "321 n. Chr. erlaubte ein Erlass Kaiser Konstantins, Juden in den Stadtrat von Köln zu berufen.",
@@ -214,38 +219,43 @@ export const ARTICLE_KOELN_321 = {
   ],
   faq: [
     {
-      q: "Was geschah 321 in Köln?",
-      a: "Ein Erlass Konstantins erlaubte, Juden in den Stadtrat von Köln zu berufen.",
-    },
-    {
-      q: "Warum ist der Erlass wichtig?",
-      a: "Er gilt als ältester schriftlicher Beleg für jüdisches Leben nördlich der Alpen.",
+      q: "Wo ist die älteste jüdische Gemeinde Deutschlands?",
+      a: "321 liefert den ältesten schriftlichen Beleg jüdischen Lebens nördlich der Alpen – in Köln. Das ist kein Beweis für „die älteste Gemeinde“ im modernen Sinn, sondern ein Dokumentationsanker: Präsenz und mögliche Berufung in den Stadtrat sind schriftlich gesichert. Kaiser Konstantin erließ die Regelung im Codex Theodosianus.",
     },
     {
       q: "Wo ist der Erlass überliefert?",
-      a: "Im Codex Theodosianus, Stelle 16,8,3.",
+      a: "Der Erlass ist im Codex Theodosianus überliefert, Stelle 16,8,3. Die spätantike Rechtssammlung bewahrt den Kölner Text Konstantins. Ohne diese Überlieferung wüssten wir die Regelung von 321 nicht in dieser Form. Für Quiz und Schule reichen Jahr, Ort und Stelle der Sammlung als Merkfakten.",
     },
     {
       q: "Was wurde 2021 gefeiert?",
-      a: "„1700 Jahre jüdisches Leben in Deutschland“ – bundesweit mit vielen Veranstaltungen.",
+      a: "2021 wurde bundesweit „1700 Jahre jüdisches Leben in Deutschland“ begangen – gerechnet von 321 an. Viele Städte und Initiativen nutzten das Jubiläum für Erinnerung, Bildung und Begegnung. Es feiert Dokumentation und Kontinuität, nicht einen mythischen Gründungsakt. Der Verein 321–2021 koordinierte Aktivitäten bundesweit.",
     },
     {
       q: "Bedeutet 321 den Beginn allen jüdischen Lebens?",
-      a: "Nein. Es ist der älteste schriftliche Beleg in dieser Region – die Geschichte jüdischen Lebens ist älter und breiter.",
+      a: "Nein. 321 ist der älteste schriftliche Beleg in dieser Region – die Geschichte jüdischen Lebens ist älter und breiter. Der Erlass setzt Präsenz voraus; er erzählt nicht Alltag, Synagoge oder die Jahrhunderte danach. Museen und Archäologie in Köln ergänzen das Bild. Grenzen der Quelle gehören zur Vermittlung.",
     },
     {
       q: "Wie hängt das mit den Römerstädten zusammen?",
-      a: "Köln war römische Colonia; der Erlass gehört zur spätantiken Stadtgeschichte und vertieft den Römerstädte-Artikel.",
+      a: "Köln war römische Colonia Claudia Ara Agrippinensium und erhielt 50 n. Chr. Stadtrecht. Der Erlass von 321 gehört zur spätantiken Stadtgeschichte und vertieft den [Römerstädte-Artikel](/spiel/epoche/epoche-00/artikel/roemerstaedte). Jüdisches Leben ist Teil der Provinzstadt am Rhein, nicht ein späteres Anhängsel. Konstantin verband Stadtpolitik und Religionsordnung.",
     },
     {
       q: "Welcher Kaiser erließ die Regelung?",
-      a: "Konstantin (der Große).",
+      a: "Konstantin der Große. Der Erlass von 321 wird ihm zugeordnet und steht im Kontext spätantiker Stadt- und Religionspolitik. Er erlaubte ausdrücklich, Juden in den Stadtrat von Köln zu berufen. Für Quiz und Schule reicht der Name Konstantin plus Jahr 321.",
+    },
+    {
+      q: "War der Erlass von 321 ein Zeichen von Gleichberechtigung?",
+      a: "Nein. Der Erlass erlaubte die Berufung in den Stadtrat – oft eine Last mit Pflichten, nicht ein modernes Gleichheitsversprechen. Spätantikes Recht war ambivalent: Teilhabe und Verpflichtung lagen nah beieinander. Er zeigt Präsenz, nicht vollständige Emanzipation. Bedeutung und Grenze der Quelle gehören zusammen.",
+    },
+    {
+      q: "Wo sieht man heute jüdische Geschichte in Köln?",
+      a: "In Köln vermitteln Museen und Erinnerungsorte jüdische Geschichte – darunter das Projekt MiQua (LVR-Jüdisches Museum im Archäologischen Quartier) und die mittelalterliche Mikwe. 321 ist der schriftliche Anker; Archäologie und Museen ergänzen das Bild über Jahrhunderte. Das Jubiläum 2021 nutzte diese Orte für Bildung und Begegnung.",
     },
   ],
   sources: [
     "Codex Theodosianus 16,8,3",
     "Verein 321–2021: 1700 Jahre jüdisches Leben in Deutschland",
     "Stadt Köln / Museen und Erinnerungsprojekte zum Jubiläum 2021",
+    "MiQua – LVR-Jüdisches Museum im Archäologischen Quartier Köln (Projekt/Vermittlung)",
     "Überblicksdarstellungen zu Juden im Römischen Reich",
     "Deutsche Eroberung Lexikon: Römerstädte",
   ],

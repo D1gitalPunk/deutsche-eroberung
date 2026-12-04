@@ -9,12 +9,14 @@ import { Seo } from "@/components/seo";
 import { buildArticleSeo } from "@/lib/seo";
 import { resolvePromoProducts, shopBasePath } from "@/lib/promo";
 import { ArticleHeader } from "@/components/article/article-header";
+import { AnswerBlock } from "@/components/article/answer-block";
 import { Takeaways } from "@/components/article/takeaways";
 import { Glossary } from "@/components/article/glossary";
 import { ArticleBlocks, ArticleVideo } from "@/components/article/blocks";
 import { ArticleFaq } from "@/components/article/faq";
 import { ArticleSources } from "@/components/article/sources";
 import { FurtherReading } from "@/components/article/further-reading";
+import { Weiterlesen } from "@/components/article/weiterlesen";
 import { PromoStrip, PromoRow } from "@/components/article/promo";
 
 export default function ArticlePage() {
@@ -70,6 +72,7 @@ export default function ArticlePage() {
                 accent={s.d}
               />
               <PromoStrip product={products[0]} basePath={basePath} />
+              <AnswerBlock heading={art.answer?.heading} text={art.answer?.text} />
               <Takeaways items={art.takeaways} />
               {featuredVideo && <ArticleVideo block={featuredVideo} />}
               <Glossary items={art.glossary} />
@@ -86,6 +89,7 @@ export default function ArticlePage() {
                 </Link>
               )}
               <ArticleFaq items={art.faq} />
+              <Weiterlesen eraId={era.id} links={art.weiterlesen} />
               <FurtherReading era={era} articles={children} />
               <ArticleSources sources={art.sources} />
             </>

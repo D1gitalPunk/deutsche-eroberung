@@ -72,7 +72,8 @@ function injectHead(html, tags) {
   if (titleTag) {
     out = out.replace(/<title>[^<]*<\/title>/i, `<title>${titleTag.children}</title>`);
   }
-  // Remove previous description if present, then inject managed tags before </head>
+  // Drop the shell/generic description so only the page-specific one remains
+  out = out.replace(/<meta\s+name=["']description["'][^>]*>\s*/gi, "");
   const headBits = tags
     .filter((t) => t.tag !== "title")
     .map((t) => {

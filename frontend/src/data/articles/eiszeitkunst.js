@@ -10,15 +10,20 @@ export const ARTICLE_EISZEITKUNST = {
   summary:
     "Hohle Fels, Löwenmensch, Mammut und die ältesten Flöten der Welt – warum die Höhlen der Schwäbischen Alb UNESCO-Welterbe sind und was sie über frühe Menschen verraten.",
   seo: {
-    title: "Eiszeitkunst Schwäbische Alb: Venus, Flöten & UNESCO | Deutsche Eroberung",
+    title: "Venus vom Hohle Fels & Eiszeitkunst | Deutsche Eroberung",
     description:
-      "Eiszeitkunst der Schwäbischen Alb erklärt: Venus vom Hohle Fels, Flöten, Löwenmensch, Vogelherd und UNESCO-Welterbe 2017 – quellenbasiert für Schule und Quiz.",
+      "Venus vom Hohle Fels, Löwenmensch und die ältesten Flöten: Was die Eiszeitkunst der Schwäbischen Alb zeigt, wie alt sie ist und wo man sie sieht.",
     image: "/articles/eiszeitkunst/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03T15:05:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
+  },
+  answer: {
+    heading: "Was ist die Eiszeitkunst der Schwäbischen Alb?",
+    text:
+      "In Höhlen von Ach- und Lonetal schnitzten Homo sapiens vor rund 40.000 Jahren Figuren aus Mammutelfenbein und bauten Flöten – darunter einige der ältesten bekannten figurativen Schnitzereien und Musikinstrumente. Dazu gehören die Venus vom Hohle Fels (2008) und der Löwenmensch. Seit 2017 sind die Höhlen und Eiszeitkunst der Schwäbischen Alb UNESCO-Welterbe.",
   },
   takeaways: [
-    "In Höhlen der Schwäbischen Alb entstanden vor rund 40.000 Jahren Figuren und Flöten – die ältesten sicher datierten Kunstwerke der Menschheit.",
+    "In Höhlen der Schwäbischen Alb entstanden vor rund 40.000 Jahren Figuren und Flöten – darunter älteste bekannte figurative Schnitzereien und Musikinstrumente in Europa.",
     "Die Venus vom Hohle Fels (2008 entdeckt) gilt als älteste bekannte Menschendarstellung.",
     "Die Funde stammen von anatomisch modernen Menschen (Homo sapiens), nicht von Neandertalern.",
     "Seit 2017 sind die Höhlen und Eiszeitkunst der Schwäbischen Alb UNESCO-Welterbe.",
@@ -55,7 +60,7 @@ export const ARTICLE_EISZEITKUNST = {
     },
     {
       type: "p",
-      text: "Vor rund **40.000 Jahren** schnitzten Menschen in den Höhlen der **Schwäbischen Alb** Figuren aus Mammutelfenbein und bohrten Löcher in Vogelknochen – so entstanden Flöten. Was sie damit ausdrückten, wissen wir nicht sicher. Dass sie Kunst und Musik machten, wissen wir sehr wohl: Die Funde gehören zu den **ältesten sicher datierten Kunstwerken der Menschheit**.",
+      text: "Vor rund **40.000 Jahren** schnitzten Menschen in den Höhlen der **Schwäbischen Alb** Figuren aus Mammutelfenbein und bohrten Löcher in Vogelknochen – so entstanden Flöten. Was sie damit ausdrückten, wissen wir nicht sicher. Dass sie Kunst und Musik machten, wissen wir sehr wohl: Die Funde gehören zu den **ältesten bekannten figurativen Schnitzereien und Musikinstrumenten** – ein herausragender Beitrag Mitteleuropas, ohne ältere Höhlenmalerei anderswo auszuschließen.",
     },
     {
       type: "p",
@@ -101,7 +106,7 @@ export const ARTICLE_EISZEITKUNST = {
       type: "p",
       text: "Hinzu kommt Forschungsgeschichte: Seit dem 19. und vor allem dem 20. Jahrhundert graben Teams systematisch. Entdeckungen wie die Venus vom Hohle Fels (2008) oder die Neubewertung des Löwenmenschen zeigen, dass die Region immer wieder Überraschungen liefert – nicht weil „alles schon gefunden“ wäre, sondern weil Methode, Datierung und Aufmerksamkeit wachsen. Die Alb ist also kein abgeschlossenes Kapitel, sondern ein laufendes Labor der Vorgeschichte.",
     },
-    { type: "h2", id: "venus", text: "Die Venus vom Hohle Fels" },
+    { type: "h2", id: "venus", text: "Venus vom Hohle Fels: Wie alt ist sie und was zeigt sie?" },
     {
       type: "figure",
       src: "/articles/eiszeitkunst/venus.jpg",
@@ -113,7 +118,7 @@ export const ARTICLE_EISZEITKUNST = {
     },
     {
       type: "p",
-      text: "2008 entdeckte das Team um Nicholas Conard in der Höhle **Hohle Fels** bei Schelklingen eine nur wenige Zentimeter große Frauenfigur aus Mammutelfenbein. Die **Venus vom Hohle Fels** gilt als **älteste bekannte Menschendarstellung**. Sie betont Brust, Bauch und Hüften stark; der Kopf ist als Ring gearbeitet – vermutlich zum Tragen als Anhänger.",
+      text: "Die **Venus vom Hohle Fels** ist rund **40.000 Jahre** alt und gilt als **älteste bekannte Menschendarstellung**. 2008 entdeckte das Team um Nicholas Conard in der Höhle **Hohle Fels** bei Schelklingen die nur wenige Zentimeter große Frauenfigur aus Mammutelfenbein. Sie betont Brust, Bauch und Hüften stark; der Kopf ist als Ring gearbeitet – vermutlich zum Tragen als Anhänger.",
     },
     {
       type: "p",
@@ -283,32 +288,32 @@ export const ARTICLE_EISZEITKUNST = {
   ],
   faq: [
     {
-      q: "Was ist die Eiszeitkunst der Schwäbischen Alb?",
-      a: "Figurative Schnitzereien und Flöten aus der Zeit vor rund 40.000 Jahren, gefunden in Höhlen wie Hohle Fels, Vogelherd und Hohlenstein-Stadel. Seit 2017 UNESCO-Welterbe.",
-    },
-    {
       q: "Was ist die Venus vom Hohle Fels?",
-      a: "Eine kleine Frauenfigur aus Mammutelfenbein, 2008 im Hohle Fels entdeckt. Sie gilt als älteste bekannte Menschendarstellung.",
+      a: "Die Venus vom Hohle Fels ist eine kleine Frauenfigur aus Mammutelfenbein, 2008 im Hohle Fels bei Schelklingen entdeckt. Das Team um Nicholas Conard fand sie in früh-aurignacien Schichten. Sie ist rund 40.000 Jahre alt und gilt als älteste bekannte Menschendarstellung. Brust, Bauch und Hüften sind stark betont; der Kopf ist als Ring gearbeitet – vermutlich zum Tragen.",
     },
     {
       q: "Wer hat die Eiszeitkunst geschaffen?",
-      a: "Anatomisch moderne Menschen (Homo sapiens) des Aurignacien – nicht Neandertaler.",
+      a: "Anatomisch moderne Menschen (Homo sapiens) des Aurignacien – nicht Neandertaler. Datierung und Fundkontext sprechen für frühe sapiens-Gruppen auf der Schwäbischen Alb. Die Kunst entsteht nach der Ankunft moderner Menschen in Mitteleuropa, nahe dem Ende der Neandertaler in der Region. Der Kontrast zum [Neandertaler-Artikel](/spiel/epoche/epoche-00/artikel/neandertaler) gehört zur Vermittlung.",
     },
     {
       q: "Warum sind die Funde UNESCO-Welterbe?",
-      a: "Weil die Höhlen und Objekte von außergewöhnlichem universellem Wert für die Menschheitsgeschichte sind. Die Aufnahme erfolgte 2017.",
+      a: "Weil die Höhlen und Objekte von außergewöhnlichem universellem Wert für die Menschheitsgeschichte sind. Die UNESCO nahm die „Höhlen und Eiszeitkunst der Schwäbischen Alb“ 2017 auf. Geschützt werden Landschaft, Fundstellen und die Verbindung von Kunst und Ort – nicht nur Museenstücke. Die Alb ist einer der dichtesten Schauplätze früher figurativer Kunst weltweit.",
     },
     {
       q: "Gab es schon Musik in der Eiszeit?",
-      a: "Ja. Flöten aus Vogelknochen und Elfenbein mit Grifflöchern belegen Musikinstrumente vor rund 40.000 Jahren.",
+      a: "Ja. Flöten aus Vogelknochen und Elfenbein mit Grifflöchern belegen Musikinstrumente vor rund 40.000 Jahren – unter anderem aus Hohle Fels und Geißenklösterle. Sie gehören zu den ältesten bekannten Instrumenten und zeigen, dass Klang zur Kultur der Alb-Sapiens gehörte. Experimentelle Archäologie erzeugt daraus melodische Intervalle.",
     },
     {
-      q: "Wo kann man die Funde sehen?",
-      a: "In Museen der Region (u. a. Blaubeuren, Ulm und wechselnde Ausstellungen). Originale sind empfindlich; oft werden Repliken gezeigt.",
+      q: "Wo kann man die Venus vom Hohle Fels und den Löwenmenschen sehen?",
+      a: "Die Venus vom Hohle Fels wird vor allem im Urgeschichtlichen Museum Blaubeuren vermittelt; der Löwenmensch gehört zum Museum Ulm und Lonetal-Kontext. Am Vogelherd und anderswo werden kleine Tierfiguren gezeigt. Originale sind empfindlich; oft sieht man hochwertige Repliken und Ausstellungen zu den Fundorten in Ach- und Lonetal.",
     },
     {
       q: "Was ist der Löwenmensch?",
-      a: "Eine Elfenbeinfigur aus dem Hohlenstein-Stadel, die menschliche und löwenartige Züge verbindet – ein Schlüsselstück der schwäbischen Eiszeitkunst.",
+      a: "Der Löwenmensch ist eine Elfenbeinfigur aus dem Hohlenstein-Stadel im Lonetal. Er verbindet menschliche und löwenartige Züge und ist rund 40.000 Jahre alt. Über Jahrzehnte rekonstruierten Forscher die Figur aus Hunderten Fragmenten. Zusammen mit der Venus gehört er zu den Schlüsselstücken der schwäbischen Eiszeitkunst.",
+    },
+    {
+      q: "Welche Höhlen gehören zum UNESCO-Welterbe?",
+      a: "Zum Welterbe „Höhlen und Eiszeitkunst der Schwäbischen Alb“ gehören sechs Höhlen: im Achtal Hohle Fels, Geißenklösterle und Sirgenstein; im Lonetal Vogelherd, Hohlenstein-Stadel und Bockstein. Karsthöhlen bewahrten Schichten mit Schnitzereien und Instrumenten. Die Liste folgt der UNESCO-Aufnahme von 2017 und verbindet Landschaft mit Kulturgut.",
     },
   ],
   sources: [

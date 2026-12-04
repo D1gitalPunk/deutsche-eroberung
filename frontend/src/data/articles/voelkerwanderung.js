@@ -10,13 +10,21 @@ export const ARTICLE_VOELKERWANDERUNG = {
   summary:
     "Um 375 drängen Hunnen nach Westen und lösen Wanderungen aus. Westgoten siegen 378 bei Adrianopel und plündern 410 Rom. 406/407 überqueren Vandalen, Sueben und Alanen den Rhein. 476 endet Westrom mit Odoaker.",
   seo: {
-    title: "Völkerwanderung: 375–476, Adrianopel & Fall Roms | Deutsche Eroberung",
+    title: "Völkerwanderung einfach erklärt | Deutsche Eroberung",
     description:
-      "Völkerwanderung erklärt: Hunnen ab 375, Adrianopel 378, Plünderung Roms 410, Rheinüberquerung 406/407, Ende Westroms 476 – quellenbasiert für Schule und Quiz.",
+      "Was war die Völkerwanderung? Einfach erklärt: Hunnen 375, Adrianopel 378, Rom 410, Rheinübergang 406/407, Ende Westroms 476 – Ursachen und Folgen.",
     image: "/articles/voelkerwanderung/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T07:16:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
   },
+  answer: {
+    heading: "Was war die Völkerwanderung?",
+    text:
+      "Die Völkerwanderung ist ein späterer Sammelbegriff für Migrationen, Kriege und Umbrüche der Spätantike. Orientierung: Hunnen ab 375, Adrianopel 378, Rheinüberquerung 406/407, Plünderung Roms 410 und das Ende Westroms 476. Forschung setzt den Begriff oft in Anführungszeichen. Es war keine einheitliche Massenwanderung eines Volkes, sondern viele Bewegungen mit Folgen für Mitteleuropa.",
+  },
+  weiterlesen: [
+    { id: "burgunder", label: "Burgunder und der Kern der Nibelungensage" },
+  ],
   takeaways: [
     "Um 375 drangen die Hunnen nach Westen vor und lösten große Wanderungsbewegungen aus.",
     "Die Westgoten besiegten Rom 378 bei Adrianopel und plünderten 410 die Stadt Rom.",
@@ -213,32 +221,32 @@ export const ARTICLE_VOELKERWANDERUNG = {
   ],
   faq: [
     {
-      q: "Wann beginnt die Völkerwanderung typischerweise?",
-      a: "Orientierung: um 375 mit dem Vordringen der Hunnen nach Westen.",
+      q: "Wann war die Völkerwanderung?",
+      a: "Als Orientierung gilt oft 375 bis 568: Hunnen-Druck ab 375 bis zu späteren Langobarden-Zügen. Dieser Artikel und Saison 00 enden bei 476, dem traditionellen Ende Westroms. Es war keine einheitliche Massenwanderung eines Volkes, sondern viele Bewegungen. Die Daten sind Konvention, kein festes Startsignal einer einzigen Wanderung.",
     },
     {
       q: "Was geschah 378 bei Adrianopel?",
-      a: "Westgoten besiegten ein römisches Heer; Kaiser Valens fiel.",
+      a: "Bei Adrianopel besiegten Westgoten 378 ein römisches Heer; Kaiser Valens fiel. Die Niederlage zeigte, dass Rom die gotischen Gruppen an der Donau nicht mehr kontrollierte. Sie steht im Zusammenhang mit dem Hunnen-Druck ab 375. Sie gehört zu den Leitdaten der sogenannten Völkerwanderung neben 406/407, 410 und 476.",
     },
     {
       q: "Wann wurde Rom von den Westgoten geplündert?",
-      a: "410 unter König Alarich.",
+      a: "410 plünderten Westgoten unter König Alarich die Stadt Rom. Für Zeitgenossen war das ein Symbolschock: Die alte Hauptstadt fiel an eine „barbarische“ Armee. Politisch war das Reich schon länger in Krise – die Plünderung machte das sichtbar. Das Datum ist Quiz-fähig und markiert den Spätantike-Umbruch.",
     },
     {
       q: "Was passierte 406/407?",
-      a: "Vandalen, Sueben und Alanen überquerten den Rhein.",
+      a: "In der Neujahrsnacht 406/407 überquerten Vandalen, Sueben und Alanen den Rhein. Die Rheingrenze brach unter dem Druck zusammen. Ob der Fluss gefroren war, bleibt Anekdote; gesichert ist die chronologische Markierung und die Wirkung. Für Mitteleuropa ist es ein Wendepunkt nach dem römischen Limes.",
     },
     {
-      q: "Wann endete das Weströmische Reich traditionell?",
-      a: "476, als Odoaker Romulus Augustulus absetzte.",
+      q: "Warum endete das Weströmische Reich 476?",
+      a: "476 setzte Odoaker den letzten weströmischen Kaiser Romulus Augustulus ab. Das Datum gilt als symbolisches Ende Westroms nach langem Niedergang; das Oströmische Reich bestand in Byzanz weiter. Saison 00 nutzt 476 als Abschlussmarke. 476 ist Konvention, nicht der einzige Bruch der Spätantike.",
     },
     {
-      q: "Ist „Völkerwanderung“ ein antiker Begriff?",
-      a: "Nein. Es ist ein späterer Sammelbegriff für Migrationen und Umbrüche der Spätantike.",
+      q: "Warum sagt man heute oft nicht mehr „Völkerwanderung“?",
+      a: "„Völkerwanderung“ ist kein antiker Begriff, sondern ein späterer Sammelbegriff. Er legt nahe, ganze Völker seien geschlossen gewandert. Forschung spricht eher von Migrationen, Kriegen und Transformation – deshalb setzen viele den Namen in Anführungszeichen. Der Artikel zu den [Burgundern](/spiel/epoche/epoche-00/artikel/burgunder) zeigt ein lokales Beispiel.",
     },
     {
-      q: "Was kommt nach diesem Artikel?",
-      a: "Vertiefung zu den Burgundern und dem Nibelungenlied; danach weitere Saisons zum Frühmittelalter.",
+      q: "Was waren die Ursachen der Völkerwanderung?",
+      a: "Forschung nennt mehrere Gründe: Druck der Hunnen ab 375, innere Krise Roms und Bedarf an Soldaten, Suche nach Land und Sicherheit. Klima wird diskutiert, ist aber kein alleiniger Beleg. Es war kein einziger Auslöser, sondern ein Bündel von Ursachen über Jahrzehnte.",
     },
   ],
   sources: [

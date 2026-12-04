@@ -11,6 +11,8 @@ function clearManaged() {
 function applySeo(seo) {
   if (typeof document === "undefined" || !seo) return;
   clearManaged();
+  // Drop the shell/generic description so only the page-specific managed tag remains
+  document.head.querySelectorAll('meta[name="description"]:not([data-de-seo])').forEach((el) => el.remove());
   const tags = seoToHeadTags(seo);
   tags.forEach((item) => {
     if (item.tag === "title") {

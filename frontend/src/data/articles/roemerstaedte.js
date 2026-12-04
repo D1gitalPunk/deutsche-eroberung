@@ -10,13 +10,22 @@ export const ARTICLE_ROEMERSTAEDTE = {
   summary:
     "Viele der ältesten Städte Deutschlands gehen auf römische Gründungen zurück – Augusta Treverorum, die Colonia in Köln (50 n. Chr.), Mogontiacum und Augusta Vindelicum. Trier wurde im 4. Jahrhundert Kaiserresidenz.",
   seo: {
-    title: "Römerstädte: Trier, Köln, Mainz, Augsburg | Deutsche Eroberung",
+    title: "Älteste Stadt Deutschlands? Römerstädte | Deutsche Eroberung",
     description:
-      "Römische Städte in Deutschland: Trier (Augusta Treverorum, Porta Nigra), Köln 50 n. Chr., Mainz (Mogontiacum), Augsburg (Augusta Vindelicum) – Leben in der Provinz erklärt.",
+      "Welche ist die älteste Stadt Deutschlands? Trier, Köln, Mainz und Augsburg als Römerstädte: Gründung, römische Namen und was heute bleibt.",
     image: "/articles/roemerstaedte/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T07:12:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
   },
+  answer: {
+    heading: "Welche ist die älteste Stadt Deutschlands?",
+    text:
+      "Mehrere Städte beanspruchen den Titel – je nach Kriterium. Oft gilt Trier (Augusta Treverorum) als älteste Stadt Deutschlands; andere Orte nennen je nach erster Siedlung, römischer Gründung oder Stadtrecht andere Daten. Die meisten ältesten Städte Deutschlands gehen auf römische Grundlagen zurück – darunter Trier, Köln, Mainz und Augsburg als Leitorte dieses Artikels.",
+  },
+  weiterlesen: [
+    { id: "koeln-321", label: "321: Jüdisches Leben in Köln" },
+    { id: "voelkerwanderung", label: "Völkerwanderung: 375–476" },
+  ],
   takeaways: [
     "Viele deutsche Städte gehen auf römische Gründungen zurück – darunter Trier, Köln, Mainz und Augsburg.",
     "Köln (Colonia Claudia Ara Agrippinensium) erhielt 50 n. Chr. römisches Stadtrecht.",
@@ -176,7 +185,7 @@ export const ARTICLE_ROEMERSTAEDTE = {
       type: "p",
       text: "Für Deutsche Eroberung zählt die Pointe: Die „ältesten Städte“ sind oft römische Gründungen. Das relativiert nationale Ursprungsmythen und zeigt Kontinuität über Epochen hinweg.",
     },
-    { type: "h2", id: "erbe", text: "Was davon bleibt" },
+    { type: "h2", id: "erbe", text: "Was von den Römerstädten heute zu sehen ist" },
     {
       type: "p",
       text: "Porta Nigra, Straßenführungen, Ortsnamen, Museen, Weinlagen: Das römische Erbe ist materiell und symbolisch. Mittelalterliche und moderne Städte bauen darauf – manchmal sichtbar, oft unter dem Pflaster.",
@@ -216,32 +225,32 @@ export const ARTICLE_ROEMERSTAEDTE = {
   ],
   faq: [
     {
-      q: "Welche Städte gehen auf römische Gründungen zurück?",
-      a: "Unter anderem Trier, Köln, Mainz und Augsburg – Leitorte von Folge 5.",
+      q: "Welche deutschen Städte wurden von den Römern gegründet?",
+      a: "Viele der ältesten Städte Deutschlands gehen auf römische Gründungen zurück. Zu den Leitorten gehören Trier (Augusta Treverorum), Köln (Colonia Claudia Ara Agrippinensium), Mainz (Mogontiacum) und Augsburg (Augusta Vindelicum). Weitere Beispiele sind u. a. Bonn, Regensburg, Xanten, Kempten und Neuss – oft als Lager, Kolonie oder Provinzstadt.",
     },
     {
       q: "Wie hieß Trier in römischer Zeit?",
-      a: "Augusta Treverorum. Im 4. Jahrhundert war die Stadt zeitweise Kaiserresidenz.",
+      a: "Trier hieß Augusta Treverorum. Die Stadt lag an der Mosel und wurde im 4. Jahrhundert zeitweise Kaiserresidenz, unter anderem unter Konstantin dem Großen. Porta Nigra, Kaiserthermen und Konstantinbasilika zeigen, wie wichtig die Stadt in der Spätantike war. Oft gilt Trier als älteste Stadt Deutschlands nach römischer Gründung.",
     },
     {
       q: "Wann erhielt Köln Stadtrecht?",
-      a: "50 n. Chr. als Colonia Claudia Ara Agrippinensium.",
+      a: "Köln erhielt 50 n. Chr. römisches Stadtrecht als Colonia Claudia Ara Agrippinensium. Aus dem Lager und der Siedlung am Rhein wurde eine Colonia – ein Status, der Bürgerrecht, Stadtordnung und dauerhafte römische Präsenz markierte. Der Name „Köln“ geht auf eben diese Colonia zurück.",
     },
     {
       q: "Was ist die Porta Nigra?",
-      a: "Das römische „schwarze Tor“ in Trier, entstanden um 170 n. Chr.",
+      a: "Die Porta Nigra ist das römische „schwarze Tor“ in Trier. Es entstand um 170 n. Chr. als Stadttor und gehört zu den am besten erhaltenen römischen Bauwerken nördlich der Alpen. Der dunkle Sandstein gab dem Tor seinen späteren Namen; heute ist es Wahrzeichen der Stadt.",
     },
     {
       q: "Wie hieß Mainz römisch?",
-      a: "Mogontiacum – wichtiger Legionsstandort am Rhein.",
+      a: "Mainz hieß Mogontiacum und war ein wichtiger Legionsstandort am Rhein. Von hier aus sicherte Rom die Grenze und den Verkehr auf dem Fluss. Stadtarchäologie und Landesmuseen in Mainz zeigen den militärischen und zivilen Alltag. Die Lage erklärt, warum Mainz später Bischofssitz und mittelalterliches Zentrum wurde.",
     },
     {
       q: "Wie hieß Augsburg römisch?",
-      a: "Augusta Vindelicum, Hauptstadt der Provinz Raetien.",
+      a: "Augsburg hieß Augusta Vindelicum und war Hauptstadt der Provinz Raetien. Die Stadt verband den Alpenraum mit dem Donauvorland und zeigt, dass römische Urbanität in Deutschland nicht nur am Rhein lag. Sie gehört zu den Leitorten von Folge 5 neben Trier, Köln und Mainz.",
     },
     {
-      q: "Was kommt nach diesem Artikel?",
-      a: "Vertiefung Köln 321 (jüdisches Leben) und danach Folge 6 zur Völkerwanderung.",
+      q: "Ist Trier die älteste Stadt Deutschlands?",
+      a: "Trier gilt oft als älteste Stadt Deutschlands, weil Augusta Treverorum als frühe römische Stadtgründung und spätere Kaiserresidenz besonders gut belegt ist. Ob sie „die“ älteste ist, hängt vom Kriterium ab: erste Siedlung, römische Stadtgründung oder Stadtrecht. Andere Städte führen deshalb rivalisierende Ansprüche – ohne dass dieser Artikel eine einzelne Stadt krönt.",
     },
   ],
   sources: [

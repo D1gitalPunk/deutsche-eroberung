@@ -18,6 +18,13 @@ function readingMinutesFromText(text) {
   return Math.max(1, Math.round(words / 220));
 }
 
+/** FAQ answers may contain Inline markdown; JSON-LD needs plain text. */
+export function plainTextFromInlineMarkdown(text) {
+  return String(text || "")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\*\*([^*]+)\*\*/g, "$1");
+}
+
 export function articlePlainText(art) {
   if (!art) return "";
   if (art.blocks?.length) {
@@ -113,14 +120,14 @@ export function buildArticleSeo(era, art) {
       mainEntity: art.faq.map((item) => ({
         "@type": "Question",
         name: item.q,
-        acceptedAnswer: { "@type": "Answer", text: item.a },
+        acceptedAnswer: { "@type": "Answer", text: plainTextFromInlineMarkdown(item.a) },
       })),
     });
   }
 
   return {
     title: art.seo?.title || `${art.title} | ${SITE_NAME}`,
-    description: description.slice(0, 160),
+    description,
     canonical: siteUrl(path),
     image,
     type: "article",

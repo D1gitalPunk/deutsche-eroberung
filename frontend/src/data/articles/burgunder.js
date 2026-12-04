@@ -6,16 +6,21 @@ export const ARTICLE_BURGUNDER = {
   episode: "e00-6",
   parent: "voelkerwanderung",
   title: "Die Burgunder und das Nibelungenlied",
-  headline: "Burgunder am Rhein: Untergang 436 und Kern des Nibelungenlieds",
+  headline: "Burgunder am Rhein: der Untergang 436 und der Kern der Nibelungensage",
   summary:
     "Die Burgunder gründeten am Mittelrhein, vermutlich um Worms, ein Reich, das 436 von römischen Truppen mit hunnischen Hilfskriegern zerschlagen wurde. Daraus speist sich der historische Kern des um 1200 aufgeschriebenen Nibelungenlieds.",
   seo: {
-    title: "Burgunder & Nibelungenlied: 436 und Worms | Deutsche Eroberung",
+    title: "Nibelungensage: Burgunder & Worms 436 | Deutsche Eroberung",
     description:
-      "Burgunderreich am Mittelrhein, Untergang 436, historischer Kern des Nibelungenlieds (um 1200) – Sage und Spätantike quellenbasiert getrennt erklärt.",
+      "Was ist der historische Kern des Nibelungenlieds? Das Burgunderreich am Rhein, sein Untergang 436 durch Rom und Hunnen – und Sage vs. Geschichte.",
     image: "/articles/burgunder/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T07:17:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
+  },
+  answer: {
+    heading: "Was ist der historische Kern des Nibelungenlieds?",
+    text:
+      "Der historische Kern des Nibelungenlieds ist der Untergang des Burgunderreichs am Mittelrhein – vermutlich um Worms – im Jahr 436 durch römische Truppen mit hunnischen Hilfskriegern. Das Epos wurde um 1200 aufgeschrieben, Jahrhunderte später. Nibelungensage und Chronik sind nicht dasselbe: Heldenepik formt Gestalten und Motive literarisch um.",
   },
   takeaways: [
     "Die Burgunder gründeten am Mittelrhein – vermutlich um Worms – ein Reich der Völkerwanderungszeit.",
@@ -152,7 +157,7 @@ export const ARTICLE_BURGUNDER = {
       type: "p",
       text: "Worms und das Nibelungenmuseum machen die Doppelbödigkeit greifbar: Stadt der Sage, Spur der Geschichte. Für Deutsche Eroberung ist das ein Musterbeispiel für Quellenkritik mit Unterhaltungswert.",
     },
-    { type: "h2", id: "trennen", text: "Sage und Geschichte trennen" },
+    { type: "h2", id: "trennen", text: "Nibelungensage und Geschichte: Was stimmt?" },
     {
       type: "p",
       text: "Drei Ebenen helfen: (1) Spätantikes Ereignis 436. (2) Orte und Namen (Worms, Burgunden). (3) Mittelalterliches Epos um 1200 mit Helden und Motiven. Wer die Ebenen mischt, erfindet „Siegfried bei den Hunnen 436“ – und liegt falsch.",
@@ -201,31 +206,35 @@ export const ARTICLE_BURGUNDER = {
   faq: [
     {
       q: "Wer waren die Burgunder?",
-      a: "Eine Gruppe der Völkerwanderungszeit, die am Mittelrhein – vermutlich um Worms – ein Reich gründete.",
+      a: "Die Burgunder waren eine Gruppe der Völkerwanderungszeit, die am Mittelrhein – vermutlich um Worms – ein Reich gründete. Es war eines von vielen kurzlebigen Gebilden zwischen römischer Ordnung und neuen Königtümern. Nach 436 lebte der Name in anderen Regionen fort.",
     },
     {
       q: "Was geschah 436?",
-      a: "Das Burgunderreich am Rhein wurde von römischen Truppen mit hunnischen Hilfskriegern zerschlagen.",
+      a: "436 wurde das Burgunderreich am Rhein von römischen Truppen mit hunnischen Hilfskriegern zerschlagen. Das Ereignis beendet die rheinische Herrschaft und bildet den historischen Kern der späteren Nibelungensage. Opferzahlen und Details bleiben unsicher; die politische Folge ist klar. Überlebende wurden später in anderen Regionen sesshaft.",
     },
     {
-      q: "Was ist der historische Kern des Nibelungenlieds?",
-      a: "Der Untergang der Burgunder (436) – umgestaltet in mittelalterlicher Heldenepik.",
-    },
-    {
-      q: "Wann wurde das Nibelungenlied aufgeschrieben?",
-      a: "Um 1200.",
+      q: "Wie alt ist das Nibelungenlied?",
+      a: "Das Nibelungenlied wurde um 1200 aufgeschrieben, im mittelhochdeutschen Donauraum, von einem anonymen Dichter. Zwischen dem Untergang 436 und dem Epos liegen rund 750 Jahre. Es ist Heldenepik mit historischem Kern, keine Augenzeugenchronik. Gestalten wie Siegfried und Kriemhild sind literarisch geformt.",
     },
     {
       q: "Ist das Nibelungenlied eine Chronik von 436?",
-      a: "Nein. Es ist Dichtung mit historischem Kern; Gestalten und Motive sind literarisch geformt.",
+      a: "Nein. Es ist Dichtung mit historischem Kern; Gestalten und Motive sind literarisch geformt. Wer Sage und Spätantike vermischt, erfindet Szenen, die so nicht belegt sind. Drei Ebenen trennen: Ereignis 436, Orte/Namen, Epos um 1200. Das Nibelungenmuseum Worms vermittelt diese Trennung.",
     },
     {
-      q: "Warum Worms?",
-      a: "Die Stadt gilt als wahrscheinlicher Bezugspunkt des rheinischen Burgunderreichs und späterer Sagenort.",
+      q: "Warum spielt das Nibelungenlied in Worms?",
+      a: "Worms gilt als wahrscheinlicher Bezugspunkt des rheinischen Burgunderreichs und späterer Sagenort. Die Stadt verbindet die Erinnerung an 436 mit der literarischen Bühne des Nibelungenlieds. Genau deshalb bleibt Worms Merksatz für Schule und Quiz. Sage und Stadtgeschichte überlappen, sind aber nicht identisch.",
     },
     {
       q: "Wie hängt das mit der Völkerwanderung zusammen?",
-      a: "Es ist eine lokale Vertiefung derselben Epoche: Reichsgründung, Untergang, Nachleben in der Literatur.",
+      a: "Es ist eine lokale Vertiefung derselben Epoche: Reichsgründung am Mittelrhein, Untergang 436, Nachleben in der Literatur. Der Artikel baut auf dem [Völkerwanderungs-Überblick](/spiel/epoche/epoche-00/artikel/voelkerwanderung) auf und zeigt, wie Spätantike zur Sage wird. Das Nibelungenlied schreibt den Kern Jahrhunderte später um. Folge 6 endet mit diesem Brückenmotiv der deutschen Literaturgeschichte.",
+    },
+    {
+      q: "Sind Attila und Etzel dieselbe Person?",
+      a: "Etzel im Nibelungenlied ist die literarische Form des Hunnenkönigs Attila. Historisch kämpften 436 hunnische Hilfstruppen für Rom; Attila selbst stand nicht als König am Rheinkampf von 436. Sage und Geschichte trennen Person und Ereignis. Im Epos wird Etzel zur dramatischen Figur, nicht zum Chronistenbericht.",
+    },
+    {
+      q: "Sind die Burgunder dasselbe wie Burgund in Frankreich?",
+      a: "Nein. Das rheinische Burgunderreich endete 436; Überlebende und Nachfahren wurden später in anderen Regionen sesshaft, unter anderem im heutigen Südostfrankreich. Der Name „Burgund“ wanderte mit – Wein und Region sind Nachleben, nicht das Wormser Reich. Für 436 zählt der Mittelrhein, nicht das moderne Burgund.",
     },
   ],
   sources: [

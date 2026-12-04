@@ -1,5 +1,31 @@
 import { ERAS } from "@/data/eras";
-import { buildArticleSeo, buildSeasonSeo, seoToHeadTags, articlePlainText } from "@/lib/seo";
+import { buildArticleSeo, buildSeasonSeo, seoToHeadTags, articlePlainText, plainTextFromInlineMarkdown } from "@/lib/seo";
+
+const SITE_00 = ERAS.find((e) => e.id === "epoche-00");
+const S00_IDS = [
+  "neandertaler",
+  "eiszeitkunst",
+  "bandkeramik",
+  "nebra",
+  "kelten",
+  "germanen",
+  "kimbern-caesar",
+  "varusschlacht",
+  "limes",
+  "roemerstaedte",
+  "koeln-321",
+  "voelkerwanderung",
+  "burgunder",
+];
+
+const NAV_FAQ = /was kommt nach diesem artikel|was lesen nach diesem artikel/i;
+
+function wordCount(text) {
+  return String(text || "")
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean).length;
+}
 
 describe("buildSeasonSeo", () => {
   it("marks empty seasons as noindex", () => {
@@ -26,6 +52,59 @@ describe("buildArticleSeo", () => {
     expect(seo.canonical).toContain("/artikel/neandertaler");
     expect(seo.jsonLd.some((j) => j["@type"] === "FAQPage")).toBe(true);
     expect(seo.readingMinutes).toBeGreaterThanOrEqual(5);
+  });
+
+  it("does not mid-cut article descriptions at 160 chars", () => {
+    const art = SITE_00.articles.find((a) => a.id === "nebra");
+    const seo = buildArticleSeo(SITE_00, art);
+    expect(seo.description).toBe(art.seo.description);
+    expect(seo.description.length).toBeLessThanOrEqual(155);
+  });
+});
+
+describe("Saison 00 SEO briefs", () => {
+  it.each(S00_IDS)("%s: title ≤60, description ≤155, answer 40–60 words, FAQ hygiene", (id) => {
+    const art = SITE_00.articles.find((a) => a.id === id);
+    expect(art).toBeTruthy();
+    const seo = buildArticleSeo(SITE_00, art);
+
+    expect(seo.title.length).toBeLessThanOrEqual(60);
+    expect(seo.title).toMatch(/\| Deutsche Eroberung$/);
+    expect(seo.description.length).toBeLessThanOrEqual(155);
+    expect(seo.description.length).toBeGreaterThan(40);
+    expect(seo.description).toBe(art.seo.description);
+
+    expect(art.answer?.heading).toBeTruthy();
+    expect(art.answer?.text).toBeTruthy();
+    const answerWords = wordCount(art.answer.text);
+    expect(answerWords).toBeGreaterThanOrEqual(40);
+    expect(answerWords).toBeLessThanOrEqual(60);
+
+    expect(art.faq?.length).toBeGreaterThan(0);
+    expect(art.faq?.length).toBeLessThanOrEqual(9);
+    for (const item of art.faq) {
+      expect(NAV_FAQ.test(item.q)).toBe(false);
+      const words = wordCount(item.a);
+      expect(words).toBeGreaterThanOrEqual(40);
+      expect(words).toBeLessThanOrEqual(60);
+    }
+
+    const faqLd = seo.jsonLd.find((j) => j["@type"] === "FAQPage");
+    expect(faqLd.mainEntity).toHaveLength(art.faq.length);
+    faqLd.mainEntity.forEach((entity, i) => {
+      expect(entity.name).toBe(art.faq[i].q);
+      expect(entity.acceptedAnswer.text).toBe(plainTextFromInlineMarkdown(art.faq[i].a));
+      expect(entity.acceptedAnswer.text).not.toMatch(/\[[^\]]+\]\([^)]+\)/);
+    });
+    expect(art.faq.some((item) => item.q === art.answer.heading)).toBe(false);
+  });
+});
+
+describe("plainTextFromInlineMarkdown", () => {
+  it("strips links and bold markers", () => {
+    expect(plainTextFromInlineMarkdown("Siehe [Germanen](/spiel/epoche/epoche-00/artikel/germanen) und **Tacitus**.")).toBe(
+      "Siehe Germanen und Tacitus.",
+    );
   });
 });
 

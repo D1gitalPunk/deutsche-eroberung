@@ -10,12 +10,17 @@ export const ARTICLE_NEBRA = {
   summary:
     "Rund 3600 Jahre alt, gefunden bei Nebra in Sachsen-Anhalt: Was die bronzene Scheibe mit Goldauflagen zeigt, wie sie entdeckt wurde – und warum sie UNESCO-Weltdokumentenerbe ist.",
   seo: {
-    title: "Himmelsscheibe von Nebra: Alter, Fund & Bedeutung | Deutsche Eroberung",
+    title: "Himmelsscheibe von Nebra: Alter & Fund | Deutsche Eroberung",
     description:
-      "Himmelsscheibe von Nebra erklärt: ca. 3600 Jahre, Mittelberg, Sonne/Mond, Plejaden, Raubgrabung 1999, Polizeiaktion 2002, UNESCO-Weltdokumentenerbe 2013 – für Schule und Quiz.",
+      "Was zeigt die Himmelsscheibe von Nebra, wie alt ist sie und wer fand sie? Fund 1999, Polizeiaktion 2002, Plejaden und Landesmuseum Halle.",
     image: "/articles/nebra/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T06:44:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
+  },
+  answer: {
+    heading: "Was ist die Himmelsscheibe von Nebra?",
+    text:
+      "Die Himmelsscheibe von Nebra ist eine Bronzescheibe mit Goldauflagen, rund 3600 Jahre alt, und gilt als älteste bekannte konkrete Himmelsdarstellung. Raubgräber fanden sie 1999 auf dem Mittelberg bei Nebra in Sachsen-Anhalt; 2002 holte eine Polizeiaktion sie zurück. Heute liegt sie im Landesmuseum für Vorgeschichte Halle und gehört seit 2013 zum UNESCO-Weltdokumentenerbe.",
   },
   takeaways: [
     "Die Himmelsscheibe von Nebra ist rund 3600 Jahre alt und stammt aus der frühen Bronzezeit.",
@@ -229,7 +234,7 @@ export const ARTICLE_NEBRA = {
     { type: "h2", id: "deutung", text: "Was wir wissen – und was wir nicht wissen" },
     {
       type: "p",
-      text: "Sicher oder gut belegt: Material Bronze/Gold, Fundregion Mittelberg/Nebra, Sicherstellung 2002, Einordnung in die frühe Bronzezeit, Status als herausragende Himmelsdarstellung, UNESCO-Aufnahme 2013. Quiz-tauglich und vermittelbar.",
+      text: "Forschung und Museen halten die Himmelsscheibe für echt (Materialanalysen, Fundkontext, Sicherstellung 2002); die Feindatierung bleibt diskutiert – siehe FAQ „Ist die Himmelsscheibe von Nebra echt?“. Sicher oder gut belegt: Material Bronze/Gold, Fundregion Mittelberg/Nebra, Einordnung in die frühe Bronzezeit, Status als herausragende Himmelsdarstellung, UNESCO-Aufnahme 2013.",
     },
     {
       type: "p",
@@ -292,31 +297,39 @@ export const ARTICLE_NEBRA = {
   faq: [
     {
       q: "Wie alt ist die Himmelsscheibe von Nebra?",
-      a: "Rund 3600 Jahre – sie stammt aus der frühen Bronzezeit.",
+      a: "Die Himmelsscheibe von Nebra ist rund 3600 Jahre alt und stammt aus der frühen Bronzezeit Mitteleuropas. Absolute Daten hängen an Begleitfunden, Metallanalysen und Fundkontext. Für Schule und Quiz gilt die Orientierung „frühe Bronzezeit, ca. 3600 Jahre“ – Details der Datierung bleiben in der Forschung diskutiert.",
     },
     {
       q: "Wo wurde die Himmelsscheibe gefunden?",
-      a: "Auf dem Mittelberg bei Nebra in Sachsen-Anhalt.",
+      a: "Sie wurde auf dem Mittelberg bei Nebra in Sachsen-Anhalt gefunden. Der Hort lag auf einem Hügel mit Blick über die Landschaft; dazu gehören Begleitfunde aus Bronze. Der Fundort ist heute ein vermittelter Ort der Vorgeschichte, das Originalobjekt liegt im Museum in Halle.",
     },
     {
-      q: "Wie gelangte die Scheibe in staatliche Hände?",
-      a: "Raubgräber fanden sie 1999; 2002 wurde sie in einer Polizeiaktion sichergestellt.",
+      q: "Wer hat die Himmelsscheibe von Nebra gefunden?",
+      a: "Raubgräber fanden die Scheibe 1999 auf dem Mittelberg bei Nebra im Hort mit Schwertern und Beilen. Sie gelangte zunächst in den Schwarzmarkt; 2002 stellte eine Polizeiaktion sie sicher, auch über den Basler Kunsthandel. Seither ist sie öffentliches Kulturgut und Leitobjekt der Vermittlung im Landesmuseum für Vorgeschichte Halle.",
     },
     {
       q: "Was zeigt die Scheibe?",
-      a: "Goldauflagen mit Sonne oder Vollmond, Mondsichel und Sternen – die Siebengruppe wird meist als Plejaden gedeutet.",
+      a: "Goldauflagen zeigen Sonne oder Vollmond, eine Mondsichel und Sterne. Eine Gruppe aus sieben Punkten wird meist als die Plejaden gedeutet. Spätere Zustände der Scheibe tragen zusätzliche Bögen und eine Art Himmelsschiff in der Vermittlung. Für den Kern reicht: Himmelsbild aus Bronze und Gold der frühen Bronzezeit.",
     },
     {
       q: "Warum ist die Himmelsscheibe berühmt?",
-      a: "Sie gilt als älteste bekannte konkrete Himmelsdarstellung und ist seit 2013 UNESCO-Weltdokumentenerbe.",
+      a: "Sie gilt als älteste bekannte konkrete Himmelsdarstellung und verbindet Handwerk, Beobachtung und Symbolik der Bronzezeit. Seit 2013 gehört sie zum UNESCO-Weltdokumentenerbe (Memory of the World). Folge 2 des Spiels nutzt sie als Leitfund nach der Jungsteinzeit. Dazu kommt die moderne Fundgeschichte mit Raubgrabung und Polizeiaktion – ein Lehrstück für Denkmalschutz.",
     },
     {
       q: "Wo kann man die Himmelsscheibe sehen?",
-      a: "Im Landesmuseum für Vorgeschichte in Halle (Saale); am Mittelberg gibt es Vermittlung zum Fundort.",
+      a: "Das Original liegt im Landesmuseum für Vorgeschichte in Halle an der Saale. Am Mittelberg bei Nebra gibt es Vermittlung zum Fundort und zur Landschaft. Repliken und Ausstellungen erklären das Bildprogramm und die problematische Raubgrabung. Wer die echte Scheibe sehen will, geht nach Halle.",
     },
     {
       q: "Ist die Himmelsscheibe ein Kalender?",
-      a: "Sie bezieht sich auf Himmelskörper; ob sie ein praktisches Kalendergerät war, ist Interpretation. Sicher ist die herausragende symbolische und kulturelle Bedeutung.",
+      a: "Die Scheibe bezieht sich auf Himmelskörper wie Sonne, Mond und Sterne. Ob sie ein praktisches Kalendergerät war, bleibt Interpretation – Forschung warnt vor zu einfachen Sternkarten-Vergleichen. Dass der Himmel für Landwirtschaft und Ritual zählte, ist klar. Sicher ist die herausragende symbolische und kulturelle Bedeutung als Himmelsbild der Bronzezeit.",
+    },
+    {
+      q: "Ist die Himmelsscheibe von Nebra echt?",
+      a: "Forschung und Museen halten die Himmelsscheibe für echt: Materialanalysen, Begleitfunde und die Sicherstellung 2002 stützen das. Offen bleibt vor allem die Feindatierung; einzelne Stimmen diskutieren jüngere Ansätze. Das Landesmuseum Halle präsentiert sie als Leitobjekt. Für Schule und Quiz gilt der Konsens: bronzezeitliches Originalobjekt – kein Museumsfake.",
+    },
+    {
+      q: "Wie viel ist die Himmelsscheibe von Nebra wert?",
+      a: "Einen Marktpreis gibt es nicht: Die Himmelsscheibe ist unverkäufliches Kulturgut und gehört dem Land Sachsen-Anhalt. Ihr „Wert“ liegt in Alter, Einzigartigkeit und UNESCO-Status, nicht in einem Auktionspreis. Auf dem Schwarzmarkt war sie illegal gehandelt worden; bezifferbare Versicherungssummen ohne belastbare Quelle sind hier nicht seriös.",
     },
   ],
   sources: [

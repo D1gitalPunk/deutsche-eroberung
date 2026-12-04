@@ -10,12 +10,17 @@ export const ARTICLE_KELTEN = {
   summary:
     "Fürstensitze an der Donau, das Grab von Hochdorf mit der bronzenen Liege und große befestigte Siedlungen wie Manching – was die Eisenzeit der Kelten in Süddeutschland ausmacht.",
   seo: {
-    title: "Kelten in Süddeutschland: Heuneburg, Hochdorf & Oppida | Deutsche Eroberung",
+    title: "Kelten in Deutschland: Heuneburg & Co. | Deutsche Eroberung",
     description:
-      "Kelten in Süddeutschland erklärt: Heuneburg (6. Jh. v. Chr.), Fürstengrab Hochdorf mit Bronzeliege, Oppida wie Manching – quellenbasiert für Schule und Quiz.",
+      "Wer waren die Kelten, wo lebten sie in Deutschland und was unterscheidet sie von den Germanen? Heuneburg, Hochdorf, Manching – mit Quellen.",
     image: "/articles/kelten/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T06:46:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
+  },
+  answer: {
+    heading: "Wer waren die Kelten?",
+    text:
+      "Kelten sind ein Sammelbegriff für eisenzeitliche Gruppen ab etwa 800 v. Chr. mit verwandten Sprachen und kulturellen Mustern – keine einheitliche Nation. In Deutschland lagen Schwerpunkte vor allem in Süd- und Westdeutschland (Baden-Württemberg, Bayern, Hessen, Rheinland) als Hallstatt- und Latène-Kerngebiet; Leitorte hier sind Heuneburg, Hochdorf und Manching. Der Name kommt von griechischen und römischen Außenbezeichnungen.",
   },
   takeaways: [
     "In der Eisenzeit entstanden in Süddeutschland keltische Machtzentren – darunter die Heuneburg an der Donau (6. Jh. v. Chr.).",
@@ -299,31 +304,39 @@ export const ARTICLE_KELTEN = {
   faq: [
     {
       q: "Wer waren die Kelten in Süddeutschland?",
-      a: "Eisenzeitliche Gruppen mit verwandten kulturellen Mustern und Sprachen – sichtbar u. a. in Fürstensitzen, Prunkgräbern und Oppida. Keine einheitliche Nation im modernen Sinn.",
+      a: "In Süddeutschland lebten eisenzeitliche Gruppen, die wir heute als Kelten fassen: verwandte Sprachen und kulturelle Muster, sichtbar in Fürstensitzen, Prunkgräbern und Oppida. Caesar und andere Römer beschreiben sie von außen – kein Selbstname „Kelten“. Es war keine einheitliche Nation. Leitorte sind die Heuneburg an der Donau, Hochdorf und Manching.",
     },
     {
       q: "Was ist die Heuneburg?",
-      a: "Ein frühkeltischer Fürstensitz an der Donau; im 6. Jahrhundert v. Chr. eines der wichtigsten Zentren nördlich der Alpen.",
+      a: "Die Heuneburg ist ein frühkeltischer Fürstensitz an der Donau bei Hundersingen. Im 6. Jahrhundert v. Chr. gehörte sie zu den wichtigsten Zentren nördlich der Alpen. Bekannt ist eine Mauer in Lehmziegeltechnik mit mediterranen Anregungen. Mauern, Handel und Siedlungsspuren zeigen Macht und Vernetzung in der Hallstattzeit.",
     },
     {
       q: "Was fand man im Fürstengrab von Hochdorf?",
-      a: "Reiche Beigaben um 530 v. Chr., darunter eine bronzene Liege auf Rädchen – das bekannteste Möbelstück des Grabes.",
+      a: "Im Fürstengrab von Hochdorf (um 530 v. Chr.) lagen reiche Beigaben, darunter eine bronzene Liege auf Rädchen. Dazu kamen Gold, Wagen und Trinkgeschirr. Im Quiz ist die Liege das Merkbild – kein goldener Thron. Das Grab zeigt Status und Handwerk frühkeltischer Eliten in Süddeutschland.",
     },
     {
       q: "Was sind Oppida?",
-      a: "Große befestigte keltische Siedlungen der späteren Eisenzeit. Ein bekanntes Beispiel ist Manching in Bayern.",
+      a: "Oppida sind große befestigte keltische Siedlungen der späteren Eisenzeit. Ein bekanntes Beispiel ist Manching in Bayern. Wälle, Tore und Innenbebauung zeigen Organisation im großen Maßstab. Sie dienten als Zentren für Handel, Handwerk und Kontrolle – Vorformen urbaner Strukturen vor der römischen Stadt.",
     },
     {
       q: "Wann beginnt die Eisenzeit in Mitteleuropa?",
-      a: "Orientierungswert: um 800 v. Chr. (Hallstattzeit). Später folgt die Latènezeit.",
+      a: "Orientierungswert: um 800 v. Chr. mit der Hallstattzeit. Später folgt die Latènezeit mit Oppida und neuen Formen von Handwerk und Siedlung. Eisen ist härter und breiter nutzbar als Bronze; Prestige hängt weiter an Importen und Edelmetallen. Eisenwerkzeuge und -waffen prägen Technik und Alltag neben Handel und Prunk.",
     },
     {
       q: "Trugen Kelten Hörnerhelme?",
-      a: "Das ist vor allem ein modernes Klischee. Typische Helme und Ausrüstung sehen anders aus; Hörner sind keine Standardausstattung.",
+      a: "Hörnerhelme sind vor allem ein modernes Klischee. Typische Helme und Ausrüstung sehen anders aus; Hörner sind keine Standardausstattung. Archäologie zeigt handwerkliche Pracht und Fernhandel – nicht Barbaren-Karikaturen. Funde wie Hochdorf zeigen eher Prunk, Fibeln und Tracht – nicht das Comic-Bild mit Hörnern.",
     },
     {
       q: "Wo kann man Keltenfunde sehen?",
-      a: "U. a. Heuneburg-Umfeld, Keltenmuseum Hochdorf und Kelten Römer Museum Manching sowie Landesmuseen mit Eisenzeit-Abteilungen.",
+      a: "Unter anderem im Umfeld der Heuneburg, im Keltenmuseum Hochdorf und im Kelten Römer Museum Manching sowie in Landesmuseen mit Eisenzeit-Abteilungen. Dort liegen Originalfunde und Rekonstruktionen zu Fürstensitzen, Gräbern und Oppida. Rekonstruktionen helfen bei Wällen und Häusern – mit Hinweis, dass Modelle Deutungen sind.",
+    },
+    {
+      q: "Wo lebten die Kelten in Deutschland?",
+      a: "Schwerpunkte lagen in Süd- und Westdeutschland: Baden-Württemberg, Bayern, Hessen und das Rheinland als Hallstatt- und Latène-Kerngebiet. Leitorte dieses Artikels sind Heuneburg, Hochdorf und Manching an Donau und in Bayern. Weitere eisenzeitliche Zentren gab es auch weiter nördlich; die Grenzen blieben fließend.",
+    },
+    {
+      q: "Was ist der Unterschied zwischen Kelten und Germanen?",
+      a: "Beide Namen sind Außenbezeichnungen griechischer und römischer Autoren, keine Selbstnationen. Keltisch und germanisch bezeichnen unterschiedliche Sprachfamilien; Caesar zog am Rhein eine politische Linie. In der Praxis mischten sich Gruppen – der Gegensatz ist oft römisches Ordnungsdenken. Mehr zum römischen Sammelbegriff im [Germanen-Artikel](/spiel/epoche/epoche-00/artikel/germanen).",
     },
   ],
   sources: [

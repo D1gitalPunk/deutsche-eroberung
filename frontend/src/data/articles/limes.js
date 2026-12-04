@@ -10,12 +10,17 @@ export const ARTICLE_LIMES = {
   summary:
     "Der Obergermanisch-Raetische Limes war kontrollierte Grenze mit Wachtürmen, Palisaden und Kastellen wie der Saalburg – kein undurchdringlicher Wall. Um 260 n. Chr. Limesfall; seit 2005 UNESCO-Welterbe.",
   seo: {
-    title: "Limes: 550 km, Saalburg & UNESCO | Deutsche Eroberung",
+    title: "Limes: Roms Grenze in Deutschland | Deutsche Eroberung",
     description:
-      "Obergermanisch-Raetischer Limes erklärt: ca. 550 km zwischen Rhein und Donau, Wachtürme, Kastelle (Saalburg), Limesfall um 260 n. Chr., UNESCO seit 2005 – für Schule und Quiz.",
+      "Was war der Limes, wie lang war er und warum fiel er um 260 n. Chr.? Wachtürme, Kastelle, Saalburg und wo man den Limes heute noch sieht.",
     image: "/articles/limes/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T06:57:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
+  },
+  answer: {
+    heading: "Was war der Limes?",
+    text:
+      "Der Obergermanisch-Raetische Limes war ein römischer Grenzwall von rund 550 Kilometern zwischen Rhein und Donau, mit Wachtürmen, Palisade oder Wall und etwa 120 Kastellen. Er steuerte Verkehr und Kontrolle, statt alles abzuriegeln. Lateinisch heißt „limes“ Grenzweg; um 260 n. Chr. gaben die Römer ihn auf, seit 2005 ist er UNESCO-Welterbe.",
   },
   takeaways: [
     "Der Obergermanisch-Raetische Limes verlief rund 550 Kilometer zwischen Rhein und Donau.",
@@ -88,7 +93,7 @@ export const ARTICLE_LIMES = {
       type: "p",
       text: "Datierungen und Ausbauphasen ziehen sich über das 1. und 2. Jahrhundert n. Chr. Für den Unterricht reicht: Nach der Zäsur von 9 n. Chr. konsolidiert Rom; der Limes ist das sichtbare Ergebnis einer langfristigen Grenzpolitik, nicht einer einzelnen Bauaktion.",
     },
-    { type: "h2", id: "funktion", text: "Grenze, Kontrolle, Handel" },
+    { type: "h2", id: "funktion", text: "Warum bauten die Römer den Limes?" },
     {
       type: "p",
       text: "Der Limes war **kontrollierte Grenze**: Wer passierte, konnte beobachtet, besteuert oder abgewiesen werden. Wachtürme sicherten Sichtverbindungen; Kastelle lagerten Truppen; Palisaden und Gräben erschwerten unkontrolliertes Überschreiten. Gleichzeitig blieb der Grenzraum wirtschaftlich lebendig.",
@@ -220,31 +225,35 @@ export const ARTICLE_LIMES = {
   faq: [
     {
       q: "Wie lang war der Obergermanisch-Raetische Limes?",
-      a: "Rund 550 Kilometer zwischen Rhein und Donau.",
-    },
-    {
-      q: "Was war der Limes?",
-      a: "Eine kontrollierte römische Landgrenze mit Wachtürmen, Palisaden/Wall und Kastellen – kein undurchdringlicher Wall.",
+      a: "Der Obergermanisch-Raetische Limes verlief rund 550 Kilometer zwischen Rhein und Donau. Dazu gehörten Wachtürme, Palisaden oder Wall und etwa 120 Kastelle. Lateinisch heißt „limes“ Grenzweg, nicht „undurchdringliche Mauer“. Die Länge macht ihn zu einer der wichtigsten Landgrenzen des Römischen Reichs in Germanien.",
     },
     {
       q: "Was ist die Saalburg?",
-      a: "Ein rekonstruiertes Kastell im Taunus; um 1900 auf Wunsch Wilhelms II. wiederaufgebaut, heute Museum.",
+      a: "Die Saalburg ist ein rekonstruiertes Kastell im Taunus. Um 1900 ließ Wilhelm II. sie wiederaufbauen; heute ist sie Museum und eines der bekanntesten Limes-Denkmale. Besucher sehen Lagermauern, Tore und den Alltag an der römischen Grenze. Im Quiz ist Saalburg der Standard-Merkort für ein Limes-Kastell.",
     },
     {
-      q: "Was bedeutet Limesfall?",
-      a: "Um 260 n. Chr. gaben die Römer das Gebiet jenseits von Rhein und Donau auf.",
+      q: "Warum fiel der Limes um 260 n. Chr.?",
+      a: "Um 260 n. Chr. gaben die Römer das Gebiet jenseits von Rhein und Donau auf – der sogenannte Limesfall. Forschung nennt die Krise des 3. Jahrhunderts, Alamanneneinfälle und Truppenabzug. Die Grenze zog sich auf die Flüsse zurück. Damit endete die Landgrenze als durchgehend gesicherte Linie in Germanien.",
     },
     {
       q: "Seit wann ist der Limes UNESCO-Welterbe?",
-      a: "Seit 2005.",
+      a: "Seit 2005 steht der Obergermanisch-Raetische Limes auf der UNESCO-Welterbeliste. Geschützt werden Landschaft, Bodendenkmale und sichtbare Reste entlang der Strecke – nicht nur einzelne Kastelle. Die Deutsche Limeskommission und Museen vermitteln Forschung und Besuch. 2005 ist die Quiz-Jahreszahl für das Welterbe.",
     },
     {
       q: "War der Limes nur Militär?",
-      a: "Nein. Er steuerte auch Handel und Verkehr; am Grenzraum lebten Soldaten und Zivilisten.",
+      a: "Nein. Der Limes steuerte auch Handel und Verkehr; am Grenzraum lebten Soldaten und Zivilisten. Kontrolle, Zölle und Signalwege gehörten dazu – nicht nur Kampf. Germanische Gruppen lebten diesseits und jenseits der Grenze. Deshalb war er eher kontrollierte Grenze als undurchdringliche Mauer.",
     },
     {
       q: "Wie hängt der Limes mit der Varusschlacht zusammen?",
-      a: "Nach 9 n. Chr. bleibt der Rhein zentral; der Limes ist die spätere Landgrenze der konsolidierten Grenzpolitik.",
+      a: "Nach der Varusschlacht 9 n. Chr. blieb der Rhein zentral für Roms Politik. Der spätere Limes ist die Landgrenze der konsolidierten Grenzpolitik zwischen Rhein und Donau – nicht der Schauplatz von 9 n. Chr., sondern die Antwort darauf. Rom baute den Wall aus, statt Germanien als Provinz weit östlich zu halten.",
+    },
+    {
+      q: "Warum haben die Römer den Limes gebaut?",
+      a: "Die Römer bauten den Limes zur Kontrolle, Überwachung und Steuerung von Verkehr zwischen Rhein und Donau. Wachtürme und Kastelle sicherten Signale und Zoll; Handel blieb möglich. Palisaden oder Wälle markierten die Linie auf weiten Strecken. Ziel war Ordnung an der Grenze, nicht ein undurchdringlicher Wall.",
+    },
+    {
+      q: "Wo kann man den Limes heute noch sehen?",
+      a: "Am bekanntesten ist die rekonstruierte Saalburg im Taunus. Entlang der UNESCO-Strecke gibt es weitere Kastellreste, rekonstruierte Türme und Museen der Deutschen Limeskommission. Landesämter für Denkmalpflege betreuen Bodendenkmale. Die Grenze ist heute Kulturlandschaft – sichtbar in Teilstücken, nicht als durchgehende Mauer.",
     },
   ],
   sources: [

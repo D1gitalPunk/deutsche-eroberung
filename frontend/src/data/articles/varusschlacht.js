@@ -10,13 +10,21 @@ export const ARTICLE_VARUSSCHLACHT = {
   summary:
     "Im Herbst 9 n. Chr. vernichtet der Cherusker Arminius drei römische Legionen unter Varus. Wahrscheinlicher Ort: Kalkriese. Später wird „Hermann“ zum nationalen Mythos – die Forschung hält dagegen.",
   seo: {
-    title: "Varusschlacht 9 n. Chr.: Arminius, Varus & Kalkriese | Deutsche Eroberung",
+    title: "Varusschlacht 9 n. Chr.: Ort & Folgen | Deutsche Eroberung",
     description:
-      "Varusschlacht erklärt: 9 n. Chr., Arminius (Cherusker), Varus, Legionen XVII–XIX, Kalkriese bei Osnabrück und das Hermannsdenkmal 1875 – quellenbasiert für Schule und Quiz.",
+      "Wo war die Varusschlacht wirklich, wie viele Römer starben und warum verlor Varus? Arminius, drei Legionen, Kalkriese und der Hermann-Mythos.",
     image: "/articles/varusschlacht/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T06:54:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
   },
+  answer: {
+    heading: "Wo war die Varusschlacht wirklich?",
+    text:
+      "Als wahrscheinlicher Ort der Varusschlacht gilt heute Kalkriese bei Osnabrück. Seit den 1980er Jahren fanden Archäologen dort römische Waffen, Münzen und Befestigungsspuren, die zum Hinterhalt von 9 n. Chr. passen. Der Cherusker Arminius zerstörte dabei die Legionen XVII, XVIII und XIX. Die ältere Tradition um Detmold und das Hermannsdenkmal bleibt populär, ist archäologisch aber nicht führend.",
+  },
+  weiterlesen: [
+    { id: "limes", label: "Limes: Roms Grenze zwischen Rhein und Donau" },
+  ],
   takeaways: [
     "Im Jahr 9 n. Chr. lockte Arminius den Statthalter Publius Quinctilius Varus in einen Hinterhalt.",
     "Drei Legionen (XVII, XVIII, XIX) wurden vernichtet – eine der schwersten Niederlagen Roms.",
@@ -108,7 +116,7 @@ export const ARTICLE_VARUSSCHLACHT = {
     { type: "h2", id: "ablauf", text: "Was geschah 9 n. Chr.?" },
     {
       type: "p",
-      text: "Varus zog mit einem großen Heerverband – Legionen plus Hilfstruppen und Tross – durch ein Gebiet, das er für befriedet hielt. Arminius meldete angeblich einen Aufstand und führte die Römer in unwegsames Gelände. Regen, enge Wege, lange Kolonnen: ideale Bedingungen für einen Hinterhalt.",
+      text: "Im Teutoburger Wald – so die traditionelle Bezeichnung des Ereignisses – zog Varus mit einem großen Heerverband (Legionen plus Hilfstruppen und Tross) durch ein Gebiet, das er für befriedet hielt. Arminius meldete angeblich einen Aufstand und führte die Römer in unwegsames Gelände. Regen, enge Wege, lange Kolonnen: ideale Bedingungen für einen Hinterhalt.",
     },
     {
       type: "p",
@@ -134,7 +142,7 @@ export const ARTICLE_VARUSSCHLACHT = {
     },
     {
       type: "p",
-      text: "Museum und Park Kalkriese machen den Befund zugänglich: nicht als fertiges Schlachtpanorama, sondern als archäologische Spurensuche. Für den Unterricht ist das Gold wert: Geschichte entsteht aus Funden und Hypothesen, nicht nur aus Denkmälern.",
+      text: "[Museum und Park Kalkriese](https://www.kalkriese-varusschlacht.de/) machen den Befund zugänglich: nicht als fertiges Schlachtpanorama, sondern als archäologische Spurensuche. Für den Unterricht ist das Gold wert: Geschichte entsteht aus Funden und Hypothesen, nicht nur aus Denkmälern.",
     },
     {
       type: "p",
@@ -216,31 +224,31 @@ export const ARTICLE_VARUSSCHLACHT = {
   faq: [
     {
       q: "Wann fand die Varusschlacht statt?",
-      a: "Im Jahr 9 n. Chr., im Herbst.",
+      a: "Die Varusschlacht fand im Herbst des Jahres 9 n. Chr. statt. Der Cherusker Arminius lockte den Statthalter Publius Quinctilius Varus mit drei Legionen in einen Hinterhalt im germanischen Waldgebiet. Das Jahr gilt als eine der schwersten Niederlagen Roms nördlich der Alpen und prägte die Grenzpolitik.",
     },
     {
       q: "Wer war Arminius?",
-      a: "Ein Cherusker, der im römischen Heer Erfahrung gesammelt hatte und Varus in den Hinterhalt führte.",
+      a: "Arminius war ein Cherusker, der Erfahrung im römischen Heer gesammelt hatte und das Militär von innen kannte. 9 n. Chr. führte er Verbündete gegen Varus und organisierte den Hinterhalt. Später stilisiert man ihn als „Hermann“ – das ist nationale Nachdeutung, kein antiker Ehrentitel.",
     },
     {
       q: "Wie viele Legionen wurden vernichtet?",
-      a: "Drei: die Legionen XVII, XVIII und XIX.",
+      a: "Drei Legionen gingen unter: die Legionen XVII, XVIII und XIX. Ihre Nummern wurden später nicht wieder vergeben. Zusammen mit Hilfstruppen und Tross war das ein großer Teil der römischen Streitmacht in Germanien – genau deshalb wirkte die Niederlage so schwer.",
     },
     {
-      q: "Wo war der Schlachtort?",
-      a: "Als wahrscheinlich gilt heute Kalkriese bei Osnabrück; die ältere Detmold-Tradition ist populär, archäologisch aber nicht führend.",
-    },
-    {
-      q: "Was ist das Hermannsdenkmal?",
-      a: "Ein Denkmal von 1875 bei Detmold, das Arminius nationalistisch zum „Hermann“ stilisiert – kein antikes Zeugnis.",
+      q: "Warum heißt Arminius auch Hermann?",
+      a: "„Hermann“ ist die neuzeitliche Eindeutschung von Arminius, populär im 19. Jahrhundert. Das Hermannsdenkmal bei Detmold wurde 1875 eingeweiht und stilisiert den Cherusker zum nationalen Helden. Antike Quellen kennen ihn als Arminius; Hermann ist Mythos, kein römischer Name. „Vater der Deutschen“ ist ebenfalls Nachdeutung.",
     },
     {
       q: "Welche Folge hatte die Schlacht für Rom?",
-      a: "Der Plan einer schnellen Provinz weit östlich des Rheins scheiterte; der Rhein blieb die praktische Grenze.",
+      a: "Der Plan einer schnellen Provinz weit östlich des Rheins scheiterte. Rom hielt den Rhein als praktische Grenze und baute später den Limes zwischen Rhein und Donau aus. Für die römische Politik in Germanien war 9 n. Chr. ein tiefer Einschnitt.",
     },
     {
-      q: "Was kommt nach diesem Artikel?",
-      a: "Der Limes als kontrollierte Grenze zwischen Rhein und Donau – Folge 4 fortgesetzt.",
+      q: "Wie viele Römer starben in der Varusschlacht?",
+      a: "Drei Legionen samt Hilfstruppen und Troß gingen weitgehend unter – antike Berichte beschreiben eine Katastrophe mit wenigen Überlebenden. Eine genaue Kopfzahl ist nicht belegt und bleibt Schätzung. Die Legionen XVII, XVIII und XIX wurden nicht wieder aufgestellt; darin liegt die Dimension der Niederlage für Rom.",
+    },
+    {
+      q: "Warum haben die Römer die Varusschlacht verloren?",
+      a: "Varus vertraute Arminius, der das römische Heer von innen kannte und zuvor im römischen Militär gedient hatte. Die lange Marschkolonne geriet in engem Gelände – bei Kalkriese zwischen Hügel und Feuchtgebiet – in einen Hinterhalt. Nach antiken Berichten und Forschung wirkten Gelände, Überraschung und Wetter zusammen.",
     },
   ],
   sources: [

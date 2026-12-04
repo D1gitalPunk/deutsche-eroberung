@@ -10,13 +10,23 @@ export const ARTICLE_GERMANEN = {
   summary:
     "Warum „Germanen“ vor allem eine Fremdbezeichnung ist, was Caesar und Tacitus schrieben, wie Cherusker, Chatten und Sueben lebten – und warum Germanen nicht automatisch Deutsche sind.",
   seo: {
-    title: "Germanen: Sammelbegriff, Tacitus & Alltag | Deutsche Eroberung",
+    title: "Germanen: Wer sie waren, wo sie lebten | Deutsche Eroberung",
     description:
-      "Wer waren die Germanen? Römischer Sammelbegriff (Caesar, Tacitus’ Germania 98 n. Chr.), Stämme wie Cherusker und Sueben, Langhäuser, Handel mit Rom – und der Mythos Germanen = Deutsche.",
+      "Wer waren die Germanen, wo lebten sie und welche Stämme gab es? Römischer Sammelbegriff, Tacitus’ Germania und der Mythos „Germanen = Deutsche“.",
     image: "/articles/germanen/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-04T06:50:00+02:00",
+    updated: "2026-12-04T12:00:00+02:00",
   },
+  answer: {
+    heading: "Wer waren die Germanen?",
+    text:
+      "„Germanen“ ist vor allem ein römischer Sammelbegriff für verschiedene Gruppen nördlich der Alpen – keine Selbstbezeichnung einer einheitlichen Nation. Caesar und Tacitus’ „Germania“ (98 n. Chr.) prägen das literarische Bild; Archäologie zeigt bäuerliche Stämme mit Langhäusern und Kontakt zu Rom. Die Gleichung „Germanen = Deutsche“ ist eine Konstruktion des 19. Jahrhunderts.",
+  },
+  weiterlesen: [
+    { id: "kimbern-caesar", label: "Kimbern, Teutonen und Caesar am Rhein" },
+    { id: "varusschlacht", label: "Varusschlacht 9 n. Chr." },
+    { id: "voelkerwanderung", label: "Völkerwanderung: 375–476" },
+  ],
   takeaways: [
     "„Germanen“ ist vor allem eine römische Fremdbezeichnung – keine Selbstbezeichnung einer einheitlichen Nation.",
     "Caesar und besonders Tacitus’ „Germania“ (98 n. Chr.) prägen das literarische Bild der Germanen.",
@@ -140,10 +150,10 @@ export const ARTICLE_GERMANEN = {
       type: "p",
       text: "Nach Caesar und Augustus bleibt der Rhein lange die praktische Linie römischer Macht. Östlich davon gibt es Einfluss, Handel, Feldzüge – aber keine dauerhafte Provinzialisierung wie in Gallien. Genau diese Spannung macht die spätere [Varusschlacht](/spiel/epoche/epoche-00/artikel/varusschlacht) so folgenreich.",
     },
-    { type: "h2", id: "staemme", text: "Cherusker, Chatten, Sueben – Vielfalt statt Einheitsvolk" },
+    { type: "h2", id: "staemme", text: "Germanische Stämme: Cherusker, Chatten, Sueben und andere" },
     {
       type: "p",
-      text: "Römische Autoren listen Stämme. Die **Cherusker** (Raum Weser) werden berühmt durch **Arminius**. Die **Chatten** erscheinen als kriegerische Nachbarn. **Sueben** ist oft ein weiter Sammelbegriff für Gruppen weiter im Osten oder auf Wanderschaft. Solche Namen sind nützlich – und riskant, wenn man sie wie moderne Bundesländer denkt.",
+      text: "Römische Autoren listen Stämme – Auswahl nach den Quellen: **Cherusker** (Weserraum, Arminius), **Chatten**, **Sueben** (weiter Sammelbegriff), **Semnonen**, **Hermunduren**, **Markomannen**, **Quaden** und weitere Verbände. Solche Namen sind nützlich – und riskant, wenn man sie wie moderne Bundesländer denkt.",
     },
     {
       type: "p",
@@ -246,32 +256,32 @@ export const ARTICLE_GERMANEN = {
   ],
   faq: [
     {
-      q: "Wer waren die Germanen?",
-      a: "Vor allem ein römischer Sammelbegriff für verschiedene Gruppen (z. B. Cherusker, Chatten, Sueben). Keine einheitliche Nation mit gemeinsamer Selbstbezeichnung.",
-    },
-    {
       q: "Was ist Tacitus’ Germania?",
-      a: "Eine kurze Schrift aus dem Jahr 98 n. Chr. über Land und Völker „Germaniens“ – einflussreich, aber aus römischer Perspektive geschrieben.",
+      a: "Tacitus’ „Germania“ ist eine kurze Schrift aus dem Jahr 98 n. Chr. über Land und Völker „Germaniens“. Sie prägt bis heute das literarische Bild, ist aber aus römischer Perspektive geschrieben und kein neutrales Volkslexikon. Tacitus war kein Reporter im Teutoburger Wald; er nutzte Berichte und ältere Autoren.",
     },
     {
       q: "Haben sich die Germanen selbst so genannt?",
-      a: "Nicht als einheitliches Volk. Der Name kommt vor allem von römischen Autoren; lokal zählten Stammes- und Verbandsnamen.",
+      a: "Nicht als einheitliches Volk. Der Name kommt vor allem von römischen Autoren. Vor Ort zählten Namen der Stämme und Verbände – Cherusker, Sueben und andere – nicht eine gemeinsame Selbstbezeichnung „Germanen“. Eine gemeinsame „wir Germanen“-Identität ist nicht belegt; Forschung spricht von germanischen Gruppen.",
     },
     {
       q: "Wie lebten germanische Gruppen?",
-      a: "Überwiegend bäuerlich: Langhäuser, Felder, Viehzucht, Handwerk – dazu Handel und Konflikt mit Rom.",
+      a: "Überwiegend bäuerlich: Langhäuser, Felder, Viehzucht und Handwerk mit Eisenwerkzeugen, Weberei und Keramik. Gesellschaftlich zählen Verwandtschaft, Gefolgschaft und Eliten mit Geschenken und Krieg. Dazu kamen Handel und Konflikte mit dem Römischen Reich. Archäologie zeigt Dörfer und Austausch, kein Bild einer Großstadt-Nation.",
     },
     {
       q: "Sind Germanen und Deutsche dasselbe?",
-      a: "Nein. Die Gleichsetzung ist vor allem eine Konstruktion des 19. Jahrhunderts, keine antike Realität.",
+      a: "Nein. Die Gleichsetzung „Germanen = Deutsche“ ist vor allem eine Konstruktion des 19. Jahrhunderts. Arminius wurde zu „Hermann“ stilisiert; Tacitus wurde zur Ahnenbibel. Das Hermannsdenkmal von 1875 gehört zu dieser Nachdeutung. Antike Quellen kennen keine deutsche Nation; aus Wanderungen und Kontakten entstanden später andere Reiche und Identitäten.",
     },
     {
       q: "Welche Rolle spielt Caesar?",
-      a: "Er prägt die Rhein-Grenze zwischen Galliern und Germanen und demonstriert 55 v. Chr. römische Macht mit einer Rheinbrücke.",
+      a: "Caesar prägt die Rhein-Grenze zwischen Galliern und Germanen in „De bello Gallico“ und demonstriert 55 v. Chr. römische Macht mit einer Rheinbrücke, die er wieder abreißen ließ. Seine Darstellung ist Politik und Propaganda, bleibt aber eine Leitquelle für den Germanen-Begriff. Früher kämpfte Marius gegen Kimbern und Teutonen.",
     },
     {
-      q: "Was kommt nach diesem Artikel?",
-      a: "Vertiefung zu Kimbern/Teutonen und Caesar, danach Varusschlacht, Limes und Römerstädte in denselben Saisonfolgen.",
+      q: "Wo lebten die Germanen?",
+      a: "Nach römischen Quellen lebten germanische Gruppen zwischen Rhein, Donau und Weichsel bis nach Südskandinavien. Die Grenzen waren fließend; Caesar und Tacitus zeichnen Räume, keine festen Staaten. Östlich des Rheins gibt es Einfluss und Handel, aber keine dauerhafte Provinz wie in Gallien. Archäologie zeigt Vielfalt statt einer geschlossenen „Germanen-Karte“.",
+    },
+    {
+      q: "Wie sahen die Germanen aus?",
+      a: "Kleidung und Alltag kennt man vor allem aus Moor- und Grabfunden: wollene Gewänder, Fibeln, einfache Tracht. Römische Importgüter und Waffen erscheinen in Gräbern der Eliten. Tacitus’ „rotblond“ ist ein literarisches Topos, kein Messprotokoll. Körperbau und Haarfarbe variierten; feste Zentimeterangaben ohne Quellenbeleg gehören nicht hierher.",
     },
   ],
   sources: [
