@@ -13,7 +13,7 @@ export const ARTICLE_KELTEN = {
     title: "Kelten in Süddeutschland: Heuneburg, Hochdorf & Oppida | Deutsche Eroberung",
     description:
       "Kelten in Süddeutschland erklärt: Heuneburg (6. Jh. v. Chr.), Fürstengrab Hochdorf mit Bronzeliege, Oppida wie Manching – quellenbasiert für Schule und Quiz.",
-    image: "/articles/kelten/hero.svg",
+    image: "/articles/kelten/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T06:46:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_KELTEN = {
     },
     {
       type: "figure",
-      src: "/articles/kelten/hero.svg",
+      src: "/articles/kelten/hero.jpg",
       alt: "Illustration eines keltischen Fuerstensitzes an der Donau",
       width: 1200,
       height: 675,
       caption: "Illustration: Macht und Siedlung in der Eisenzeit Süddeutschlands.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -112,12 +112,12 @@ export const ARTICLE_KELTEN = {
     { type: "h2", id: "heuneburg", text: "Die Heuneburg an der Donau" },
     {
       type: "figure",
-      src: "/articles/kelten/heuneburg.svg",
+      src: "/articles/kelten/heuneburg.jpg",
       alt: "Illustration der Heuneburg mit stilisierter Mauer",
       width: 1200,
       height: 675,
       caption: "Illustration: Heuneburg – frühkeltischer Fürstensitz an der Donau.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -143,12 +143,12 @@ export const ARTICLE_KELTEN = {
     { type: "h2", id: "hochdorf", text: "Das Fürstengrab von Hochdorf" },
     {
       type: "figure",
-      src: "/articles/kelten/hochdorf.svg",
+      src: "/articles/kelten/hochdorf.jpg",
       alt: "Illustration der bronzenen Liege aus dem Fuerstengrab von Hochdorf",
       width: 1200,
       height: 675,
       caption: "Illustration: Bronzeliege mit Rädchen – Leitfund von Hochdorf.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

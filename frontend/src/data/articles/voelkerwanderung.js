@@ -13,7 +13,7 @@ export const ARTICLE_VOELKERWANDERUNG = {
     title: "Völkerwanderung: 375–476, Adrianopel & Fall Roms | Deutsche Eroberung",
     description:
       "Völkerwanderung erklärt: Hunnen ab 375, Adrianopel 378, Plünderung Roms 410, Rheinüberquerung 406/407, Ende Westroms 476 – quellenbasiert für Schule und Quiz.",
-    image: "/articles/voelkerwanderung/hero.svg",
+    image: "/articles/voelkerwanderung/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T07:16:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_VOELKERWANDERUNG = {
     },
     {
       type: "figure",
-      src: "/articles/voelkerwanderung/hero.svg",
+      src: "/articles/voelkerwanderung/hero.jpg",
       alt: "Illustration von Wanderungsbewegungen in der Spaetantike",
       width: 1200,
       height: 675,
       caption: "Illustration: Bewegungen, Kriege, neue Reiche – die spätantike Umbruchszeit.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -106,12 +106,12 @@ export const ARTICLE_VOELKERWANDERUNG = {
     { type: "h2", id: "adrianopel", text: "Adrianopel 378 und Rom 410" },
     {
       type: "figure",
-      src: "/articles/voelkerwanderung/adrianopel.svg",
+      src: "/articles/voelkerwanderung/adrianopel.jpg",
       alt: "Illustration der Schlacht bei Adrianopel 378",
       width: 1200,
       height: 675,
       caption: "Illustration: 378 – eine der schwersten Niederlagen des Ostreichs.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -128,12 +128,12 @@ export const ARTICLE_VOELKERWANDERUNG = {
     { type: "h2", id: "rhein", text: "406/407: Über den Rhein" },
     {
       type: "figure",
-      src: "/articles/voelkerwanderung/rhein.svg",
+      src: "/articles/voelkerwanderung/rhein.jpg",
       alt: "Illustration der Rheinueberquerung 406/407",
       width: 1200,
       height: 675,
       caption: "Illustration: Neujahrsnacht 406/407 – die Rheingrenze bricht auf.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

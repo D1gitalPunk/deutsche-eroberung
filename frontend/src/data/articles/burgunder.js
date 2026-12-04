@@ -13,7 +13,7 @@ export const ARTICLE_BURGUNDER = {
     title: "Burgunder & Nibelungenlied: 436 und Worms | Deutsche Eroberung",
     description:
       "Burgunderreich am Mittelrhein, Untergang 436, historischer Kern des Nibelungenlieds (um 1200) – Sage und Spätantike quellenbasiert getrennt erklärt.",
-    image: "/articles/burgunder/hero.svg",
+    image: "/articles/burgunder/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T07:17:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_BURGUNDER = {
     },
     {
       type: "figure",
-      src: "/articles/burgunder/hero.svg",
+      src: "/articles/burgunder/hero.jpg",
       alt: "Illustration eines Burgunderreichs am Mittelrhein",
       width: 1200,
       height: 675,
       caption: "Illustration: Macht am Rhein – und ein Untergang, der in die Sage wandert.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -107,12 +107,12 @@ export const ARTICLE_BURGUNDER = {
     { type: "h2", id: "436", text: "436: Der Untergang" },
     {
       type: "figure",
-      src: "/articles/burgunder/436.svg",
+      src: "/articles/burgunder/436.jpg",
       alt: "Illustration zum Untergang der Burgunder 436",
       width: 1200,
       height: 675,
       caption: "Illustration: 436 – römische Macht und hunnische Hilfstruppen.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -129,12 +129,12 @@ export const ARTICLE_BURGUNDER = {
     { type: "h2", id: "nibelungen", text: "Vom Ereignis zum Nibelungenlied" },
     {
       type: "figure",
-      src: "/articles/burgunder/nibelungen.svg",
+      src: "/articles/burgunder/nibelungen.jpg",
       alt: "Illustration einer Handschrift des Nibelungenlieds",
       width: 1200,
       height: 675,
       caption: "Illustration: um 1200 – Heldenepik schreibt Spätantike um.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

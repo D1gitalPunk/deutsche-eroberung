@@ -13,7 +13,7 @@ export const ARTICLE_ROEMERSTAEDTE = {
     title: "Römerstädte: Trier, Köln, Mainz, Augsburg | Deutsche Eroberung",
     description:
       "Römische Städte in Deutschland: Trier (Augusta Treverorum, Porta Nigra), Köln 50 n. Chr., Mainz (Mogontiacum), Augsburg (Augusta Vindelicum) – Leben in der Provinz erklärt.",
-    image: "/articles/roemerstaedte/hero.svg",
+    image: "/articles/roemerstaedte/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T07:12:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_ROEMERSTAEDTE = {
     },
     {
       type: "figure",
-      src: "/articles/roemerstaedte/hero.svg",
+      src: "/articles/roemerstaedte/hero.jpg",
       alt: "Illustration einer roemischen Stadt am Rhein",
       width: 1200,
       height: 675,
       caption: "Illustration: Fora, Tore, Thermen – römisches Stadtleben an Rhein und Donau.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -88,12 +88,12 @@ export const ARTICLE_ROEMERSTAEDTE = {
     { type: "h2", id: "trier", text: "Trier: Augusta Treverorum" },
     {
       type: "figure",
-      src: "/articles/roemerstaedte/trier.svg",
+      src: "/articles/roemerstaedte/trier.jpg",
       alt: "Illustration der Porta Nigra in Trier",
       width: 1200,
       height: 675,
       caption: "Illustration: Porta Nigra – Wahrzeichen römischer Stadtbaukunst in Trier.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -140,12 +140,12 @@ export const ARTICLE_ROEMERSTAEDTE = {
     { type: "h2", id: "augsburg", text: "Augsburg: Augusta Vindelicum" },
     {
       type: "figure",
-      src: "/articles/roemerstaedte/cities.svg",
+      src: "/articles/roemerstaedte/cities.jpg",
       alt: "Illustration der vier Roemerstaedte Trier Koeln Mainz Augsburg",
       width: 1200,
       height: 675,
       caption: "Illustration: Vier Leitorte – Rhein und Raetien.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

@@ -13,7 +13,7 @@ export const ARTICLE_KOELN_321 = {
     title: "321: Jüdisches Leben in Köln | Deutsche Eroberung",
     description:
       "Erlass Konstantins 321: Juden im Stadtrat von Köln – ältester schriftlicher Beleg jüdischen Lebens nördlich der Alpen. Codex Theodosianus 16,8,3 und Jubiläum 2021 erklärt.",
-    image: "/articles/koeln-321/hero.svg",
+    image: "/articles/koeln-321/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T07:14:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_KOELN_321 = {
     },
     {
       type: "figure",
-      src: "/articles/koeln-321/hero.svg",
+      src: "/articles/koeln-321/hero.jpg",
       alt: "Illustration zu Koeln und dem Erlass von 321",
       width: 1200,
       height: 675,
       caption: "Illustration: 321 – ein Rechtsakt wird zum Schlüsseldatum der Erinnerung.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -108,12 +108,12 @@ export const ARTICLE_KOELN_321 = {
     { type: "h2", id: "codex", text: "Überlieferung: Codex Theodosianus 16,8,3" },
     {
       type: "figure",
-      src: "/articles/koeln-321/codex.svg",
+      src: "/articles/koeln-321/codex.jpg",
       alt: "Illustration einer Rechtsschrift mit Hinweis auf Codex Theodosianus",
       width: 1200,
       height: 675,
       caption: "Illustration: Spätantike Rechtssammlung bewahrt den Kölner Erlass.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -143,12 +143,12 @@ export const ARTICLE_KOELN_321 = {
     { type: "h2", id: "2021", text: "2021: 1700 Jahre jüdisches Leben" },
     {
       type: "figure",
-      src: "/articles/koeln-321/jubilee.svg",
+      src: "/articles/koeln-321/jubilee.jpg",
       alt: "Illustration zum Jubilaeum 1700 Jahre juedisches Leben 2021",
       width: 1200,
       height: 675,
       caption: "Illustration: 2021 – Erinnerungsjahr mit bundesweiten Veranstaltungen.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

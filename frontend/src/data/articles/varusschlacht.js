@@ -13,7 +13,7 @@ export const ARTICLE_VARUSSCHLACHT = {
     title: "Varusschlacht 9 n. Chr.: Arminius, Varus & Kalkriese | Deutsche Eroberung",
     description:
       "Varusschlacht erklärt: 9 n. Chr., Arminius (Cherusker), Varus, Legionen XVII–XIX, Kalkriese bei Osnabrück und das Hermannsdenkmal 1875 – quellenbasiert für Schule und Quiz.",
-    image: "/articles/varusschlacht/hero.svg",
+    image: "/articles/varusschlacht/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T06:54:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_VARUSSCHLACHT = {
     },
     {
       type: "figure",
-      src: "/articles/varusschlacht/hero.svg",
+      src: "/articles/varusschlacht/hero.jpg",
       alt: "Illustration eines Hinterhalts im Wald gegen roemische Legionen",
       width: 1200,
       height: 675,
       caption: "Illustration: Enges Gelände, lange Marschkolonne – der Hinterhalt von 9 n. Chr.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -121,12 +121,12 @@ export const ARTICLE_VARUSSCHLACHT = {
     { type: "h2", id: "kalkriese", text: "Kalkriese: der wahrscheinliche Ort" },
     {
       type: "figure",
-      src: "/articles/varusschlacht/kalkriese.svg",
+      src: "/articles/varusschlacht/kalkriese.jpg",
       alt: "Illustration des Fundorts Kalkriese bei Osnabrueck",
       width: 1200,
       height: 675,
       caption: "Illustration: Kalkriese – Archäologie statt nur Sage.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -156,12 +156,12 @@ export const ARTICLE_VARUSSCHLACHT = {
     { type: "h2", id: "mythos", text: "Vom Arminius zum Hermannsdenkmal" },
     {
       type: "figure",
-      src: "/articles/varusschlacht/denkmal.svg",
+      src: "/articles/varusschlacht/denkmal.jpg",
       alt: "Illustration des Hermannsdenkmals als nationaler Mythos",
       width: 1200,
       height: 675,
       caption: "Illustration: 1875 wird Arminius zu „Hermann“ – Nationsbau, nicht Antike.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

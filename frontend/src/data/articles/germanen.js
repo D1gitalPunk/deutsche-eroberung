@@ -13,7 +13,7 @@ export const ARTICLE_GERMANEN = {
     title: "Germanen: Sammelbegriff, Tacitus & Alltag | Deutsche Eroberung",
     description:
       "Wer waren die Germanen? Römischer Sammelbegriff (Caesar, Tacitus’ Germania 98 n. Chr.), Stämme wie Cherusker und Sueben, Langhäuser, Handel mit Rom – und der Mythos Germanen = Deutsche.",
-    image: "/articles/germanen/hero.svg",
+    image: "/articles/germanen/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T06:50:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_GERMANEN = {
     },
     {
       type: "figure",
-      src: "/articles/germanen/hero.svg",
+      src: "/articles/germanen/hero.jpg",
       alt: "Illustration germanischer Langhaeuser in einer Waldlandschaft",
       width: 1200,
       height: 675,
       caption: "Illustration: Siedlung und Wald – Alltag jenseits des römischen Stadtbilds.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -108,12 +108,12 @@ export const ARTICLE_GERMANEN = {
     { type: "h2", id: "tacitus", text: "Tacitus’ „Germania“ (98 n. Chr.)" },
     {
       type: "figure",
-      src: "/articles/germanen/tacitus.svg",
+      src: "/articles/germanen/tacitus.jpg",
       alt: "Illustration einer Schriftrolle mit dem Titel Germania",
       width: 1200,
       height: 675,
       caption: "Illustration: Tacitus’ kurze Schrift prägt bis heute das Bild „der Germanen“.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -169,12 +169,12 @@ export const ARTICLE_GERMANEN = {
     { type: "h2", id: "kontakt", text: "Kontakt mit Rom: Handel, Hilfstruppen, Grenze" },
     {
       type: "figure",
-      src: "/articles/germanen/exchange.svg",
+      src: "/articles/germanen/exchange.jpg",
       alt: "Illustration von Handel und Kontakt am Rhein zwischen Roemern und germanischen Siedlungen",
       width: 1200,
       height: 675,
       caption: "Illustration: Der Rhein trennt – und verbindet zugleich durch Handel und Diplomatie.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

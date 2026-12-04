@@ -13,7 +13,7 @@ export const ARTICLE_KIMBERN_CAESAR = {
     title: "Kimbern, Teutonen & Caesar am Rhein | Deutsche Eroberung",
     description:
       "Kimbern und Teutonen ab 113 v. Chr., Siege des Marius 102/101, Caesars Rheinbrücke 55 v. Chr. und De bello Gallico – erste Zusammenstöße Roms mit germanischen Gruppen erklärt.",
-    image: "/articles/kimbern-caesar/hero.svg",
+    image: "/articles/kimbern-caesar/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T06:52:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_KIMBERN_CAESAR = {
     },
     {
       type: "figure",
-      src: "/articles/kimbern-caesar/hero.svg",
+      src: "/articles/kimbern-caesar/hero.jpg",
       alt: "Illustration eines Wanderzugs von Kimbern und Teutonen durch Europa",
       width: 1200,
       height: 675,
       caption: "Illustration: Bewegungen großer Gruppen – und die Angst Roms vor dem Norden.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -108,12 +108,12 @@ export const ARTICLE_KIMBERN_CAESAR = {
     { type: "h2", id: "marius", text: "Marius siegt: 102 und 101 v. Chr." },
     {
       type: "figure",
-      src: "/articles/kimbern-caesar/marius.svg",
+      src: "/articles/kimbern-caesar/marius.jpg",
       alt: "Illustration roemischer Legionen unter Marius",
       width: 1200,
       height: 675,
       caption: "Illustration: Römische Disziplin trifft auf die Kimbern- und Teutonenzüge.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -143,12 +143,12 @@ export const ARTICLE_KIMBERN_CAESAR = {
     { type: "h2", id: "bruecke", text: "Die Rheinbrücke von 55 v. Chr." },
     {
       type: "figure",
-      src: "/articles/kimbern-caesar/bridge.svg",
+      src: "/articles/kimbern-caesar/bridge.jpg",
       alt: "Illustration von Caesars Holzbruecke ueber den Rhein",
       width: 1200,
       height: 675,
       caption: "Illustration: Eine Brücke als Signal – gebaut, gezeigt, wieder abgerissen.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

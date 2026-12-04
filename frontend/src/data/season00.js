@@ -46,7 +46,7 @@ export const SEASON_00 = {
   articles: [
     ...SEO_ARTICLES,
   ],
-  films: [{ title: "Rom und die Germanen – Leben am Limes", status: "geplant", durationSec: 120, beatSec: 15 }, { title: "Die Himmelsscheibe in 2 Minuten", status: "geplant", durationSec: 120, beatSec: 15 }],
+  films: [],
   quests: [
     ...articleQuestsFrom(SEO_ARTICLES),
     { id: "q00-1", episode: "e00-1", title: "Quest: Höhlen & Langhäuser", status: "aktiv", questions: [

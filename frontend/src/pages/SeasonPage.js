@@ -4,8 +4,10 @@ import { ArrowLeft, Film, AlertTriangle, BookOpen, Check } from "lucide-react";
 import { useStore } from "@/lib/store";
 import { useAuth } from "@/lib/auth";
 import { SEASON_STYLE, levelsFor, passed } from "@/lib/game";
+import { reelsFromArticles } from "@/lib/films";
 import { LevelPath } from "@/components/LevelPath";
 import { LevelDialog } from "@/components/LevelDialog";
+import { SeasonReels } from "@/components/season/season-reels";
 import { Seo } from "@/components/seo";
 import { buildSeasonSeo } from "@/lib/seo";
 
@@ -118,14 +120,20 @@ export default function SeasonPage() {
           </div>
         </>
       )}
-      <h2 className="font-display font-extrabold text-2xl mt-10 mb-3">Saisonfilme</h2>
-      {era.films.length ? era.films.map((f, i) => (
-        <div key={i} data-testid={`film-item-${i}`} className="card-game flex items-center gap-3 p-4 mb-3">
-          <Film className="w-5 h-5" style={{ color: s.d }} />
-          <span className="font-bold flex-1">{f.title}</span>
-          <span className="text-[11px] font-extrabold uppercase text-[#7D6A52]">{f.status}</span>
-        </div>
-      )) : <p className="font-semibold text-[#7D6A52]">Filme in Planung.</p>}
+      {reelsFromArticles(era.articles).length > 0 ? (
+        <SeasonReels era={era} accent={s.d} />
+      ) : (
+        <>
+          <h2 className="font-display font-extrabold text-2xl mt-10 mb-3">Saisonfilme</h2>
+          {era.films.length ? era.films.map((f, i) => (
+            <div key={i} data-testid={`film-item-${i}`} className="card-game flex items-center gap-3 p-4 mb-3">
+              <Film className="w-5 h-5" style={{ color: s.d }} />
+              <span className="font-bold flex-1">{f.title}</span>
+              <span className="text-[11px] font-extrabold uppercase text-[#7D6A52]">{f.status}</span>
+            </div>
+          )) : <p className="font-semibold text-[#7D6A52]">Filme in Planung.</p>}
+        </>
+      )}
       <LevelDialog era={era} level={sel?.level} unlocked={sel?.unlocked} onClose={() => setSel(null)} />
     </div>
   );

@@ -13,7 +13,7 @@ export const ARTICLE_NEBRA = {
     title: "Himmelsscheibe von Nebra: Alter, Fund & Bedeutung | Deutsche Eroberung",
     description:
       "Himmelsscheibe von Nebra erklärt: ca. 3600 Jahre, Mittelberg, Sonne/Mond, Plejaden, Raubgrabung 1999, Polizeiaktion 2002, UNESCO-Weltdokumentenerbe 2013 – für Schule und Quiz.",
-    image: "/articles/nebra/hero.svg",
+    image: "/articles/nebra/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T06:44:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_NEBRA = {
     },
     {
       type: "figure",
-      src: "/articles/nebra/hero.svg",
+      src: "/articles/nebra/hero.jpg",
       alt: "Illustration der Himmelsscheibe von Nebra vor einem bronzezeitlichen Nachthimmel",
       width: 1200,
       height: 675,
       caption: "Illustration: Himmelsscheibe – Bronzezeit trifft Himmelsbild.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -96,12 +96,12 @@ export const ARTICLE_NEBRA = {
     { type: "h2", id: "bild", text: "Was zeigt die Scheibe?" },
     {
       type: "figure",
-      src: "/articles/nebra/disc.svg",
+      src: "/articles/nebra/disc.jpg",
       alt: "Stilisierte Illustration der Himmelsscheibe mit Sonne, Mond und Sternen",
       width: 1200,
       height: 675,
       caption: "Illustration: Sonne/Vollmond, Sichel und Sterngruppe – stilisiert.",
-      credit: "Eigenes Spielmaterial · kein Originalfoto",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -126,12 +126,12 @@ export const ARTICLE_NEBRA = {
     { type: "h2", id: "fund", text: "Fundgeschichte: Raubgrabung und Polizeiaktion" },
     {
       type: "figure",
-      src: "/articles/nebra/mittelberg.svg",
+      src: "/articles/nebra/mittelberg.jpg",
       alt: "Illustration der Fundlandschaft Mittelberg bei Nebra",
       width: 1200,
       height: 675,
       caption: "Illustration: Mittelberg bei Nebra in Sachsen-Anhalt.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

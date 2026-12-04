@@ -13,7 +13,7 @@ export const ARTICLE_LIMES = {
     title: "Limes: 550 km, Saalburg & UNESCO | Deutsche Eroberung",
     description:
       "Obergermanisch-Raetischer Limes erklärt: ca. 550 km zwischen Rhein und Donau, Wachtürme, Kastelle (Saalburg), Limesfall um 260 n. Chr., UNESCO seit 2005 – für Schule und Quiz.",
-    image: "/articles/limes/hero.svg",
+    image: "/articles/limes/hero.jpg",
     published: "2026-12-03",
     updated: "2026-12-04T06:57:00+02:00",
   },
@@ -46,12 +46,12 @@ export const ARTICLE_LIMES = {
     },
     {
       type: "figure",
-      src: "/articles/limes/hero.svg",
+      src: "/articles/limes/hero.jpg",
       alt: "Illustration eines roemischen Limes mit Wachtturm und Palisade",
       width: 1200,
       height: 675,
       caption: "Illustration: Kontrolle statt undurchdringlicher Mauer – der Limes als Grenzsystem.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -121,12 +121,12 @@ export const ARTICLE_LIMES = {
     { type: "h2", id: "saalburg", text: "Die Saalburg im Taunus" },
     {
       type: "figure",
-      src: "/articles/limes/saalburg.svg",
+      src: "/articles/limes/saalburg.jpg",
       alt: "Illustration des rekonstruierten Kastells Saalburg",
       width: 1200,
       height: 675,
       caption: "Illustration: Saalburg – das bekannteste Limes-Kastell für Besucherinnen und Besucher.",
-      credit: "Eigenes Spielmaterial · stilisiert",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -160,12 +160,12 @@ export const ARTICLE_LIMES = {
     { type: "h2", id: "unesco", text: "UNESCO-Welterbe seit 2005" },
     {
       type: "figure",
-      src: "/articles/limes/unesco.svg",
+      src: "/articles/limes/unesco.jpg",
       alt: "Illustration zum UNESCO-Welterbe Limes seit 2005",
       width: 1200,
       height: 675,
       caption: "Illustration: 2005 – der Limes wird Welterbe.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
