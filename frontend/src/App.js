@@ -18,8 +18,8 @@ function App() {
             <ScrollToTop />
             <AppRoutes />
             <RankUpOverlay />
+            <MusicToggle />
           </BrowserRouter>
-          <MusicToggle />
           <Toaster position="top-center" richColors />
         </CartProvider>
       </StoreProvider>

@@ -1,21 +1,21 @@
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Alegreya+Sans:ital,wght@0,500;0,700;0,800;0,900;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:wght@600;700;800;900&family=Grenze+Gotisch:wght@700;800&family=Signika:wght@400;500;600;700&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 body {
     margin: 0;
-    font-family: 'Alegreya Sans', sans-serif;
+    font-family: 'Signika', sans-serif;
     background: radial-gradient(ellipse at top, #F0E5C9, #D9C69A) fixed;
     color: #2A1E14;
     -webkit-font-smoothing: antialiased;
 }
 
-.font-display { font-family: 'Cinzel', serif; letter-spacing: .01em; }
+.font-display { font-family: 'Grenze', serif; letter-spacing: .01em; }
 ::selection { background: #D4A648; color: #2A1E14; }
 
 .btn3d {
-    border-radius: 8px; font-family: 'Cinzel', serif; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
+    border-radius: 8px; font-family: 'Grenze', serif; font-weight: 800; letter-spacing: .08em; text-transform: uppercase;
     border: 2px solid rgba(30,20,10,.55);
     background-image: linear-gradient(180deg, rgba(255,255,255,.28), rgba(255,255,255,0) 45%, rgba(0,0,0,.18));
     box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 4px 0 var(--edge, #5A3E1E), 0 7px 12px -5px rgba(0,0,0,.45);
@@ -25,7 +25,7 @@ body {
 .btn3d:hover { filter: brightness(1.08); }
 .btn3d:active { transform: translateY(3px); box-shadow: inset 0 1px 0 rgba(255,255,255,.3), 0 1px 0 var(--edge, #5A3E1E); }
 .btn3d:disabled { filter: grayscale(.6); opacity: .6; transform: none; }
-.btn3d.plain { font-family: 'Alegreya Sans', sans-serif; text-transform: none; letter-spacing: normal; text-shadow: none; border-width: 2px; }
+.btn3d.plain { font-family: 'Signika', sans-serif; text-transform: none; letter-spacing: normal; text-shadow: none; border-width: 2px; }
 
 .card-game {
     background: linear-gradient(180deg, #F6ECD2, #EADBB5); border: 2px solid #7A5A30; border-radius: 10px;
@@ -48,6 +48,35 @@ body {
 .dots-bg { background: linear-gradient(rgba(246,236,210,.72), rgba(234,219,181,.82)), url('./assets/map.jpg') center/cover; }
 .map-bg { background: linear-gradient(rgba(240,229,201,.35), rgba(240,229,201,.35)), url('./assets/map.jpg') center/cover; border: 2px solid #7A5A30; border-radius: 10px; box-shadow: inset 0 0 40px rgba(90,62,30,.45), 0 10px 20px -8px rgba(42,30,20,.4); }
 .wood { background: linear-gradient(180deg, #3A2A1C, #24180F); }
+.chrome {
+    background:
+        radial-gradient(120% 160% at 50% -30%, rgba(74,116,206,.35), rgba(74,116,206,0) 60%),
+        linear-gradient(180deg, #1E3366 0%, #15264C 55%, #0F1B38 100%);
+    color: #EEF2FB;
+}
+.chrome-trim-b { border-bottom: 2px solid #D9B45E; box-shadow: 0 2px 0 #0A132A, 0 8px 18px -6px rgba(8,14,34,.55); }
+.chrome-trim-t { border-top: 2px solid #D9B45E; box-shadow: 0 -2px 0 #0A132A, 0 -8px 18px -6px rgba(8,14,34,.45); }
+.chrome-trim-r { border-right: 2px solid #D9B45E; box-shadow: 2px 0 0 #0A132A, 6px 0 22px rgba(8,14,34,.45); }
+.chrome-btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .375rem;
+    border-radius: 8px; border: 1.5px solid rgba(217,180,94,.55); color: #F3E3B5;
+    background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.02));
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.12), 0 2px 0 #0A132A;
+    transition: background .15s ease, border-color .15s ease;
+}
+.chrome-btn:hover { background: rgba(255,255,255,.14); border-color: #E8C46A; }
+.chrome-active {
+    color: #1A2547;
+    background: linear-gradient(180deg, #FBE39A 0%, #E8C46A 48%, #C9973F 100%);
+    border-color: #FFF1C4;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 3px 0 #7A5520, 0 6px 14px -4px rgba(232,196,106,.55);
+}
+.icon-glint { filter: drop-shadow(0 1px 0 rgba(0,0,0,.45)); }
+/* Mirrored tiles: each image repeats seamlessly top to bottom. */
+.scene-lqip { background: var(--lqip-phone) center / cover no-repeat; }
+@media (min-width: 1024px) and (min-aspect-ratio: 1/1) {
+  .scene-lqip { background-image: var(--lqip-desktop); }
+}
 
 @layer base {
     :root {

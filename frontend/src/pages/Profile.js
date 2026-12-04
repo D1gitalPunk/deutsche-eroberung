@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
-import { useNavigate } from "react-router-dom";
-import { Award, Lock, Star, Trophy, Flame, Zap, ShieldCheck, Layers, LogOut, Pencil } from "lucide-react";
+import { useNavigate, useSearchParams } from "react-router-dom";
+import { Award, Flag, Lock, MapPin, Star, Swords, Trophy, Flame, Zap, ShieldCheck, Layers, LogOut, Pencil } from "lucide-react";
 import { toast } from "sonner";
 import { useStore } from "@/lib/store";
 import { useAuth } from "@/lib/auth";
@@ -9,6 +9,9 @@ import { RankBar } from "@/components/Rank";
 import { HistoryCard } from "@/components/Collectibles";
 import { HomeRegionMap } from "@/components/HomeRegionMap";
 import { Input } from "@/components/ui/input";
+import { GamePanel } from "@/components/GamePanel";
+import { useScene } from "@/components/SceneBackdrop";
+import { PROFIL_ART } from "@/assets/scenes";
 
 const Tile = ({ Icon, label, value, color, id }) => (
   <div className="card-game p-4 flex items-center gap-3">
@@ -37,16 +40,21 @@ const BannerFlag = ({ color, className = "w-5 h-7" }) => (
   </svg>
 );
 
+const linkButtonClass =
+  "shrink-0 min-h-11 px-2 font-display font-extrabold text-[13px] text-[#8A2F2F] hover:underline";
+
 const rowChangeClass =
   "shrink-0 min-h-11 px-1 font-display font-extrabold text-[13px] text-[#8A2F2F] hover:underline";
 
 export default function Profile() {
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const { user, signOut } = useAuth();
   const { player, stats, eras, setName, setBanner, resetPlayer } = useStore();
+  useScene(PROFIL_ART, "profile-backdrop");
   const [name, setLocal] = useState(player.name);
   const [editingName, setEditingName] = useState(false);
-  const [panel, setPanel] = useState(null); // "heimat" | "banner" | null
+  const [panel, setPanel] = useState(() => (searchParams.get("panel") === "heimat" ? "heimat" : null)); // "heimat" | "banner" | null
   const [showAllCards, setShowAllCards] = useState(false);
   const d = player.duels;
   const bannerName = BANNERS.find(([c]) => c === player.banner)?.[1] || "Karmesin";
@@ -54,6 +62,15 @@ export default function Profile() {
   useEffect(() => {
     setLocal(player.name);
   }, [player.name]);
+
+  useEffect(() => {
+    if (searchParams.get("panel") !== "heimat") return;
+    setPanel("heimat");
+    const id = window.setTimeout(() => {
+      document.querySelector('[data-testid="profile-heimat-panel"]')?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 80);
+    return () => window.clearTimeout(id);
+  }, [searchParams]);
 
   const onSignOut = () => {
     signOut();
@@ -99,15 +116,15 @@ export default function Profile() {
   );
 
   return (
-    <div className="max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-48 lg:pb-8">
-      <div className="flex flex-col gap-8 lg:grid lg:grid-cols-[minmax(0,430px)_1fr] lg:gap-x-8 lg:gap-y-10 lg:items-start">
+    <div className="mx-auto max-w-5xl px-4 pb-8 pt-3 sm:px-6 md:pt-8" data-testid="profile-screen">
+      <div className="flex flex-col gap-3 md:gap-6 lg:grid lg:grid-cols-[minmax(0,430px)_1fr] lg:items-start lg:gap-6">
         {/* Identity + collapsible panels — left on desktop */}
-        <div className="order-1 lg:col-start-1 lg:row-start-1 space-y-6">
+        <div className="order-1 space-y-3 md:space-y-6 lg:col-start-1 lg:row-start-1">
           <section className="card-game p-4 lg:p-6 dots-bg">
             <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#B8692A]">Spielerprofil</p>
 
             <div className="mt-1 flex items-start gap-3">
-              <h1 className="font-display font-extrabold text-4xl flex-1 min-w-0" data-testid="profile-name">
+              <h1 className="min-w-0 flex-1 font-display text-3xl font-extrabold leading-tight [overflow-wrap:anywhere] sm:text-4xl" data-testid="profile-name">
                 {player.name}
               </h1>
               <button
@@ -195,38 +212,26 @@ export default function Profile() {
           </section>
 
           {panel === "heimat" && (
-            <section data-testid="profile-heimat-panel">
-              <div className="flex items-start justify-between gap-3 mb-1">
-                <h2 className="font-display font-extrabold text-2xl">Deine Heimat</h2>
-                <button
-                  type="button"
-                  data-testid="profile-heimat-close"
-                  onClick={() => setPanel(null)}
-                  className="min-h-11 px-2 font-display font-extrabold text-[13px] text-[#8A2F2F] hover:underline shrink-0"
-                >
-                  Schließen
-                </button>
-              </div>
+            <GamePanel
+              title="Deine Heimat"
+              Icon={MapPin}
+              testId="profile-heimat-panel"
+              action={<button type="button" data-testid="profile-heimat-close" onClick={() => setPanel(null)} className={linkButtonClass}>Schließen</button>}
+            >
               <p className="text-sm font-semibold text-[#7D6A52] mb-4">
                 Dieselbe Reichskarte wie im Feldzug – hier setzt du deinen Heimat-Marker. Er steht danach auch zwischen deinen Eroberungen und in der Rangliste.
               </p>
               <HomeRegionMap />
-            </section>
+            </GamePanel>
           )}
 
           {panel === "banner" && (
-            <section data-testid="profile-banner-panel">
-              <div className="flex items-start justify-between gap-3 mb-1">
-                <h2 className="font-display font-extrabold text-2xl">Dein Banner</h2>
-                <button
-                  type="button"
-                  data-testid="profile-banner-close"
-                  onClick={() => setPanel(null)}
-                  className="min-h-11 px-2 font-display font-extrabold text-[13px] text-[#8A2F2F] hover:underline shrink-0"
-                >
-                  Schließen
-                </button>
-              </div>
+            <GamePanel
+              title="Dein Banner"
+              Icon={Flag}
+              testId="profile-banner-panel"
+              action={<button type="button" data-testid="profile-banner-close" onClick={() => setPanel(null)} className={linkButtonClass}>Schließen</button>}
+            >
               <p className="text-sm font-semibold text-[#7D6A52] mb-4">
                 Eroberte Territorien auf der Reichskarte tragen diese Farbe.
               </p>
@@ -247,7 +252,7 @@ export default function Profile() {
                   </button>
                 ))}
               </div>
-            </section>
+            </GamePanel>
           )}
 
           {/* Desktop: directly under identity card / open panels */}
@@ -257,8 +262,8 @@ export default function Profile() {
         </div>
 
         {/* Stats + cards — right on desktop */}
-        <div className="order-2 lg:col-start-2 lg:row-start-1 space-y-10">
-          <div className="grid grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="order-2 space-y-3 md:space-y-6 lg:col-start-2 lg:row-start-1">
+          <div className="grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-3">
             <Tile Icon={Zap} label="Erfahrung (XP)" value={stats.xp} color="#D4A648" id="profile-xp" />
             <Tile Icon={Flame} label={`Serie · Rekord ${stats.bestStreak}`} value={stats.streak} color="#B8692A" id="profile-streak" />
             <Tile Icon={Star} label="Sterne" value={stats.stars} color="#9C7424" id="profile-stars" />
@@ -267,18 +272,7 @@ export default function Profile() {
             <Tile Icon={Layers} label="Geschichtskarten" value={`${player.cards.length}/${CARDS.length}`} color="#2F5D8A" id="profile-cards" />
           </div>
 
-          <section>
-            <div className="flex items-center justify-between gap-3 mb-4">
-              <h2 className="font-display font-extrabold text-2xl">Kartensammlung</h2>
-              <button
-                type="button"
-                data-testid="profile-cards-toggle"
-                onClick={() => setShowAllCards((v) => !v)}
-                className="min-h-11 px-2 font-display font-extrabold text-[13px] text-[#8A2F2F] hover:underline shrink-0"
-              >
-                {showAllCards ? "Weniger anzeigen" : "Alle anzeigen"}
-              </button>
-            </div>
+          <GamePanel title="Kartensammlung" Icon={Layers} testId="profile-cards-panel">
 
             {showAllCards ? (
               <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-4" data-testid="card-collection">
@@ -298,14 +292,18 @@ export default function Profile() {
                 ))}
               </div>
             )}
-            <p className="text-xs font-bold text-[#7D6A52] mt-3">Karten findest du in Schatztruhen.</p>
-          </section>
+            <div className="mt-2 flex items-center justify-between gap-3">
+              <p className="text-xs font-bold text-[#7D6A52]">Karten findest du in Schatztruhen.</p>
+              <button type="button" data-testid="profile-cards-toggle" onClick={() => setShowAllCards((v) => !v)} className={linkButtonClass}>
+                {showAllCards ? "Weniger anzeigen" : "Alle anzeigen"}
+              </button>
+            </div>
+          </GamePanel>
         </div>
 
         {/* Phone: duels before badges. Desktop: badges then duels. */}
-        <section className="order-3 lg:col-start-2 lg:row-start-3">
-          <h2 className="font-display font-extrabold text-2xl mb-4">Duell-Bilanz</h2>
-          <div className="card-game p-5" data-testid="profile-duel-record">
+        <GamePanel title="Duell-Bilanz" Icon={Swords} testId="profile-duel-panel" className="order-3 lg:col-start-2 lg:row-start-3">
+          <div data-testid="profile-duel-record">
             <p className="font-extrabold">
               <span className="text-[#4F7A3A]">
                 {d.won} {d.won === 1 ? "Sieg" : "Siege"}
@@ -330,11 +328,10 @@ export default function Profile() {
               )}
             </div>
           </div>
-        </section>
+        </GamePanel>
 
-        <section id="abzeichen" className="order-4 lg:col-start-2 lg:row-start-2">
-          <h2 className="font-display font-extrabold text-2xl mb-4">Abzeichen</h2>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+        <GamePanel title="Abzeichen" Icon={Award} id="abzeichen" testId="profile-badges-panel" className="order-4 lg:col-start-2 lg:row-start-2">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-3 lg:grid-cols-5">
             {BADGES.map((b) => {
               const has = stats.badges.includes(b.id);
               return (
@@ -342,7 +339,7 @@ export default function Profile() {
                   key={b.id}
                   data-testid={`badge-${b.id}`}
                   data-unlocked={has}
-                  className={`card-game min-w-0 p-3 sm:p-4 text-center overflow-hidden ${has ? "" : "opacity-50"}`}
+                  className={`min-w-0 overflow-hidden rounded-lg border-2 p-3 text-center ${has ? "border-[#C9A45C] bg-[#F6ECD2]" : "border-[#D9C7A0] bg-[#F6ECD2]/60 opacity-60"}`}
                 >
                   <span
                     className={`w-12 h-12 sm:w-14 sm:h-14 mx-auto rounded-full flex items-center justify-center ${
@@ -361,9 +358,9 @@ export default function Profile() {
               );
             })}
           </div>
-        </section>
+        </GamePanel>
 
-        {/* Phone only — after badges; pb-48 clears floating music/feedback */}
+        {/* Phone only — after badges */}
         <section className="order-5 space-y-3 lg:hidden" data-testid="profile-account-actions-mobile">
           {accountButtons("-mobile")}
         </section>

@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { Heart, Timer, Flame, X } from "lucide-react";
 import { useStore } from "@/lib/store";
 import { SEASON_STYLE, levelsFor, passed, starsFor } from "@/lib/game";
+import { GuideSeason } from "@/lib/guide";
 import { Guide } from "@/components/Guide";
 import { GameQuiz } from "@/components/GameQuiz";
 import { GameResult } from "@/components/GameResult";
@@ -96,5 +97,11 @@ const Quest = ({ eraId, questId }) => {
 
 export default function QuestPage() {
   const { eraId, questId } = useParams();
-  return <Quest key={questId} eraId={eraId} questId={questId} />;
+  const { eras } = useStore();
+  const seasonNum = eras.find((e) => e.id === eraId)?.num;
+  return (
+    <GuideSeason num={seasonNum}>
+      <Quest key={questId} eraId={eraId} questId={questId} />
+    </GuideSeason>
+  );
 };

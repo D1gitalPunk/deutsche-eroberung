@@ -26,10 +26,16 @@ export const RankEmblem = ({ index, size = 56 }) => {
   );
 };
 
-export const RankBar = ({ xp, compact }) => {
+export function rankProgress(xp) {
   const i = rankIndex(xp);
+  const current = RANKS[i];
   const next = RANKS[i + 1];
-  const pct = next ? ((xp - RANKS[i].xp) / (next.xp - RANKS[i].xp)) * 100 : 100;
+  const pct = next ? ((xp - current.xp) / (next.xp - current.xp)) * 100 : 100;
+  return { index: i, current, next, pct };
+}
+
+export const RankBar = ({ xp, compact }) => {
+  const { index: i, next, pct } = rankProgress(xp);
   return (
     <div className="flex items-center gap-4 w-full" data-testid="rank-bar">
       <RankEmblem index={i} size={compact ? 38 : 54} />

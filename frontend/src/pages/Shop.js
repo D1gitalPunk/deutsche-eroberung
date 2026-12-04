@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { Crown, ArrowLeft, Loader2 } from "lucide-react";
+import { ArrowLeft, Loader2 } from "lucide-react";
+import { SiteLogo } from "@/components/site/brand";
 import { ProductCard } from "@/components/shop/ProductCard";
 import { CartButton, CartDrawer } from "@/components/shop/CartDrawer";
 import { SHOP_CATEGORIES } from "@/data/shop-catalog";
@@ -8,18 +9,11 @@ import { fetchShopProducts } from "@/lib/shop-api";
 
 function ShopHeader({ basePath, embedded }) {
   return (
-    <header className={`sticky top-0 z-20 border-b-[3px] border-[#8A6A3C] ${embedded ? "wood" : "bg-[#1A110A]/92 backdrop-blur"}`}>
+    <header className={`chrome chrome-trim-b sticky top-0 z-20 ${embedded ? "" : "backdrop-blur"}`}>
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4 sm:px-6">
         <div className="flex items-center gap-3">
           {!embedded && (
-            <Link to="/" className="flex items-center gap-3 text-[#F0DCA0]">
-              <span className="flex h-10 w-10 items-center justify-center rounded-md border-2 border-[#E8C46A] bg-[#8A2F2F]">
-                <Crown className="h-5 w-5 text-[#E8C46A]" strokeWidth={2.5} />
-              </span>
-              <span className="hidden font-display text-sm font-extrabold leading-tight tracking-wide sm:block">
-                DEUTSCHE<br /><span className="text-xs tracking-[0.25em] text-[#D9C7A0]">SHOP</span>
-              </span>
-            </Link>
+            <SiteLogo testId="shop-logo" sub="Shop" />
           )}
           {embedded && (
             <div>

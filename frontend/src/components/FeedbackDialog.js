@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { MessageSquare } from "lucide-react";
+import { GiQuillInk } from "react-icons/gi";
 import { toast } from "sonner";
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import { Textarea } from "@/components/ui/textarea";
@@ -11,9 +11,15 @@ export const FeedbackDialog = () => {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>
-        <button data-testid="feedback-open-button" aria-label="Feedback / Vorschlag"
-          className="fixed bottom-24 lg:bottom-6 right-4 z-40 flex items-center gap-2 rounded-lg bg-[#9E2F2A] text-white text-sm font-extrabold p-3 sm:px-4 shadow-[0_4px_0_#6E1F1B] active:translate-y-1 active:shadow-none transition-transform">
-          <MessageSquare className="w-5 h-5" /><span className="hidden sm:inline">Feedback</span>
+        <button
+          type="button"
+          data-testid="feedback-open-button"
+          aria-label="Feedback / Vorschlag"
+          title="Feedback / Vorschlag"
+          className="chrome-btn h-8 w-8 min-h-8 min-w-8 text-xs font-bold sm:h-9 sm:w-auto sm:min-h-9 sm:px-2.5"
+        >
+          <GiQuillInk className="h-[18px] w-[18px]" />
+          <span className="hidden sm:inline">Feedback</span>
         </button>
       </DialogTrigger>
       <DialogContent className="rounded-xl border-2 border-[#B89B6A]" data-testid="feedback-dialog">

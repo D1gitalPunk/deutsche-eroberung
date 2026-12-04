@@ -30,8 +30,9 @@ module.exports = {
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
-        display: ["Cinzel", "serif"],
-        sans: ["'Alegreya Sans'", "sans-serif"],
+        display: ["Grenze", "serif"],
+        gothic: ["'Grenze Gotisch'", "serif"],
+        sans: ["Signika", "sans-serif"],
       },
       keyframes: {
         "accordion-down": { from: { height: "0" }, to: { height: "var(--radix-accordion-content-height)" } },

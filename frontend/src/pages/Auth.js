@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { Link, Navigate, useNavigate, useSearchParams } from "react-router-dom";
-import { Crown, Loader2 } from "lucide-react";
+import { Loader2 } from "lucide-react";
+import { SiteLogo } from "@/components/site/brand";
 import { toast } from "sonner";
 import { useAuth } from "@/lib/auth";
 
@@ -43,17 +44,10 @@ export default function Auth({ mode = "signup" }) {
 
   return (
     <div className="min-h-screen bg-[#F0E5C9] text-[#2A1E14]">
-      <header className="wood border-b-[3px] border-[#8A6A3C]">
+      <header className="chrome chrome-trim-b">
         <div className="mx-auto flex h-16 max-w-lg items-center justify-between px-4">
-          <Link to="/" className="flex items-center gap-3 text-[#F0DCA0]">
-            <span className="flex h-10 w-10 items-center justify-center rounded-md border-2 border-[#E8C46A] bg-[#8A2F2F]">
-              <Crown className="h-5 w-5 text-[#E8C46A]" strokeWidth={2.5} />
-            </span>
-            <span className="font-display text-sm font-extrabold leading-tight tracking-wide">
-              DEUTSCHE<br /><span className="text-xs tracking-[0.25em] text-[#D9C7A0]">EROBERUNG</span>
-            </span>
-          </Link>
-          <Link to="/" className="text-sm font-bold text-[#D9C7A0] hover:text-[#F0DCA0]">Startseite</Link>
+          <SiteLogo testId="auth-logo" />
+          <Link to="/" className="text-sm font-semibold text-[#C9D3EA] hover:text-[#F7DA8A]">Startseite</Link>
         </div>
       </header>
 
@@ -71,7 +65,7 @@ export default function Auth({ mode = "signup" }) {
             {isSignup && (
               <label className="block">
                 <span className="mb-1 block text-xs font-extrabold uppercase tracking-widest text-[#8F7C62]">Anzeigename</span>
-                <input className={fieldClass} value={displayName} onChange={(e) => setDisplayName(e.target.value)} placeholder="Chronistin" autoComplete="nickname" />
+                <input className={fieldClass} value={displayName} onChange={(e) => setDisplayName(e.target.value)} placeholder="Geschichtsfan" autoComplete="nickname" />
               </label>
             )}
             <label className="block">

@@ -36,7 +36,7 @@ export function HomeMarker({ region, banner }) {
       <path d="M-5 1 L0 -5 L5 1 V6 H1.8 V2.2 H-1.8 V6 H-5 Z" fill={banner || "#8A2F2F"} />
       <g transform="translate(0 -32)">
         <rect x={-plaqueW / 2} y="-13" width={plaqueW} height="22" rx="6" fill="#2A1E14" fillOpacity="0.88" stroke="#E8C46A" strokeWidth="1.5" />
-        <text y="3" textAnchor="middle" fontFamily="Cinzel" fontWeight="800" fontSize="12.5" fill="#F0DCA0">{label}</text>
+        <text y="3" textAnchor="middle" fontFamily="Grenze" fontWeight="800" fontSize="12.5" fill="#F0DCA0">{label}</text>
       </g>
     </g>
   );

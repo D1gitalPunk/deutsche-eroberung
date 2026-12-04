@@ -1,56 +1,63 @@
 import { useEffect } from "react";
 import { NavLink, Link, Outlet, useLocation } from "react-router-dom";
-import { Map, Target, Swords, Trophy, User, Settings, Flame, Volume2, VolumeX, Zap, Crown, Home, ShoppingBag } from "lucide-react";
+import { GiTreasureMap, GiScrollUnfurled, GiCrossedSwords, GiTrophyCup, GiVisoredHelm, GiScrollQuill, GiFlame, GiSpeaker, GiSpeakerOff, GiPowerLightning, GiCastle, GiSwapBag, GiChest } from "react-icons/gi";
 import { useStore } from "@/lib/store";
 import { useAuth } from "@/lib/auth";
 import { SHOP_ENABLED } from "@/lib/features";
+import { useWarmGameArt } from "@/lib/preload";
+import { SceneHost } from "@/components/SceneBackdrop";
 import { FeedbackDialog } from "@/components/FeedbackDialog";
+import { SiteLogo } from "@/components/site/brand";
 import { CartButton, CartDrawer } from "@/components/shop/CartDrawer";
 
+/* Phone tabs stay five; Shop is desktop-sidebar only if enabled later. */
 const NAV = [
-  { to: "/spiel", label: "Feldzug", Icon: Map, id: "lernen" },
-  { to: "/spiel/missionen", label: "Missionen", Icon: Target, id: "missionen" },
-  { to: "/spiel/duell", label: "Duell", Icon: Swords, id: "duell" },
-  ...(SHOP_ENABLED ? [{ to: "/spiel/shop", label: "Shop", Icon: ShoppingBag, id: "shop" }] : []),
-  { to: "/spiel/profil", label: "Profil", Icon: User, id: "profil" },
+  { to: "/spiel", label: "Feldzug", Icon: GiTreasureMap, id: "lernen" },
+  { to: "/spiel/missionen", label: "Missionen", Icon: GiScrollUnfurled, id: "missionen" },
+  { to: "/spiel/duell", label: "Duell", Icon: GiCrossedSwords, id: "duell" },
+  { to: "/spiel/rangliste", label: "Rangliste", Icon: GiTrophyCup, id: "rangliste" },
+  { to: "/spiel/profil", label: "Profil", Icon: GiVisoredHelm, id: "profil" },
 ];
 
 const SIDE_NAV = [
-  { to: "/spiel", label: "Feldzug", Icon: Map, id: "lernen" },
-  { to: "/spiel/missionen", label: "Missionen", Icon: Target, id: "missionen" },
-  { to: "/spiel/duell", label: "Duell", Icon: Swords, id: "duell" },
-  { to: "/spiel/rangliste", label: "Rangliste", Icon: Trophy, id: "rangliste" },
-  ...(SHOP_ENABLED ? [{ to: "/spiel/shop", label: "Shop", Icon: ShoppingBag, id: "shop" }] : []),
-  { to: "/spiel/profil", label: "Profil", Icon: User, id: "profil" },
+  ...NAV.slice(0, 4),
+  ...(SHOP_ENABLED ? [{ to: "/spiel/shop", label: "Shop", Icon: GiSwapBag, id: "shop" }] : []),
+  NAV[4],
 ];
+
+const STAT_CHIP = "flex items-center gap-1 rounded-full border border-white/10 bg-[#0A132A]/45 py-0.5 pl-1.5 pr-2.5 font-display text-lg font-extrabold leading-none tabular-nums shadow-[inset_0_1px_2px_rgba(0,0,0,.4)]";
 
 const Stats = () => {
   const { stats, muted, toggleMute, player } = useStore();
   return (
-    <div className="flex items-center gap-2 sm:gap-4">
-      <span data-testid="header-streak" title="Serie" className={`flex items-center gap-1 font-extrabold ${stats.streak ? "text-[#F0A860]" : "text-[#8F7C62]"}`}><Flame className={`w-5 h-5 ${stats.streak ? "fill-[#E8C46A]" : ""}`} />{stats.streak}</span>
-      <span data-testid="header-xp" title="Erfahrung" className="flex items-center gap-1 font-extrabold text-[#E8C46A]"><Zap className="w-5 h-5 fill-[#E8C46A]" />{stats.xp}</span>
-      {player.chests.length > 0 && <Link to="/spiel/missionen" data-testid="header-chests" className="text-xs font-extrabold bg-[#8A2F2F] border border-[#E8C46A] text-[#F6ECD2] rounded px-2 py-0.5">{player.chests.length} Truhe{player.chests.length > 1 ? "n" : ""}</Link>}
+    <div className="flex items-center gap-1.5 sm:gap-3">
+      <span data-testid="header-streak" title="Serie" className={`${STAT_CHIP} ${stats.streak ? "text-[#FFB25A]" : "text-[#7F8DB0]"}`}><GiFlame className="icon-glint h-[22px] w-[22px]" />{stats.streak}</span>
+      <span data-testid="header-xp" title="Erfahrung" className={`${STAT_CHIP} text-[#F2D27A]`}><GiPowerLightning className="icon-glint h-[22px] w-[22px]" />{stats.xp}</span>
+      {player.chests.length > 0 && <Link to="/spiel/missionen" data-testid="header-chests" title={`${player.chests.length} Truhe${player.chests.length > 1 ? "n" : ""}`} className="flex items-center gap-1 rounded-full border border-[#F2D27A] bg-gradient-to-b from-[#C2453A] to-[#8A2420] py-0.5 pl-1.5 pr-2 text-sm font-bold text-[#FFF4D6] shadow-[0_2px_0_#4A120F]"><GiChest className="icon-glint h-[18px] w-[18px]" />{player.chests.length}<span className="hidden sm:inline">&nbsp;Truhe{player.chests.length > 1 ? "n" : ""}</span></Link>}
       {SHOP_ENABLED ? <CartButton /> : null}
-      <button data-testid="mute-toggle" onClick={toggleMute} className="flex items-center gap-1.5 h-9 px-2.5 rounded-md border-2 border-[#8A6A3C] text-[#D9C7A0] hover:bg-[#4A3524] text-xs font-extrabold" aria-label={muted ? "Musik einschalten" : "Musik ausschalten"} title={muted ? "Musik an" : "Musik aus"}>
-        {muted ? <VolumeX className="w-4 h-4" /> : <Volume2 className="w-4 h-4" />}
+      <button
+        type="button"
+        data-testid="mute-toggle"
+        onClick={toggleMute}
+        className="chrome-btn h-8 w-8 min-h-8 min-w-8 text-xs font-bold sm:h-9 sm:w-auto sm:min-h-9 sm:px-2.5"
+        aria-label={muted ? "Musik einschalten" : "Musik ausschalten"}
+        title={muted ? "Musik an" : "Musik aus"}
+      >
+        {muted ? <GiSpeakerOff className="h-[18px] w-[18px]" /> : <GiSpeaker className="h-[18px] w-[18px]" />}
         <span className="hidden sm:inline">{muted ? "Stumm" : "Musik"}</span>
       </button>
+      <FeedbackDialog />
     </div>
   );
 };
 
-const Logo = () => (
-  <Link to="/spiel" data-testid="nav-logo-link" className="flex items-center gap-3">
-    <span className="w-10 h-10 rounded-md bg-[#8A2F2F] border-2 border-[#E8C46A] flex items-center justify-center shadow-[0_3px_0_#1A110A]"><Crown className="w-5 h-5 text-[#E8C46A]" strokeWidth={2.5} /></span>
-    <span className="font-display font-extrabold text-[15px] leading-tight text-[#F0DCA0] tracking-wide">DEUTSCHE<br /><span className="text-[#D9C7A0] text-xs tracking-[0.3em]">EROBERUNG</span></span>
-  </Link>
-);
+const Logo = ({ size }) => <SiteLogo to="/spiel" testId="nav-logo-link" size={size} />;
 
 export default function Layout() {
   const { pathname } = useLocation();
   const { user, isAdmin } = useAuth();
   const { player, setName } = useStore();
+  useWarmGameArt();
 
   useEffect(() => {
     if (!user?.displayName) return;
@@ -58,41 +65,52 @@ export default function Layout() {
   }, [user?.displayName, player.name, setName]);
 
   return (
-    <div className="min-h-screen">
-      <aside className="wood hidden lg:flex fixed inset-y-0 left-0 w-64 flex-col border-r-[3px] border-[#8A6A3C] px-5 py-6 z-40 shadow-[4px_0_20px_rgba(0,0,0,.35)]">
-        <Logo />
-        <div className="h-px bg-gradient-to-r from-transparent via-[#C9A45C] to-transparent mt-6" />
-        <nav className="mt-6 space-y-2 flex-1">
+    <SceneHost>
+    <div className="isolate min-h-screen">
+      <aside className="chrome chrome-trim-r hidden lg:flex fixed inset-y-0 left-0 w-64 flex-col px-4 py-6 z-40">
+        <div className="px-1"><Logo size="lg" /></div>
+        <div className="h-px bg-gradient-to-r from-transparent via-[#D9B45E] to-transparent mt-6" />
+        <nav className="mt-5 space-y-1.5 flex-1">
           {SIDE_NAV.map(({ to, label, Icon, id }) => (
             <NavLink key={to} to={to} end={to === "/spiel"} data-testid={`nav-${id}-link`}
-              className={({ isActive }) => `flex items-center gap-4 px-4 py-3 rounded-md font-display font-bold tracking-wider text-sm border-2 transition-colors ${isActive ? "bg-[#4A3524] border-[#C9A45C] text-[#F0DCA0] shadow-[inset_0_0_12px_rgba(0,0,0,.4)]" : "border-transparent text-[#CDB98F] hover:bg-[#3A2A1C] hover:text-[#F0DCA0]"}`}>
-              <Icon className="w-5 h-5" />{label}
+              className={({ isActive }) => `group flex items-center gap-3.5 rounded-xl border-2 px-3 py-2.5 font-display text-[19px] font-bold uppercase tracking-[0.06em] transition-colors ${isActive ? "chrome-active" : "border-transparent text-[#C9D3EA] hover:bg-white/[.07] hover:text-[#F3E3B5]"}`}>
+              {({ isActive }) => (
+                <>
+                  <span className={`grid h-9 w-9 shrink-0 place-items-center rounded-lg ${isActive ? "bg-[#1A2547]/10" : "bg-[#0A132A]/40 text-[#E8C46A] group-hover:text-[#F7DA8A]"}`}><Icon className="icon-glint h-6 w-6" /></span>
+                  {label}
+                </>
+              )}
             </NavLink>
           ))}
         </nav>
         {isAdmin && (
-          <NavLink to="/spiel/redaktion" data-testid="nav-admin-link" className="flex items-center gap-3 px-4 py-2 rounded-md text-sm font-bold text-[#A8926A] hover:text-[#F0DCA0]"><Settings className="w-4 h-4" />Redaktion</NavLink>
+          <NavLink to="/spiel/redaktion" data-testid="nav-admin-link" className="flex items-center gap-3 rounded-md px-4 py-2 text-sm font-semibold text-[#9DAED6] hover:text-[#F3E3B5]"><GiScrollQuill className="h-[18px] w-[18px]" />Redaktion</NavLink>
         )}
-        <Link to="/" data-testid="nav-home-link" className="flex items-center gap-3 px-4 py-2 rounded-md text-sm font-bold text-[#A8926A] hover:text-[#F0DCA0]"><Home className="w-4 h-4" />Startseite</Link>
+        <Link to="/" data-testid="nav-home-link" className="flex items-center gap-3 rounded-md px-4 py-2 text-sm font-semibold text-[#9DAED6] hover:text-[#F3E3B5]"><GiCastle className="h-[18px] w-[18px]" />Startseite</Link>
       </aside>
-      <header className="wood sticky top-0 z-30 border-b-[3px] border-[#8A6A3C] lg:ml-64 shadow-[0_4px_14px_rgba(0,0,0,.3)]">
+      <header className="chrome chrome-trim-b sticky top-0 z-30 lg:ml-64">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
           <div className="lg:hidden"><Logo /></div>
-          <p className="hidden lg:block text-sm font-bold italic text-[#A8926A]">Prototyp · Fortschritt wird lokal gespeichert</p>
+          <p className="hidden lg:block text-sm font-medium italic text-[#9DAED6]">Prototyp · Fortschritt wird lokal gespeichert</p>
           <Stats />
         </div>
       </header>
-      <main key={pathname} className="lg:ml-64 pb-28 lg:pb-16 pop-in overflow-x-hidden"><Outlet /></main>
-      <nav className={`wood lg:hidden fixed bottom-0 inset-x-0 z-40 border-t-[3px] border-[#8A6A3C] grid pb-[env(safe-area-inset-bottom)] ${SHOP_ENABLED ? "grid-cols-5" : "grid-cols-4"}`}>
+      <main key={pathname} className="lg:ml-64 pb-28 lg:pb-16 pop-in overflow-x-clip"><Outlet /></main>
+      <nav className="chrome chrome-trim-t lg:hidden fixed bottom-0 inset-x-0 z-40 grid grid-cols-5 px-1 pb-[env(safe-area-inset-bottom)]" data-testid="phone-tab-bar">
         {NAV.map(({ to, label, Icon, id }) => (
           <NavLink key={to} to={to} end={to === "/spiel"} data-testid={`tab-${id}`}
-            className={({ isActive }) => `flex flex-col items-center gap-0.5 py-2.5 text-[10px] font-extrabold uppercase tracking-wide ${isActive ? "text-[#F0DCA0]" : "text-[#9C8763]"}`}>
-            <Icon className="w-6 h-6" />{label}
+            className={({ isActive }) => `flex flex-col items-center justify-center gap-1 min-h-11 pb-2 pt-1.5 font-display text-[13px] font-bold uppercase leading-none tracking-[0.04em] ${isActive ? "text-[#F7DA8A]" : "text-[#8FA0C8]"}`}>
+            {({ isActive }) => (
+              <>
+                <span className={`grid h-8 w-12 place-items-center rounded-lg border-2 transition-transform ${isActive ? "chrome-active -translate-y-0.5" : "border-transparent"}`}><Icon className="icon-glint h-6 w-6" /></span>
+                {label}
+              </>
+            )}
           </NavLink>
         ))}
       </nav>
       {SHOP_ENABLED ? <CartDrawer checkoutPath="/spiel/shop/checkout" /> : null}
-      <FeedbackDialog />
     </div>
+    </SceneHost>
   );
 }

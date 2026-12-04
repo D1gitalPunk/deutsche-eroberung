@@ -1,248 +1,352 @@
 import { Link } from "react-router-dom";
-import { Play, Heart, Flame, BookOpen, Swords, Trophy, ChevronRight, ScrollText, Shield, ShoppingBag } from "lucide-react";
+import {
+  GiPlayButton, GiHearts, GiOpenBook, GiOpenTreasureChest, GiKnightBanner, GiTreasureMap, GiStarsStack,
+  GiCheckMark, GiPadlock, GiFlame, GiCrossedSwords, GiCardPickup, GiSwapBag, GiScrollUnfurled,
+  GiHelp, GiPlainArrow,
+} from "react-icons/gi";
 import heroImg from "@/assets/landing-hero.jpg";
 import mapImg from "@/assets/map.jpg";
 import { ERAS } from "@/data/eras";
 import { SEASON_STYLE, RANKS, levelsFor } from "@/lib/game";
+import { seasonArt } from "@/assets/seasons";
 import { RankEmblem } from "@/components/Rank";
+import { GUIDE_IMG_CLASS } from "@/components/Guide";
+import { guideSrc } from "@/lib/guide";
 import { SHOP_CATALOG, formatMoney } from "@/data/shop-catalog";
 import { SHOP_ENABLED } from "@/lib/features";
 import { SiteFooter, SiteLogo } from "@/components/site/brand";
+import { LandingDemoQuiz } from "@/components/site/landing-demo-quiz";
+
+export default function Landing() {
+  return (
+    <div className="min-h-screen bg-[#F0E5C9] text-[#2A1E14]">
+      <LandingHeader />
+      <Hero />
+      <LootStrip />
+      <HowItPlays />
+      <SeasonSelect />
+      <Reichskarte />
+      {SHOP_ENABLED ? <ShopTeaser /> : null}
+      <RankRoad />
+      <Faq />
+      <SiteFooter />
+    </div>
+  );
+}
+
+function LandingHeader() {
+  return (
+    <header className="chrome chrome-trim-b sticky top-0 z-30">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+        <SiteLogo testId="landing-logo" />
+        <nav className="hidden items-center gap-6 font-display text-[17px] font-bold uppercase tracking-[0.06em] text-[#C9D3EA] md:flex">
+          {NAV_LINKS.map(([href, label]) => <a key={href} href={href} className="hover:text-[#F7DA8A]">{label}</a>)}
+        </nav>
+        <div className="flex items-center gap-2">
+          <Link to="/anmelden?next=%2Fspiel" className="hidden text-sm font-semibold text-[#C9D3EA] hover:text-[#F7DA8A] sm:inline">Anmelden</Link>
+          {SHOP_ENABLED ? (
+            <Link to="/shop" data-testid="landing-nav-shop" className="chrome-btn hidden px-3 py-2 text-sm font-semibold sm:inline-flex"><GiSwapBag className="h-4 w-4" />Shop</Link>
+          ) : null}
+          <Link to="/registrieren?next=%2Fspiel" data-testid="landing-nav-play" className="btn3d bg-[#4F7A3A] px-5 py-2.5 text-sm text-white [--edge:#34522A]">Spielen</Link>
+        </div>
+      </div>
+    </header>
+  );
+}
+
+function Hero() {
+  return (
+    <section className="relative overflow-hidden">
+      <img src={heroImg} alt="Gemaltes Tal mit Burg, Dorf und Kathedrale im Morgenlicht" className="absolute inset-0 h-full w-full object-cover" />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0F1B38]/80 via-[#0F1B38]/35 to-[#0F1B38]/90" />
+      <div className="relative mx-auto grid max-w-6xl items-center gap-8 px-4 pb-14 pt-8 sm:px-6 sm:pt-14 lg:grid-cols-[1.05fr_1fr] lg:gap-12 lg:pb-20 lg:pt-20">
+        <div className="text-center text-[#F6ECD2] lg:text-left">
+          <p className="inline-flex items-center gap-2 rounded-full border border-[#E8C46A]/50 bg-[#0F1B38]/60 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.1em] text-[#F2D27A] sm:text-xs sm:tracking-[0.2em]">
+            <GiCrossedSwords className="h-4 w-4" />Kostenloses Browser-Spiel · Deutsche Geschichte
+          </p>
+          <h1 className="mt-4 leading-[0.9] drop-shadow-[0_4px_0_rgba(8,14,34,.6)]">
+            <span className="block bg-gradient-to-b from-[#FFF1C4] via-[#F2D27A] to-[#C9973F] bg-clip-text font-gothic text-6xl font-extrabold text-transparent sm:text-8xl">Deutsche</span>
+            <span className="mt-1 block font-display text-4xl font-black uppercase tracking-[0.12em] text-[#F6ECD2] sm:text-6xl">Eroberung</span>
+          </h1>
+          <p className="mx-auto mt-5 max-w-xl text-base font-medium text-[#F6ECD2]/95 sm:text-lg lg:mx-0">
+            Erobere dich Folge für Folge durch über 2.000 Jahre Geschichte – vom Neandertaler bis zur Wiedervereinigung. Mit Herzen, Combos, Truhen und einem Begleiter aus jeder Epoche an deiner Seite.
+          </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3 lg:justify-start" data-testid="landing-play-card">
+            <PlayButton />
+            <Link to="/anmelden?next=%2Fspiel" className="chrome-btn px-6 py-4 font-semibold">Schon Konto? Anmelden</Link>
+          </div>
+          <ul className="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-semibold text-[#DCE4F5] lg:justify-start">
+            {TRUST.map((t) => <li key={t} className="flex items-center gap-1.5"><GiCheckMark className="h-4 w-4 text-[#9BD07A]" />{t}</li>)}
+          </ul>
+        </div>
+        <div className="mx-auto w-full max-w-lg">
+          <LandingDemoQuiz />
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function LootStrip() {
+  return (
+    <div className="chrome chrome-trim-b border-t-2 border-[#D9B45E]">
+      <dl className="mx-auto grid max-w-6xl grid-cols-2 gap-3 px-4 py-5 sm:grid-cols-4 sm:px-6" data-testid="landing-stats">
+        {STATS.map(({ value, label, Icon }) => (
+          <div key={label} className="flex items-center gap-3 rounded-xl border border-white/10 bg-[#0A132A]/40 px-3 py-2.5 shadow-[inset_0_1px_2px_rgba(0,0,0,.4)]">
+            <Icon className="icon-glint h-9 w-9 shrink-0 text-[#E8C46A]" />
+            <div className="min-w-0">
+              <dt className="sr-only">{label}</dt>
+              <dd className="font-display text-2xl font-extrabold leading-none text-[#F2D27A]">{value}</dd>
+              <dd className="mt-1 text-[11px] font-semibold uppercase leading-tight tracking-wider text-[#C9D3EA]">{label}</dd>
+            </div>
+          </div>
+        ))}
+      </dl>
+    </div>
+  );
+}
+
+function HowItPlays() {
+  return (
+    <section id="spiel" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-16 sm:px-6">
+      <SectionHead kicker="Das Spiel" title="Lernen wie ein Feldzug" sub="Jede Saison ist ein Pfad aus Leveln. Bestehe ein Quiz, sammle Sterne und schalte die nächste Folge frei – bis die ganze Saison auf der Reichskarte in deiner Bannerfarbe leuchtet." />
+      <ol className="relative mt-10 grid gap-6 sm:grid-cols-4 sm:gap-4">
+        <span aria-hidden className="absolute left-7 top-7 bottom-7 border-l-[3px] border-dashed border-[#B8862A]/60 sm:left-[12.5%] sm:right-[12.5%] sm:top-7 sm:bottom-auto sm:border-l-0 sm:border-t-[3px]" />
+        {STEPS.map(({ text, Icon }, i) => (
+          <li key={text} className="relative flex items-center gap-4 sm:flex-col sm:text-center">
+            <span className="relative grid h-14 w-14 shrink-0 place-items-center rounded-full border-[3px] border-[#F6ECD2] text-white shadow-[0_0_0_3px_#B8862A,0_5px_0_3px_#5A3E1E]" style={{ background: STEP_COLORS[i] }}>
+              <Icon className="icon-glint h-7 w-7" />
+              <span className="absolute -right-1.5 -top-1.5 grid h-6 w-6 place-items-center rounded-full border-2 border-[#F6ECD2] bg-[#1E3366] font-display text-sm font-extrabold text-[#F2D27A]">{i + 1}</span>
+            </span>
+            <span className="font-display text-lg font-bold leading-tight">{text}</span>
+          </li>
+        ))}
+      </ol>
+      <div className="mt-12 grid gap-5 sm:grid-cols-3">
+        {FEATURES.map(({ Icon, color, title, text }) => (
+          <article key={title} className="card-game p-5 sm:p-6">
+            <div className="flex items-center gap-4 sm:block">
+              <span className="grid h-14 w-14 shrink-0 place-items-center rounded-xl border-2 border-[#2A1E14]/40 shadow-[inset_0_1px_0_rgba(255,255,255,.35),0_3px_0_rgba(42,30,20,.45)]" style={{ background: color }}><Icon className="icon-glint h-8 w-8 text-white" /></span>
+              <h3 className="font-display text-2xl font-extrabold leading-tight sm:mt-4">{title}</h3>
+            </div>
+            <p className="mt-2 font-medium text-[#6B5A45]">{text}</p>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function SeasonSelect() {
+  return (
+    <section id="epochen" className="chrome scroll-mt-16 py-16">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <div className="mx-auto max-w-2xl text-center">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#F2D27A]">12 Saisons</p>
+          <h2 className="mt-2 font-display text-4xl font-extrabold text-[#F6ECD2] sm:text-5xl">Von der Steinzeit bis heute</h2>
+          <p className="mt-3 font-medium text-[#C9D3EA]">Vier Saisons sind bereits voll spielbar, weitere folgen. Die NS-Zeit wird faktisch, quellenbasiert und kritisch behandelt.</p>
+        </div>
+        <div className="mt-10 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4">
+          {ERAS.map((era) => <SeasonCard key={era.id} era={era} />)}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function SeasonCard({ era }) {
+  const levels = levelsFor(era);
+  const isPlayable = levels.length > 0;
+  const style = SEASON_STYLE[era.num];
+  const art = seasonArt(era.num);
+  return (
+    <Link
+      to={`/spiel/epoche/${era.id}`}
+      data-testid={`landing-era-${era.id}`}
+      aria-label={`Saison ${era.num}: ${era.title} – ${isPlayable ? "Saison öffnen" : "Überblick ansehen"}`}
+      className="group relative block aspect-[3/4] overflow-hidden rounded-xl border-2 border-[#D9B45E] bg-[#0F1B38] bg-cover bg-center shadow-[0_4px_0_#0A132A,0_14px_24px_-10px_rgba(0,0,0,.7)] transition-transform hover:-translate-y-1"
+      style={{ backgroundImage: `url(${art.phoneLqip})` }}
+    >
+      <img src={art.phone} alt="" loading="lazy" className={`absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${isPlayable ? "" : "grayscale-[.65] brightness-75"}`} />
+      <div className="absolute inset-0 bg-gradient-to-b from-[#0A132A]/10 via-transparent to-[#0A132A]/95" />
+      <span className="absolute left-2 top-2 grid h-11 w-10 place-items-center rounded-b-lg rounded-t-sm border-2 border-[#F6ECD2] font-display text-lg font-extrabold text-white shadow-[0_3px_0_rgba(0,0,0,.45)]" style={{ background: style.c }}>{era.num}</span>
+      {isPlayable ? (
+        <span className="absolute right-2 top-2 flex items-center gap-1 rounded-full border border-[#CFE8B8] bg-[#4F7A3A] px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-white"><GiTreasureMap className="h-3.5 w-3.5" />{levels.length} Level</span>
+      ) : (
+        <span className="absolute right-2 top-2 flex items-center gap-1 rounded-full bg-[#0A132A]/85 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider text-[#C9D3EA]"><GiPadlock className="h-3.5 w-3.5" />Demnächst</span>
+      )}
+      <div className="absolute inset-x-0 bottom-0 p-3 sm:p-4">
+        <p className="text-[11px] font-semibold uppercase tracking-widest text-[#F2D27A]">{era.period}</p>
+        <h3 className="mt-0.5 font-display text-lg font-extrabold leading-tight text-[#F6ECD2] sm:text-xl">{era.title}</h3>
+        <p className="mt-1 hidden text-sm font-medium leading-snug text-[#C9D3EA] line-clamp-2 sm:block">{era.focus}</p>
+        <span className={`mt-2 inline-flex items-center gap-1 text-sm font-semibold ${isPlayable ? "text-[#F7DA8A]" : "text-[#9DAED6]"}`}>
+          {isPlayable ? "Saison öffnen" : "Überblick ansehen"}<GiPlainArrow className="h-3.5 w-3.5 -rotate-90 transition-transform group-hover:translate-x-0.5" />
+        </span>
+      </div>
+    </Link>
+  );
+}
+
+function Reichskarte() {
+  return (
+    <section className="mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 lg:grid-cols-2">
+      <div className="map-bg relative p-3">
+        <img src={mapImg} alt="Handgezeichnete Karte Deutschlands als Spielbrett" className="w-full rounded-lg" loading="lazy" />
+        <span className="absolute left-6 top-6 flex items-center gap-1.5 rounded-full border-2 border-[#F6ECD2] bg-[#5B7A3A] px-3 py-1 text-sm font-semibold text-white shadow-[0_3px_0_rgba(0,0,0,.35)]"><GiKnightBanner className="h-4 w-4" />Saison 00 erobert</span>      </div>
+      <div>
+        <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8A2F2F]">Reichskarte</p>
+        <h2 className="mt-2 font-display text-4xl font-extrabold sm:text-5xl">Deine Eroberungen auf einen Blick</h2>
+        <p className="mt-3 font-medium text-[#6B5A45]">Jede eroberte Saison färbt ihr Territorium auf der Karte in deiner Bannerfarbe – wählbar von Karmesin bis Königsblau. Dazu kommen Tagesmissionen, eine Spielserie mit Flammen-Zähler und Serien-Schutz.</p>
+        <ul className="mt-6 space-y-3">
+          {PERKS.map(({ Icon, text, color }) => (
+            <li key={text} className="flex items-center gap-3 font-semibold">
+              <span className="grid h-11 w-11 shrink-0 place-items-center rounded-lg border-2 border-[#D9B45E] bg-[#15264C] shadow-[0_3px_0_#0A132A]"><Icon className="icon-glint h-6 w-6" style={{ color }} /></span>
+              {text}
+            </li>
+          ))}
+        </ul>
+        <PlayButton className="mt-7" testId="landing-play-map" />
+      </div>
+    </section>
+  );
+}
+
+function ShopTeaser() {
+  return (
+    <section id="shop" className="mx-auto max-w-6xl scroll-mt-20 px-4 pb-16 sm:px-6">
+      <SectionHead kicker="Webshop" title="Merch für den Feldzug" sub="On-demand über Printful: Shirts, Hoodies, Poster und mehr – frisch gedruckt nach Bestellung. Kein Lager, voller Feldzugs-Stil." />
+      <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-5" data-testid="landing-shop">
+        {SHOP_CATALOG.slice(0, 4).map((p) => (
+          <Link key={p.id} to={`/shop/${p.slug}`} className="card-game group overflow-hidden transition-transform hover:-translate-y-1">
+            <div className="aspect-[4/5] overflow-hidden bg-[#E8DCC0]">
+              <img src={p.image} alt={p.name} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" loading="lazy" />
+            </div>
+            <div className="p-3 sm:p-4">
+              <p className="font-display text-lg font-extrabold leading-tight">{p.name}</p>
+              <p className="mt-1 text-sm font-semibold text-[#8A2F2F]">ab {formatMoney(p.fromPrice, p.currency)}</p>
+            </div>
+          </Link>
+        ))}
+      </div>
+      <div className="mt-8 flex flex-wrap justify-center gap-3">
+        <Link to="/shop" data-testid="landing-shop-cta" className="btn3d inline-flex items-center gap-2 bg-[#8A2F2F] px-7 py-3.5 text-white [--edge:#5E1E1E]"><GiSwapBag className="h-5 w-5" />Zum Webshop</Link>
+        <Link to="/spiel/shop" className="btn3d plain inline-flex items-center gap-2 bg-[#F5EAD0] px-7 py-3.5 text-[#6B5A45]">Shop im Spiel öffnen</Link>
+      </div>
+    </section>
+  );
+}
+
+function RankRoad() {
+  return (
+    <section id="raenge" className="scroll-mt-20 pb-16">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <SectionHead kicker="Ränge" title="Vom Knecht zum Kaiser" sub="Jede richtige Antwort bringt XP. Steig durch zehn Ränge auf – mit Rangaufstiegs-Feier, Abzeichen und wachsender Trophäensammlung." />
+      </div>
+      <div className="mx-auto mt-10 max-w-6xl overflow-x-auto px-4 pb-4 sm:px-6 [scrollbar-width:thin]">
+        <ol className="relative flex min-w-max gap-3 pt-2" data-testid="landing-ranks">
+          <span aria-hidden className="absolute left-10 right-10 top-[30px] h-2 rounded-full bg-gradient-to-r from-[#8F7C62] via-[#C9A45C] to-[#F2D27A] shadow-[inset_0_1px_2px_rgba(0,0,0,.35)]" />
+          {RANKS.map((r, i) => (
+            <li key={r.name} className="relative flex w-24 flex-col items-center text-center sm:w-[104px]">
+              <RankEmblem index={i} size={i === RANKS.length - 1 ? 64 : 52} />
+              <p className="mt-2 font-display text-lg font-extrabold leading-tight">{r.name}</p>
+              <p className="text-xs font-semibold text-[#8F7C62]">ab {r.xp.toLocaleString("de-DE")} XP</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+function Faq() {
+  return (
+    <section id="faq" className="mx-auto max-w-3xl scroll-mt-20 px-4 pb-16 sm:px-6">
+      <SectionHead kicker="FAQ" title="Häufige Fragen" />
+      <div className="mt-8 space-y-3">
+        {FAQ.map(([q, a]) => (
+          <details key={q} className="card-game group p-5">
+            <summary className="flex cursor-pointer list-none items-center gap-3 font-display text-lg font-extrabold">
+              <GiHelp className="h-6 w-6 shrink-0 text-[#B8692A]" />
+              <span className="flex-1">{q}</span>
+              <GiPlainArrow className="h-4 w-4 shrink-0 -rotate-90 transition-transform group-open:rotate-0" />
+            </summary>
+            <p className="mt-3 pl-9 font-medium text-[#6B5A45]">{a}</p>
+          </details>
+        ))}
+      </div>
+      <div className="chrome relative mt-14 overflow-visible rounded-2xl border-2 border-[#D9B45E] px-6 pb-8 pt-10 text-center shadow-[0_5px_0_#0A132A,0_18px_30px_-12px_rgba(8,14,34,.6)] sm:px-10">
+        <img src={guideSrc({ pose: "celebrating", season: "00" })} alt="" className={`absolute -top-14 left-1/2 h-24 -translate-x-1/2 ${GUIDE_IMG_CLASS}`} />
+        <GiOpenTreasureChest className="icon-glint mx-auto mt-4 h-10 w-10 text-[#F2D27A]" />
+        <h2 className="mt-2 font-display text-4xl font-extrabold text-[#F6ECD2]">Bereit für deine erste Eroberung?</h2>
+        <p className="mt-2 font-medium text-[#C9D3EA]">Saison 00 wartet: Jäger, Sammler, erste Bauern.</p>
+        <PlayButton className="mt-6" testId="landing-play-final" />
+      </div>
+    </section>
+  );
+}
+
+function PlayButton({ children = "Kostenlos spielen", className = "", testId = "landing-play" }) {
+  return (
+    <Link to="/registrieren?next=%2Fspiel" data-testid={testId} className={`btn3d inline-flex items-center justify-center gap-2 bg-[#4F7A3A] px-8 py-4 text-lg text-white [--edge:#34522A] ${className}`}>
+      <GiPlayButton className="h-6 w-6" />{children}
+    </Link>
+  );
+}
+
+function SectionHead({ kicker, title, sub }) {
+  return (
+    <div className="mx-auto max-w-2xl text-center">
+      <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8A2F2F]">{kicker}</p>
+      <h2 className="mt-2 font-display text-4xl font-extrabold sm:text-5xl">{title}</h2>
+      {sub && <p className="mt-3 font-medium text-[#6B5A45]">{sub}</p>}
+    </div>
+  );
+}
 
 const totalLevels = ERAS.reduce((n, e) => n + levelsFor(e).length, 0);
 const totalQuestions = ERAS.reduce((n, e) => n + e.quests.reduce((m, x) => m + x.questions.length, 0), 0);
 const totalArticles = ERAS.reduce((n, e) => n + e.articles.length, 0);
 
-const PlayButton = ({ children = "Kostenlos spielen", className = "", testId = "landing-play" }) => (
-  <Link to="/registrieren?next=%2Fspiel" data-testid={testId} className={`btn3d inline-flex items-center justify-center gap-2 bg-[#4F7A3A] [--edge:#34522A] text-white px-8 py-4 text-lg ${className}`}>
-    <Play className="w-5 h-5 fill-white" />{children}
-  </Link>
-);
+const NAV_LINKS = [
+  ["#spiel", "Das Spiel"],
+  ["#epochen", "Epochen"],
+  ...(SHOP_ENABLED ? [["#shop", "Shop"]] : []),
+  ["#raenge", "Ränge"],
+  ["#faq", "FAQ"],
+];
 
-const SectionHead = ({ kicker, title, sub }) => (
-  <div className="text-center max-w-2xl mx-auto">
-    <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#8A2F2F]">{kicker}</p>
-    <h2 className="font-display font-extrabold text-3xl sm:text-4xl mt-2">{title}</h2>
-    {sub && <p className="font-semibold text-[#6B5A45] mt-3">{sub}</p>}
-  </div>
-);
+const TRUST = ["Kostenlos", "Keine Installation", "Quellen geprüft"];
 
-export default function Landing() {
-  return (
-    <div className="min-h-screen bg-[#F0E5C9] text-[#2A1E14]">
-      {/* Hero */}
-      <section className="relative overflow-hidden">
-        <img src={heroImg} alt="Gemaltes Tal mit Burg, Dorf und Kathedrale im Morgenlicht" className="absolute inset-0 w-full h-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#1A110A]/70 via-[#1A110A]/10 to-[#1A110A]/75" />
-        <header className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-5 flex items-center justify-between gap-4">
-          <SiteLogo testId="landing-logo" />
-          <nav className="hidden md:flex items-center gap-6 font-extrabold text-sm text-[#F6ECD2]">
-            <a href="#spiel" className="hover:text-[#E8C46A]">Das Spiel</a>
-            <a href="#epochen" className="hover:text-[#E8C46A]">Epochen</a>
-            {SHOP_ENABLED ? <a href="#shop" className="hover:text-[#E8C46A]">Shop</a> : null}
-            <a href="#raenge" className="hover:text-[#E8C46A]">Ränge</a>
-            <a href="#faq" className="hover:text-[#E8C46A]">FAQ</a>
-          </nav>
-          <div className="flex items-center gap-2">
-            <Link to="/anmelden?next=%2Fspiel" className="hidden sm:inline text-sm font-extrabold text-[#F6ECD2] hover:text-[#E8C46A]">Anmelden</Link>
-            {SHOP_ENABLED ? (
-              <Link to="/shop" data-testid="landing-nav-shop" className="hidden sm:inline-flex items-center gap-1.5 rounded-md border-2 border-[#E8C46A]/50 px-3 py-2 text-sm font-extrabold text-[#F6ECD2] hover:bg-[#2A1E14]/40">
-                <ShoppingBag className="w-4 h-4" /> Shop
-              </Link>
-            ) : null}
-            <Link to="/registrieren?next=%2Fspiel" data-testid="landing-nav-play" className="btn3d bg-[#8A2F2F] [--edge:#5E1E1E] text-white px-5 py-2.5 text-sm">Spielen</Link>
-          </div>
-        </header>
+const STATS = [
+  { value: "12", label: "Epochen", Icon: GiKnightBanner },
+  { value: String(totalLevels), label: "Spielbare Level", Icon: GiTreasureMap },
+  { value: `${totalQuestions}+`, label: "Fragen", Icon: GiStarsStack },
+  { value: String(totalArticles), label: "Lexikon-Artikel", Icon: GiOpenBook },
+];
 
-        <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-14 sm:pt-20 pb-40 text-center text-[#F6ECD2]">
-          <p className="text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.3em] text-[#E8C46A]">Kostenloses Browser-Spiel · Deutsche Geschichte</p>
-          <h1 className="font-display font-black text-5xl sm:text-7xl leading-[0.95] mt-4 drop-shadow-[0_4px_0_rgba(20,12,6,.55)]">
-            DEUTSCHE<br /><span className="text-[#E8C46A]">EROBERUNG</span>
-          </h1>
-          <p className="max-w-xl mx-auto mt-5 font-semibold text-base sm:text-lg text-[#F6ECD2]/95">
-            Erobere dich Folge für Folge durch über 2.000 Jahre Geschichte – vom Neandertaler bis zur Wiedervereinigung. Mit Herzen, Combos, Truhen und der Chronistin an deiner Seite.
-          </p>
-        </div>
+const STEPS = [
+  { text: "Saison auf der Reichskarte wählen", Icon: GiTreasureMap },
+  { text: "Folge öffnen, optional Artikel lesen", Icon: GiScrollUnfurled },
+  { text: "Quiz mit Herzen & Combo bestehen", Icon: GiCrossedSwords },
+  { text: "Sterne, XP und Truhen sammeln", Icon: GiOpenTreasureChest },
+];
+const STEP_COLORS = ["#5B7A3A", "#2F5D8A", "#9E2F2A", "#B8862A"];
 
-        {/* Play card overlapping hero */}
-        <div className="relative z-20 max-w-3xl mx-auto px-4 sm:px-6 -mt-32 pb-4">
-          <div className="card-game relative overflow-visible p-6 sm:p-8" data-testid="landing-play-card">
-            <img src="/guide/happy.png" alt="Die Chronistin, deine Begleiterin im Spiel" className="hidden sm:block absolute -left-10 -bottom-2 h-44 select-none drop-shadow-[0_8px_12px_rgba(42,30,20,.4)]" style={{ WebkitMaskImage: "linear-gradient(to bottom, #000 80%, transparent)", maskImage: "linear-gradient(to bottom, #000 80%, transparent)" }} />
-            <div className="sm:pl-32 text-center sm:text-left">
-              <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#8A2F2F]">Free to play</p>
-              <h2 className="font-display font-extrabold text-2xl sm:text-3xl mt-1">Kostenloses Konto – dann Feldzug</h2>
-              <p className="font-semibold text-[#6B5A45] mt-2">Das Spiel bleibt kostenlos. Zum Spielen legst du einmal ein kostenloses Konto an. Danach wählst du eine Saison, liest im Lexikon oder springst ins Quiz.</p>
-              <div className="flex flex-wrap gap-3 mt-5 justify-center sm:justify-start">
-                <PlayButton />
-                <Link to="/anmelden?next=%2Fspiel" className="btn3d plain inline-flex items-center gap-2 bg-[#F5EAD0] text-[#6B5A45] px-6 py-4">Schon Konto? Anmelden</Link>
-              </div>
-            </div>
-          </div>
-          <dl className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-5 text-center" data-testid="landing-stats">
-            {[["12", "Epochen"], [String(totalLevels), "Spielbare Level"], [`${totalQuestions}+`, "Fragen"], [`${totalArticles}`, "Lexikon-Artikel"]].map(([v, l]) => (
-              <div key={l} className="plaque rounded-xl bg-[#2A1E14] text-[#F6ECD2] py-3 px-2">
-                <dt className="sr-only">{l}</dt>
-                <dd className="font-display font-extrabold text-2xl text-[#E8C46A]">{v}</dd>
-                <dd className="text-[11px] font-extrabold uppercase tracking-widest opacity-80">{l}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
+const FEATURES = [
+  { Icon: GiHearts, color: "#9E2F2A", title: "3 Herzen, 20 Sekunden", text: "Jede Frage läuft gegen die Uhr. Falsche Antworten kosten ein Herz – Combos und schnelle Antworten bringen Bonus-XP." },
+  { Icon: GiOpenBook, color: "#2F5D8A", title: "Erst lesen, dann siegen", text: "Kurze Lexikon-Artikel mit Quellen bereiten dich auf jedes Level vor und geben +10 XP. Dein Begleiter aus der Epoche gibt dir vorher einen Tipp." },
+  { Icon: GiOpenTreasureChest, color: "#B8862A", title: "Truhen, Karten & Duelle", text: "Für Saisonsiege, Tagesmissionen und Serien gibt es Schatztruhen mit Geschichtskarten. Im Duell trittst du gegen simulierte Gegner an." },
+];
 
-      {/* How it plays */}
-      <section id="spiel" className="max-w-6xl mx-auto px-4 sm:px-6 py-16 scroll-mt-10">
-        <SectionHead kicker="Das Spiel" title="Lernen wie ein Feldzug" sub="Jede Saison ist ein Pfad aus Leveln. Bestehe ein Quiz, sammle Sterne und schalte die nächste Folge frei – bis die ganze Saison auf der Reichskarte in deiner Bannerfarbe leuchtet." />
-        <div className="grid sm:grid-cols-3 gap-5 mt-10">
-          {[
-            { Icon: Heart, color: "#9E2F2A", title: "3 Herzen, 20 Sekunden", text: "Jede Frage läuft gegen die Uhr. Falsche Antworten kosten ein Herz – Combos und schnelle Antworten bringen Bonus-XP." },
-            { Icon: BookOpen, color: "#2F5D8A", title: "Erst lesen, dann siegen", text: "Kurze Lexikon-Artikel mit Quellen bereiten dich auf jedes Level vor und geben +10 XP. Die Chronistin gibt dir vorher einen Tipp." },
-            { Icon: Trophy, color: "#B8862A", title: "Truhen, Karten & Duelle", text: "Für Saisonsiege, Tagesmissionen und Serien gibt es Schatztruhen mit Geschichtskarten. Im Duell trittst du gegen simulierte Gegner an." },
-          ].map(({ Icon, color, title, text }) => (
-            <article key={title} className="card-game p-6">
-              <span className="w-12 h-12 rounded-lg flex items-center justify-center border-2 border-[#2A1E14]/50" style={{ background: color }}><Icon className="w-6 h-6 text-white" /></span>
-              <h3 className="font-display font-extrabold text-xl mt-4">{title}</h3>
-              <p className="font-semibold text-[#6B5A45] mt-2">{text}</p>
-            </article>
-          ))}
-        </div>
-        <ol className="grid sm:grid-cols-4 gap-4 mt-8">
-          {["Saison auf der Reichskarte wählen", "Folge öffnen, optional Artikel lesen", "Quiz mit Herzen & Combo bestehen", "Sterne, XP und Truhen sammeln"].map((s, i) => (
-            <li key={s} className="flex gap-3 items-start rounded-xl border-2 border-[#B89B6A] bg-[#F6ECD2] p-4">
-              <span className="font-display font-black text-2xl text-[#8A2F2F]">{i + 1}</span>
-              <span className="font-bold text-sm pt-1">{s}</span>
-            </li>
-          ))}
-        </ol>
-      </section>
+const PERKS = [
+  { Icon: GiFlame, color: "#FFB25A", text: "Tages- und Serienziele mit Truhen-Belohnung" },
+  { Icon: GiCrossedSwords, color: "#F2D27A", text: "Duelle gegen Lena, Max, Theophanu & den Kaiser-Bot" },
+  { Icon: GiCardPickup, color: "#9FC2F0", text: "18 sammelbare Geschichtskarten im Profil" },];
 
-      {/* Epochs */}
-      <section id="epochen" className="wood py-16 scroll-mt-10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <div className="text-center max-w-2xl mx-auto text-[#F6ECD2]">
-            <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#E8C46A]">12 Saisons</p>
-            <h2 className="font-display font-extrabold text-3xl sm:text-4xl mt-2">Von der Steinzeit bis heute</h2>
-            <p className="font-semibold text-[#D9C7A0] mt-3">Vier Saisons sind bereits voll spielbar, weitere folgen. Die NS-Zeit wird faktisch, quellenbasiert und kritisch behandelt.</p>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-10">
-            {ERAS.map((era) => {
-              const levels = levelsFor(era);
-              const s = SEASON_STYLE[era.num];
-              return (
-                <article key={era.id} className="rounded-xl overflow-hidden border-2 border-[#8A6A3C] bg-[#F6ECD2] shadow-[0_10px_24px_-10px_rgba(0,0,0,.6)] hover:-translate-y-1 transition-transform" data-testid={`landing-era-${era.id}`}>
-                  <div className="relative h-36">
-                    <img src={era.image} alt="" className="w-full h-full object-cover" loading="lazy" />
-                    <span className="absolute top-3 left-3 rounded px-2 py-1 text-[11px] font-extrabold uppercase tracking-widest text-white" style={{ background: s.c }}>Saison {era.num}</span>
-                    <span className={`absolute top-3 right-3 rounded px-2 py-1 text-[11px] font-extrabold uppercase tracking-widest ${levels.length ? "bg-[#4F7A3A] text-white" : "bg-[#2A1E14]/85 text-[#D9C7A0]"}`}>{levels.length ? `${levels.length} Level` : "Demnächst"}</span>
-                  </div>
-                  <div className="p-5">
-                    <p className="text-[11px] font-extrabold uppercase tracking-widest text-[#8F7C62]">{era.period}</p>
-                    <h3 className="font-display font-extrabold text-xl leading-tight mt-1">{era.title}</h3>
-                    <p className="text-sm font-semibold text-[#6B5A45] mt-2 line-clamp-2">{era.focus}</p>
-                    <Link to={`/spiel/epoche/${era.id}`} className="inline-flex items-center gap-1 font-extrabold text-sm mt-4" style={{ color: s.d }}>
-                      {levels.length ? "Saison öffnen" : "Überblick ansehen"}<ChevronRight className="w-4 h-4" />
-                    </Link>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* Map + ranks */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-16 grid lg:grid-cols-2 gap-10 items-center">
-        <div className="map-bg p-3">
-          <img src={mapImg} alt="Handgezeichnete Karte Deutschlands als Spielbrett" className="rounded-lg w-full" loading="lazy" />
-        </div>
-        <div>
-          <p className="text-xs font-extrabold uppercase tracking-[0.25em] text-[#8A2F2F]">Reichskarte</p>
-          <h2 className="font-display font-extrabold text-3xl sm:text-4xl mt-2">Deine Eroberungen auf einen Blick</h2>
-          <p className="font-semibold text-[#6B5A45] mt-3">Jede eroberte Saison färbt ihr Territorium auf der Karte in deiner Bannerfarbe – wählbar von Karmesin bis Königsblau. Dazu kommen Tagesmissionen, eine Spielserie mit Flammen-Zähler und Serien-Schutz.</p>
-          <ul className="mt-5 space-y-3 font-bold">
-            {[[Flame, "Tages- und Serienziele mit Truhen-Belohnung"], [Swords, "Duelle gegen Lena, Max, Theophanu & den Kaiser-Bot"], [ScrollText, "18 sammelbare Geschichtskarten im Profil"]].map(([Icon, t]) => (
-              <li key={t} className="flex items-center gap-3"><span className="w-9 h-9 rounded-md bg-[#2A1E14] flex items-center justify-center shrink-0"><Icon className="w-5 h-5 text-[#E8C46A]" /></span>{t}</li>
-            ))}
-          </ul>
-          <PlayButton className="mt-7" testId="landing-play-map" />
-        </div>
-      </section>
-
-      {/* Merch / Printful webshop teaser — hidden until SHOP_ENABLED */}
-      {SHOP_ENABLED ? (
-        <section id="shop" className="max-w-6xl mx-auto px-4 sm:px-6 pb-16 scroll-mt-10">
-          <SectionHead
-            kicker="Webshop"
-            title="Merch für den Feldzug"
-            sub="On-demand über Printful: Shirts, Hoodies, Poster und mehr – frisch gedruckt nach Bestellung. Kein Lager, voller Feldzugs-Stil."
-          />
-          <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-5" data-testid="landing-shop">
-            {SHOP_CATALOG.slice(0, 4).map((p) => (
-              <Link
-                key={p.id}
-                to={`/shop/${p.slug}`}
-                className="group overflow-hidden rounded-2xl border border-[#D4C4A0] bg-[#FBF6E8] shadow-[0_8px_24px_-16px_rgba(42,30,20,.4)] transition-transform hover:-translate-y-1"
-              >
-                <div className="aspect-[4/5] overflow-hidden bg-[#E8DCC0]">
-                  <img src={p.image} alt={p.name} className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]" loading="lazy" />
-                </div>
-                <div className="p-3 sm:p-4">
-                  <p className="font-display font-extrabold leading-tight">{p.name}</p>
-                  <p className="mt-1 text-sm font-extrabold text-[#8A2F2F]">ab {formatMoney(p.fromPrice, p.currency)}</p>
-                </div>
-              </Link>
-            ))}
-          </div>
-          <div className="mt-8 flex flex-wrap justify-center gap-3">
-            <Link to="/shop" data-testid="landing-shop-cta" className="btn3d inline-flex items-center gap-2 bg-[#8A2F2F] [--edge:#5E1E1E] px-7 py-3.5 text-white">
-              <ShoppingBag className="w-5 h-5" /> Zum Webshop
-            </Link>
-            <Link to="/spiel/shop" className="btn3d plain inline-flex items-center gap-2 bg-[#F5EAD0] px-7 py-3.5 text-[#6B5A45]">
-              Shop im Spiel öffnen
-            </Link>
-          </div>
-        </section>
-      ) : null}
-
-      <section id="raenge" className="max-w-6xl mx-auto px-4 sm:px-6 pb-16 scroll-mt-10">
-        <SectionHead kicker="Ränge" title="Vom Knecht zum Kaiser" sub="Jede richtige Antwort bringt XP. Steig durch zehn Ränge auf – mit Rangaufstiegs-Feier, Abzeichen und wachsender Trophäensammlung." />
-        <div className="flex flex-wrap justify-center gap-4 mt-10" data-testid="landing-ranks">
-          {RANKS.map((r, i) => (
-            <div key={r.name} className="card-game w-36 p-4 text-center">
-              <div className="flex justify-center"><RankEmblem index={i} size={52} /></div>
-              <p className="font-display font-extrabold mt-2">{r.name}</p>
-              <p className="text-xs font-bold text-[#8F7C62]">ab {r.xp.toLocaleString("de-DE")} XP</p>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* FAQ */}
-      <section id="faq" className="max-w-3xl mx-auto px-4 sm:px-6 pb-16 scroll-mt-10">
-        <SectionHead kicker="FAQ" title="Häufige Fragen" />
-        <div className="space-y-3 mt-8">
-          {[
-            ["Kostet Deutsche Eroberung etwas?", "Nein. Das Spiel ist free-to-play. Du brauchst nur ein kostenloses Konto – keine Zahlung, keine Installation."],
-            ["Warum muss ich mich registrieren?", "Damit dein Feldzug einem Konto gehört. Startseite und Lexikon-Artikel kannst du ohne Login lesen; zum Spielen reicht die kostenlose Anmeldung."],
-            ["Wo wird mein Fortschritt gespeichert?", "In deinem kostenlosen Konto (Supabase): XP, Levels, Missionen und Profil. Zusätzlich wird der Stand im Browser zwischengespeichert."],
-            ["Sind die Inhalte geprüft?", "Jeder Artikel nennt seine Quellen, unter anderem Museen und die Bundeszentrale für politische Bildung. Über die Redaktion lassen sich Artikel und Fragen pflegen."],
-            ["Für wen ist das Spiel gedacht?", "Für Schüler:innen der Sekundarstufe, Quizfans und alle, die deutsche Geschichte Folge für Folge „erspielen“ wollen."],
-          ].map(([q, a]) => (
-            <details key={q} className="card-game p-5 group">
-              <summary className="font-display font-extrabold cursor-pointer list-none flex items-center justify-between gap-3">{q}<ChevronRight className="w-5 h-5 shrink-0 group-open:rotate-90 transition-transform" /></summary>
-              <p className="font-semibold text-[#6B5A45] mt-3">{a}</p>
-            </details>
-          ))}
-        </div>
-        <div className="wood rounded-xl mt-12 p-8 text-center text-[#F6ECD2] border-[3px] border-[#8A6A3C]">
-          <Shield className="w-8 h-8 mx-auto text-[#E8C46A]" />
-          <h2 className="font-display font-extrabold text-3xl mt-3">Bereit für deine erste Eroberung?</h2>
-          <p className="font-semibold text-[#D9C7A0] mt-2">Saison 00 wartet: Jäger, Sammler, erste Bauern.</p>
-          <PlayButton className="mt-6" testId="landing-play-final" />
-        </div>
-      </section>
-
-      <SiteFooter />
-    </div>
-  );
-}
+const FAQ = [
+  ["Kostet Deutsche Eroberung etwas?", "Nein. Das Spiel ist free-to-play. Du brauchst nur ein kostenloses Konto – keine Zahlung, keine Installation."],
+  ["Warum muss ich mich registrieren?", "Damit dein Feldzug einem Konto gehört. Startseite und Lexikon-Artikel kannst du ohne Login lesen; zum Spielen reicht die kostenlose Anmeldung."],
+  ["Wo wird mein Fortschritt gespeichert?", "In deinem kostenlosen Konto (Supabase): XP, Levels, Missionen und Profil. Zusätzlich wird der Stand im Browser zwischengespeichert."],
+  ["Sind die Inhalte geprüft?", "Jeder Artikel nennt seine Quellen, unter anderem Museen und die Bundeszentrale für politische Bildung. Über die Redaktion lassen sich Artikel und Fragen pflegen."],
+  ["Für wen ist das Spiel gedacht?", "Für Schüler:innen der Sekundarstufe, Quizfans und alle, die deutsche Geschichte Folge für Folge „erspielen“ wollen."],
+];

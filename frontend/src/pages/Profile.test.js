@@ -1,18 +1,19 @@
 import { renderToStaticMarkup } from "react-dom/server";
+import { MemoryRouter } from "react-router-dom";
 import { AuthProvider } from "@/lib/auth";
 import { StoreProvider } from "@/lib/store";
 import Profile from "@/pages/Profile";
+import { useScene } from "@/components/SceneBackdrop";
 
-jest.mock("react-router-dom", () => ({
-  ...jest.requireActual("react-router-dom"),
-  useNavigate: () => jest.fn(),
-}));
+jest.mock("@/components/SceneBackdrop", () => ({ useScene: jest.fn() }));
 
-function renderProfile() {
+function renderProfile(entry = "/spiel/profil") {
   return renderToStaticMarkup(
     <AuthProvider>
       <StoreProvider>
-        <Profile />
+        <MemoryRouter initialEntries={[entry]}>
+          <Profile />
+        </MemoryRouter>
       </StoreProvider>
     </AuthProvider>,
   );
@@ -20,6 +21,20 @@ function renderProfile() {
 
 describe("Profile closed layout", () => {
   const html = renderProfile();
+
+  it("asks the game shell for the palace scene", () => {
+    renderProfile();
+    expect(useScene).toHaveBeenCalledWith(expect.objectContaining({ phone: "profil-phone.webp" }), "profile-backdrop");
+  });
+
+  it("puts every section in a parchment panel with its heading", () => {
+    ["profile-cards-panel", "profile-duel-panel", "profile-badges-panel"].forEach((id) => {
+      expect(html).toMatch(new RegExp(`<section[^>]*class="card-game[^"]*"[^>]*data-testid="${id}"`));
+    });
+    expect(html).toContain("Kartensammlung</h2>");
+    expect(html).toContain("Duell-Bilanz</h2>");
+    expect(html).toContain("Abzeichen</h2>");
+  });
 
   it("shows name Ändern in the identity card", () => {
     expect(html).toContain('data-testid="profile-name"');
@@ -34,6 +49,11 @@ describe("Profile closed layout", () => {
     expect(html).not.toContain('data-testid="profile-banner-panel"');
     expect(html).not.toContain('data-testid="banner-picker"');
     expect(html).not.toContain("unten auf der Karte tippen");
+  });
+
+  it("opens Heimat from ?panel=heimat", () => {
+    const open = renderProfile("/spiel/profil?panel=heimat");
+    expect(open).toContain('data-testid="profile-heimat-panel"');
   });
 
   it("shows card preview and account actions", () => {

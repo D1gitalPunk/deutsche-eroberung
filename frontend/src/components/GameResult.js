@@ -20,7 +20,7 @@ export const GameResult = ({ res, stars = null, title, sub, sensitive, celebrate
     if (stars !== null) for (let k = 0; k < stars; k++) setTimeout(() => sfx.star(k), 500 + k * 380);
     if (celebrate && !sensitive) setTimeout(() => burst(), 300);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  const pose = sensitive ? "thinking" : celebrate ? "celebrating" : "surprised";
+  const pose = sensitive ? "thinking" : celebrate ? "celebrating" : "sad";
   return (
     <div className="min-h-screen bg-[#E9DCBC] flex items-center justify-center px-4 py-10" data-testid="quiz-result">
       <div className="max-w-lg w-full text-center">

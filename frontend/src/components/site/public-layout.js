@@ -8,17 +8,17 @@ export function PublicLayout() {
   const { pathname } = useLocation();
   return (
     <div className="min-h-screen bg-[#F0E5C9] text-[#2A1E14] flex flex-col">
-      <header className="wood sticky top-0 z-30 border-b-[3px] border-[#8A6A3C] shadow-[0_4px_14px_rgba(0,0,0,.3)]">
+      <header className="chrome chrome-trim-b sticky top-0 z-30">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
           <SiteLogo to="/" testId="public-nav-logo" />
-          <nav className="hidden md:flex items-center gap-5 font-extrabold text-sm text-[#D9C7A0]">
-            <Link to="/#epochen" className="hover:text-[#F0DCA0]">Epochen</Link>
+          <nav className="hidden md:flex items-center gap-5 font-extrabold text-sm text-[#C9D3EA]">
+            <Link to="/#epochen" className="hover:text-[#F7DA8A]">Epochen</Link>
             {SHOP_ENABLED ? (
-              <Link to="/shop" className="hover:text-[#F0DCA0] inline-flex items-center gap-1.5">
+              <Link to="/shop" className="hover:text-[#F7DA8A] inline-flex items-center gap-1.5">
                 <ShoppingBag className="w-4 h-4" /> Shop
               </Link>
             ) : null}
-            <Link to="/anmelden" className="hover:text-[#F0DCA0]">Anmelden</Link>
+            <Link to="/anmelden" className="hover:text-[#F7DA8A]">Anmelden</Link>
           </nav>
           <Link
             to="/registrieren?next=%2Fspiel"

@@ -15,7 +15,6 @@ import { today, dayDiff, rankIndex, missionsFor, levelsFor, passed, rollReward, 
 const Ctx = createContext(null);
 // Bump whenever shipped lexicon/SEO article data changes — localStorage otherwise keeps stale articles.
 const CONTENT_VERSION = "58";
-const load = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
 
 function isRichArticle(art, minBlocks = 20) {
   return Boolean(art?.blocks?.length && art.blocks.length >= minBlocks);
