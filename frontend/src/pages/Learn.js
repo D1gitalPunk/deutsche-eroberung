@@ -131,7 +131,7 @@ function SeasonArrow({ era, direction, onClick }) {
       onClick={onClick}
       data-testid={`season-${direction}`}
       aria-label={`${isNext ? "Nächste" : "Vorherige"} Saison: ${era.title}`}
-      className={`fixed top-1/2 z-30 flex -translate-y-1/2 items-center gap-1 rounded-[10px] border-2 border-[#7A5A30] bg-[#F6ECD2]/[0.92] px-1.5 py-3 text-[#2A1E14] shadow-[0_3px_0_#5A3E1E] hover:brightness-105 sm:px-2.5 ${isNext ? "right-1 flex-row-reverse sm:right-3" : "left-1 sm:left-3"}`}
+      className={`fixed top-1/2 z-30 flex -translate-y-1/2 items-center gap-1 rounded-[10px] border-2 border-[#7A5A30] bg-[#F6ECD2]/[0.92] px-1.5 py-3 text-[#2A1E14] shadow-[0_3px_0_#5A3E1E] hover:brightness-105 sm:px-2.5 ${isNext ? "right-1 flex-row-reverse sm:right-3" : "left-1 sm:left-3 lg:left-[16.75rem]"}`}
     >
       <Icon className="h-5 w-5" strokeWidth={3} />
       <span className="hidden text-left lg:block">
