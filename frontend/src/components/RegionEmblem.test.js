@@ -24,6 +24,12 @@ describe("RegionEmblem fact-check coverage", () => {
     expect(emblemBlazon("baden-wuerttemberg")).toMatch(/Löwen|Staufer/i);
     expect(emblemBlazon("schleswig-holstein")).toMatch(/Nesselblatt|Löwen/i);
     expect(emblemBlazon("sachsen")).toMatch(/Rautenkranz/i);
-    expect(emblemBlazon("nordrhein-westfalen")).toMatch(/Rose|Rhein|Pferd/i);
+    expect(emblemBlazon("nordrhein-westfalen")).toMatch(/Rose|Rhein|Ross/i);
+    expect(emblemBlazon("mecklenburg-vorpommern")).toMatch(/Ochsenkopf|Greif|Geviert/i);
+    expect(emblemBlazon("sachsen-anhalt")).toMatch(/Bär|Adler|Mauer/i);
+    expect(emblemBlazon("rheinland-pfalz")).toMatch(/Kreuz|Rad|Löwe/i);
+    expect(emblemBlazon("saarland")).toMatch(/Geviert|Löwe|Kreuz|Lothringen/i);
+    expect(emblemBlazon("hessen")).toMatch(/Löwe|Bunter/i);
+    expect(emblemBlazon("thueringen")).toMatch(/Löwe|Sternen/i);
   });
 });

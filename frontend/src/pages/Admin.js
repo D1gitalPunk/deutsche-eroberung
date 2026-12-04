@@ -15,7 +15,7 @@ export default function Admin() {
   const era = eras.find((e) => e.id === eraId);
   return (
     <>
-      <PageHead eyebrow="Redaktion" title="Admin-Bereich">Artikel, Quizfragen und Filme pflegen. Im Prototyp werden Änderungen nur in diesem Browser gespeichert – Login & Datenbank folgen.</PageHead>
+      <PageHead eyebrow="Redaktion" title="Admin-Bereich">Artikel, Quizfragen und Filme pflegen. Nur für freigeschaltete Konten. Im Prototyp werden Änderungen nur in diesem Browser gespeichert.</PageHead>
       <div className="max-w-7xl mx-auto px-5 lg:px-10">
         <div className="flex flex-wrap items-center gap-3 mb-8">
           <Select value={eraId} onValueChange={setEraId}>

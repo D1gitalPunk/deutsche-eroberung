@@ -1,6 +1,7 @@
 import { Routes, Route, Navigate, useLocation } from "react-router-dom";
 import Layout from "@/components/Layout";
 import { RequireAuth } from "@/components/RequireAuth";
+import { RequireAdmin } from "@/components/RequireAdmin";
 import { ReaderShell } from "@/components/site/reader-shell";
 import { SHOP_ENABLED } from "@/lib/features";
 import Landing from "@/pages/Landing";
@@ -93,7 +94,7 @@ export function AppRoutes() {
             <Route path="shop/:slug" element={<Navigate to="/spiel" replace />} />
           </>
         )}
-        <Route path="redaktion" element={<Admin />} />
+        <Route path="redaktion" element={<RequireAdmin><Admin /></RequireAdmin>} />
       </Route>
 
       <Route path="/spiel/epoche/:eraId/quest/:questId" element={<Protected><QuestPage /></Protected>} />

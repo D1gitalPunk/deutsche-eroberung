@@ -49,7 +49,7 @@ const Logo = () => (
 
 export default function Layout() {
   const { pathname } = useLocation();
-  const { user } = useAuth();
+  const { user, isAdmin } = useAuth();
   const { player, setName } = useStore();
 
   useEffect(() => {
@@ -70,7 +70,9 @@ export default function Layout() {
             </NavLink>
           ))}
         </nav>
-        <NavLink to="/spiel/redaktion" data-testid="nav-admin-link" className="flex items-center gap-3 px-4 py-2 rounded-md text-sm font-bold text-[#A8926A] hover:text-[#F0DCA0]"><Settings className="w-4 h-4" />Redaktion</NavLink>
+        {isAdmin && (
+          <NavLink to="/spiel/redaktion" data-testid="nav-admin-link" className="flex items-center gap-3 px-4 py-2 rounded-md text-sm font-bold text-[#A8926A] hover:text-[#F0DCA0]"><Settings className="w-4 h-4" />Redaktion</NavLink>
+        )}
         <Link to="/" data-testid="nav-home-link" className="flex items-center gap-3 px-4 py-2 rounded-md text-sm font-bold text-[#A8926A] hover:text-[#F0DCA0]"><Home className="w-4 h-4" />Startseite</Link>
       </aside>
       <header className="wood sticky top-0 z-30 border-b-[3px] border-[#8A6A3C] lg:ml-64 shadow-[0_4px_14px_rgba(0,0,0,.3)]">

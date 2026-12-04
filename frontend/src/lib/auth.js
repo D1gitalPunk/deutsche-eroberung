@@ -7,6 +7,20 @@ import { supabase } from "@/lib/supabase";
  */
 export const AUTH_BYPASS = process.env.REACT_APP_AUTH_BYPASS === "true";
 
+/** Comma-separated admin emails for Redaktion (client-side gate). */
+export function parseAdminEmails(raw = process.env.REACT_APP_ADMIN_EMAILS) {
+  return String(raw || "")
+    .split(",")
+    .map((e) => e.trim().toLowerCase())
+    .filter(Boolean);
+}
+
+export function isAdminEmail(email, allowlist = parseAdminEmails()) {
+  const normalized = String(email || "").trim().toLowerCase();
+  if (!normalized || !allowlist.length) return false;
+  return allowlist.includes(normalized);
+}
+
 const DEV_USER = {
   id: "local-dev",
   email: "dev@local.test",
@@ -124,18 +138,19 @@ export function AuthProvider({ children }) {
     setUser(null);
   };
 
-  const value = useMemo(
-    () => ({
-      user: AUTH_BYPASS ? user || DEV_USER : user,
+  const value = useMemo(() => {
+    const current = AUTH_BYPASS ? user || DEV_USER : user;
+    return {
+      user: current,
       ready,
       isAuthenticated: AUTH_BYPASS || Boolean(user),
+      isAdmin: AUTH_BYPASS || isAdminEmail(current?.email),
       authBypass: AUTH_BYPASS,
       signUp,
       signIn,
       signOut,
-    }),
-    [user, ready],
-  );
+    };
+  }, [user, ready]);
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }
