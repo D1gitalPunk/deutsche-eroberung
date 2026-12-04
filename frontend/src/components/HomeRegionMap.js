@@ -32,7 +32,9 @@ export const HomeRegionMap = () => {
       </div>
 
       <div className="relative mx-auto w-full max-w-[540px]" style={{ aspectRatio: "600 / 796" }}>
-        <GermanyMap idPrefix="home" label="Karte Deutschlands zur Auswahl deiner Heimatregion" />
+        <div className="absolute inset-0">
+          <GermanyMap idPrefix="home" label="Karte Deutschlands zur Auswahl deiner Heimatregion" />
+        </div>
         <div className="absolute inset-0" aria-label="Heimatregion auf der Karte wählen">
           {HOME_REGIONS.map((r) => {
             const isSel = selected?.id === r.id;

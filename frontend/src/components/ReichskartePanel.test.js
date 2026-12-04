@@ -58,4 +58,9 @@ describe("ReichskartePanel", () => {
     expect(html).toContain("Schraffierte Gebiete sind noch nicht spielbar");
     expect(html).toContain("hidden text-[11px] font-semibold italic text-[#7D6A52] lg:block");
   });
+
+  it("sizes the campaign map with a fixed aspect ratio", () => {
+    expect(html).toContain('data-testid="campaign-map"');
+    expect(html).toContain("aspect-ratio:600 / 796");
+  });
 });

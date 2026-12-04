@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { MapPin, X } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { CampaignMap } from "@/components/CampaignMap";
@@ -15,6 +15,7 @@ function seasonProgress(era, results) {
 }
 
 export function ReichskartePanel({ open, onClose, selectedEraId, onSelectEra, pickId, onPick }) {
+  const navigate = useNavigate();
   const { eras, player } = useStore();
   const conquered = eras.filter((e) => {
     const levels = levelsFor(e);
@@ -22,11 +23,23 @@ export function ReichskartePanel({ open, onClose, selectedEraId, onSelectEra, pi
   }).length;
   const picked = eras.find((e) => e.id === pickId) || eras.find((e) => e.id === selectedEraId) || eras[0];
   const home = homeRegionByName(player.homeRegion);
+  const pickedPlayable = picked ? levelsFor(picked).length > 0 : false;
 
-  const onTerritory = (era) => onPick(era.id);
+  const onTerritory = (era, isPlayable) => {
+    onPick(era.id);
+    if (!isPlayable) {
+      onClose();
+      navigate(`/spiel/epoche/${era.id}`);
+    }
+  };
 
   const goFeldzug = () => {
     if (!picked) return;
+    if (!pickedPlayable) {
+      onClose();
+      navigate(`/spiel/epoche/${picked.id}`);
+      return;
+    }
     onSelectEra(picked.id);
     onClose();
   };
@@ -34,14 +47,14 @@ export function ReichskartePanel({ open, onClose, selectedEraId, onSelectEra, pi
   return (
     <Dialog open={open} onOpenChange={(o) => !o && onClose()}>
       <DialogContent
-        className="max-h-[92vh] w-[min(96vw,1080px)] max-w-none overflow-y-auto rounded-xl border-2 border-[#7A5A30] bg-[#F6ECD2] p-0 shadow-[0_8px_0_#5A3E1E] [&>button.absolute]:hidden"
+        className="flex max-h-[min(92vh,900px)] w-[min(96vw,1080px)] max-w-none flex-col overflow-hidden rounded-xl border-2 border-[#7A5A30] bg-[#F6ECD2] p-0 shadow-[0_8px_0_#5A3E1E] [&>button.absolute]:hidden"
         data-testid="reichskarte-panel"
       >
-        <div className="relative border-b-2 border-[#C9A45C] px-4 pb-3 pt-4 sm:px-6">
+        <div className="relative shrink-0 border-b-2 border-[#C9A45C] px-4 pb-3 pt-4 sm:px-6">
           <p className="text-xs font-extrabold uppercase tracking-[0.2em] text-[#8A2F2F]">Reichskarte</p>
           <div className="mt-1 flex flex-col gap-1 pr-10 lg:flex-row lg:items-end lg:justify-between lg:gap-4">
-            <DialogTitle className="font-display font-extrabold text-2xl text-[#2A1E14] sm:text-3xl">Deine Eroberungen</DialogTitle>
-            <p className="font-display font-bold text-base text-[#8A2F2F] lg:shrink-0 lg:text-lg" data-testid="map-conquered-count">
+            <DialogTitle className="font-display text-2xl font-extrabold text-[#2A1E14] sm:text-3xl">Deine Eroberungen</DialogTitle>
+            <p className="font-display text-base font-bold text-[#8A2F2F] lg:shrink-0 lg:text-lg" data-testid="map-conquered-count">
               <span style={{ color: player.banner }}>{conquered}</span> / {eras.length} Territorien
             </p>
           </div>
@@ -56,16 +69,16 @@ export function ReichskartePanel({ open, onClose, selectedEraId, onSelectEra, pi
           </button>
         </div>
 
-        <div className="grid gap-4 p-4 sm:p-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(260px,0.9fr)] lg:items-start">
+        <div className="grid min-h-0 flex-1 gap-4 overflow-y-auto p-4 sm:p-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(260px,0.9fr)] lg:items-start lg:overflow-hidden">
           <CampaignMap onSelect={onTerritory} selectedEraId={picked?.id} compact />
 
           {picked && (
-            <aside className="card-game space-y-3 p-4" data-testid="reichskarte-season-card">
+            <aside className="card-game sticky bottom-0 z-10 space-y-3 p-4 lg:static" data-testid="reichskarte-season-card">
               <div>
                 <p className="text-xs font-extrabold uppercase tracking-widest text-[#8A2F2F]">
                   Saison {picked.num} · {picked.period}
                 </p>
-                <p className="font-display font-extrabold text-xl leading-tight text-[#2A1E14] sm:text-2xl">{picked.title}</p>
+                <p className="font-display text-xl font-extrabold leading-tight text-[#2A1E14] sm:text-2xl">{picked.title}</p>
                 <p className="mt-1 text-sm font-bold text-[#5A3E1E]">{seasonProgress(picked, player.results)}</p>
               </div>
 
@@ -75,7 +88,7 @@ export function ReichskartePanel({ open, onClose, selectedEraId, onSelectEra, pi
                 onClick={goFeldzug}
                 className="btn3d w-full bg-[#8A2F2F] py-3.5 text-base text-white [--edge:#5E1E1E]"
               >
-                Zum Feldzug
+                {pickedPlayable ? "Zum Feldzug" : "Zum Überblick"}
               </button>
 
               <Link
