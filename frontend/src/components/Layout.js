@@ -1,9 +1,10 @@
 import { useEffect } from "react";
-import { NavLink, Link, Outlet, useLocation } from "react-router-dom";
-import { GiTreasureMap, GiScrollUnfurled, GiCrossedSwords, GiTrophyCup, GiVisoredHelm, GiScrollQuill, GiFlame, GiSpeaker, GiSpeakerOff, GiPowerLightning, GiCastle, GiSwapBag, GiChest } from "react-icons/gi";
+import { NavLink, Link, Outlet, useLocation, useNavigate } from "react-router-dom";
+import { GiTreasureMap, GiScrollUnfurled, GiCrossedSwords, GiTrophyCup, GiVisoredHelm, GiScrollQuill, GiFlame, GiSpeaker, GiSpeakerOff, GiPowerLightning, GiCastle, GiSwapBag, GiChest, GiExitDoor } from "react-icons/gi";
+import { toast } from "sonner";
 import { useStore } from "@/lib/store";
 import { useAuth } from "@/lib/auth";
-import { SHOP_ENABLED } from "@/lib/features";
+import { REDAKTION_ENABLED, SHOP_ENABLED } from "@/lib/features";
 import { useWarmGameArt } from "@/lib/preload";
 import { SceneHost } from "@/components/SceneBackdrop";
 import { FeedbackDialog } from "@/components/FeedbackDialog";
@@ -55,7 +56,8 @@ const Logo = ({ size }) => <SiteLogo to="/spiel" testId="nav-logo-link" size={si
 
 export default function Layout() {
   const { pathname } = useLocation();
-  const { user, isAdmin } = useAuth();
+  const navigate = useNavigate();
+  const { user, isAdmin, signOut } = useAuth();
   const { player, setName } = useStore();
   useWarmGameArt();
 
@@ -63,6 +65,12 @@ export default function Layout() {
     if (!user?.displayName) return;
     if (!player.name || player.name === "Gast") setName(user.displayName);
   }, [user?.displayName, player.name, setName]);
+
+  const onSignOut = () => {
+    signOut();
+    toast.success("Abgemeldet");
+    navigate("/");
+  };
 
   return (
     <SceneHost>
@@ -83,10 +91,18 @@ export default function Layout() {
             </NavLink>
           ))}
         </nav>
-        {isAdmin && (
+        {REDAKTION_ENABLED && isAdmin && (
           <NavLink to="/spiel/redaktion" data-testid="nav-admin-link" className="flex items-center gap-3 rounded-md px-4 py-2 text-sm font-semibold text-[#A79E90] hover:text-[#F3E3B5]"><GiScrollQuill className="h-[18px] w-[18px]" />Redaktion</NavLink>
         )}
         <Link to="/" data-testid="nav-home-link" className="flex items-center gap-3 rounded-md px-4 py-2 text-sm font-semibold text-[#A79E90] hover:text-[#F3E3B5]"><GiCastle className="h-[18px] w-[18px]" />Startseite</Link>
+        <button
+          type="button"
+          data-testid="nav-logout-button"
+          onClick={onSignOut}
+          className="flex items-center gap-3 rounded-md px-4 py-2 text-sm font-semibold text-[#A79E90] hover:text-[#F3E3B5]"
+        >
+          <GiExitDoor className="h-[18px] w-[18px]" />Abmelden
+        </button>
       </aside>
       <header className="chrome chrome-trim-b sticky top-0 z-30 lg:ml-64">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">

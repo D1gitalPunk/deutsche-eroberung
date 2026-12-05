@@ -15,7 +15,7 @@ import { today, dayDiff, rankIndex, missionsFor, levelsFor, passed, rollReward, 
 
 const Ctx = createContext(null);
 // Bump whenever shipped lexicon/SEO article data changes — localStorage otherwise keeps stale articles.
-const CONTENT_VERSION = "73";
+const CONTENT_VERSION = "105";
 
 function isRichArticle(art, minBlocks = 20) {
   return Boolean(art?.blocks?.length && art.blocks.length >= minBlocks);
@@ -43,6 +43,100 @@ const RICH_SEO_GUARDS = [
   { id: "pippin", minBlocks: 25 },
   { id: "karl-feldzuege", minBlocks: 25 },
   { id: "sachsenkriege", minBlocks: 25 },
+  { id: "karl-der-grosse", minBlocks: 35 },
+  { id: "aachen", minBlocks: 30 },
+  { id: "renaissance", minBlocks: 30 },
+  { id: "ludwig-fromme", minBlocks: 30 },
+  { id: "verdun", minBlocks: 30 },
+  { id: "ostfranken", minBlocks: 30 },
+  { id: "normannen-ungarn", minBlocks: 30 },
+  { id: "heinrich-i", minBlocks: 30 },
+  { id: "otto-grosse", minBlocks: 30 },
+  { id: "reichskirche", minBlocks: 30 },
+  { id: "theophanu", minBlocks: 30 },
+  { id: "otto-iii-heinrich-ii", minBlocks: 30 },
+  { id: "salier-speyer", minBlocks: 30 },
+  { id: "heinrich-iii", minBlocks: 30 },
+  { id: "canossa", minBlocks: 30 },
+  { id: "wormser-konkordat", minBlocks: 30 },
+  { id: "barbarossa", minBlocks: 30 },
+  { id: "heinrich-loewe", minBlocks: 30 },
+  { id: "friedrich-ii", minBlocks: 30 },
+  { id: "ende-staufer", minBlocks: 30 },
+  { id: "rudolf", minBlocks: 30 },
+  { id: "sachsenspiegel", minBlocks: 30 },
+  { id: "karl-iv", minBlocks: 30 },
+  { id: "goldene-bulle", minBlocks: 30 },
+  { id: "hanse", minBlocks: 30 },
+  { id: "stralsund", minBlocks: 30 },
+  { id: "pest", minBlocks: 30 },
+  { id: "pogrome", minBlocks: 30 },
+  { id: "universitaeten", minBlocks: 30 },
+  { id: "konstanz", minBlocks: 30 },
+  { id: "gutenberg", minBlocks: 30 },
+  { id: "maximilian", minBlocks: 30 },
+  { id: "luther", minBlocks: 30 },
+  { id: "luther-juden", minBlocks: 30 },
+  { id: "augsburg", minBlocks: 30 },
+  { id: "dreissigjaehriger-krieg", minBlocks: 30 },
+  { id: "westfaelischer-friede", minBlocks: 30 },
+  { id: "grosser-kurfuerst", minBlocks: 30 },
+  { id: "koenig-in-preussen", minBlocks: 30 },
+  { id: "soldatenkoenig", minBlocks: 30 },
+  { id: "friedrich-ii-schlesien", minBlocks: 30 },
+  { id: "sanssouci", minBlocks: 30 },
+  { id: "siebenjaehriger-krieg", minBlocks: 30 },
+  { id: "aufklaerung-deutschland", minBlocks: 30 },
+  { id: "kant", minBlocks: 30 },
+  { id: "ende-altes-reich", minBlocks: 30 },
+  { id: "befreiungskriege", minBlocks: 30 },
+  { id: "leipzig-1813", minBlocks: 30 },
+  { id: "deutscher-bund", minBlocks: 30 },
+  { id: "karlsbader-beschluesse", minBlocks: 30 },
+  { id: "revolution-1848", minBlocks: 30 },
+  { id: "paulskirche", minBlocks: 30 },
+  { id: "bismarck-einigung", minBlocks: 30 },
+  { id: "reichsgruendung-1871", minBlocks: 30 },
+  { id: "industrie-sozialstaat", minBlocks: 30 },
+  { id: "sozialgesetzgebung", minBlocks: 30 },
+  { id: "kulturkampf-sozialistengesetz", minBlocks: 30 },
+  { id: "wilhelminisches-zeitalter", minBlocks: 30 },
+  { id: "flottenpolitik", minBlocks: 30 },
+  { id: "kolonialismus", minBlocks: 30 },
+  { id: "herero-nama", minBlocks: 30 },
+  { id: "weg-weltkrieg", minBlocks: 30 },
+  { id: "erster-weltkrieg", minBlocks: 30 },
+  { id: "novemberrevolution", minBlocks: 30 },
+  { id: "weimarer-verfassung", minBlocks: 30 },
+  { id: "versailles", minBlocks: 30 },
+  { id: "dolchstosslegende", minBlocks: 30 },
+  { id: "krisenjahre-weimar", minBlocks: 30 },
+  { id: "hyperinflation-1923", minBlocks: 30 },
+  { id: "goldene-zwanziger", minBlocks: 30 },
+  { id: "weltwirtschaftskrise", minBlocks: 30 },
+  { id: "zerstoerung-demokratie", minBlocks: 30 },
+  { id: "machtuebertragung-1933", minBlocks: 30 },
+  { id: "ermaechtigungsgesetz", minBlocks: 30 },
+  { id: "diktatur-terror", minBlocks: 30 },
+  { id: "konzentrationslager-frueh", minBlocks: 30 },
+  { id: "judenverfolgung-bis-1939", minBlocks: 30 },
+  { id: "nuernberger-gesetze", minBlocks: 30 },
+  { id: "zweiter-weltkrieg", minBlocks: 30 },
+  { id: "holocaust", minBlocks: 30 },
+  { id: "kriegsende-verantwortung", minBlocks: 30 },
+  { id: "besatzung", minBlocks: 30 },
+  { id: "luftbruecke", minBlocks: 30 },
+  { id: "mauer", minBlocks: 30 },
+  { id: "friedliche-revolution", minBlocks: 30 },
+  { id: "einigungsvertrag", minBlocks: 30 },
+  { id: "hauptstadtbeschluss", minBlocks: 30 },
+  { id: "berliner-republik", minBlocks: 30 },
+  { id: "reformen-90er", minBlocks: 30 },
+  { id: "maastricht-euro", minBlocks: 30 },
+  { id: "eu-erweiterung", minBlocks: 30 },
+  { id: "migration-gesellschaft", minBlocks: 30 },
+  { id: "energiewende-klima", minBlocks: 30 },
+  { id: "aussenpolitik-nach-1990", minBlocks: 30 },
 ];
 
 function findCachedArticle(eras, id) {
@@ -72,14 +166,15 @@ function hasStaleFigureAssets(eras) {
       }
     }
   }
-  return RICH_SEO_GUARDS.some(({ id }) => {
-    const cached = findCachedArticle(eras, id);
-    const shipped = findCachedArticle(ERAS, id);
-    if (!cached || !shipped) return false;
-    const a = figureSrcs(cached).join("|");
-    const b = figureSrcs(shipped).join("|");
-    return a !== b;
-  });
+  // Compare every shipped article's figures to cache (not only RICH_SEO_GUARDS).
+  for (const era of ERAS || []) {
+    for (const shipped of era.articles || []) {
+      const cached = findCachedArticle(eras, shipped.id);
+      if (!cached) continue;
+      if (figureSrcs(cached).join("|") !== figureSrcs(shipped).join("|")) return true;
+    }
+  }
+  return false;
 }
 
 function hasStaleSeoArticles(eras) {

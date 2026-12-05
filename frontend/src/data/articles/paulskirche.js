@@ -13,9 +13,9 @@ export const ARTICLE_PAULSKIRCHE = {
     title: "Paulskirche 1848/49: Nationalversammlung | Deutsche Eroberung",
     description:
       "Paulskirche Frankfurt: Nationalversammlung 1848/49, Grundrechte, Reichsverfassung und Scheitern – Kernfakten.",
-    image: "/articles/paulskirche/hero.svg",
+    image: "/articles/paulskirche/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war die Paulskirchenversammlung?",
@@ -40,12 +40,33 @@ export const ARTICLE_PAULSKIRCHE = {
   },
   blocks: [
     {
-      type: "p",
-      text: "In der **Paulskirche** zu **Frankfurt** versammelt sich 1848 zum ersten Mal ein gewähltes deutsches Nationalparlament – ein Meilenstein, der dennoch scheitert.",
+      type: "figure",
+      src: "/articles/paulskirche/hero.jpg",
+      alt: "Paulskirche Frankfurt: Nationalversammlung 1848/49",
+      width: 1200,
+      height: 675,
+      caption: "Mai 1848 – erstes gewähltes deutsches Nationalparlament.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Vertiefung zur [Revolution 1848/49](/spiel/epoche/epoche-06/artikel/revolution-1848).",
+      text: "In der **Paulskirche** zu **Frankfurt** versammelt sich 1848 zum ersten Mal ein gewähltes deutsches Nationalparlament – ein **Meilenstein**, der dennoch **1849** scheitert.",
+    },
+    {
+      type: "p",
+      text: "Vertiefung zur [Revolution 1848/49](/spiel/epoche/epoche-06/artikel/revolution-1848) in der [Saison Napoleon & Deutsche Einigung](/spiel/epoche/epoche-06).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Siemann, W.: Die deutsche Revolution von 1848/49 (1985)** und **Nipperdey, T.: Deutsche Geschichte 1800–1866 (1983)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Frankfurt Paulskirche** – **Mai 1848** – **Grundrechte & Reichsverfassung** – **kleindeutsch vs. großdeutsch** – **keine Heeresgewalt** – **1849 Scheitern**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Paulskirche 1848/49** ≠ **Versailles 1871** (Kaiserproklamation) ≠ **Reichstag Berlin** (späteres Kaiserreich) ≠ **Karlsbad 1819**.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Paulskirche" },
     {
@@ -62,31 +83,117 @@ export const ARTICLE_PAULSKIRCHE = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/paulskirche/steckbrief.jpg",
+      alt: "Steckbrief Paulskirche: Nationalversammlung Frankfurt 1848",
+      width: 1200,
+      height: 675,
+      caption: "Daten zur Frankfurter Nationalversammlung.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "Abgeordnete kamen aus den Staaten des Deutschen Bundes; die Wahl war für damalige Verhältnisse fortschrittlich, aber nicht allgemein und gleich im heutigen Sinn.",
+      text: "Abgeordnete kamen aus den Staaten des **Deutschen Bundes**; die Wahl war für damalige Verhältnisse fortschrittlich, aber nicht **allgemein und gleich** im heutigen Sinn.",
+    },
+    {
+      type: "p",
+      text: "**Heinrich von Gagern** wurde Präsident der Versammlung – liberal, aber auf Kompromiss mit den Fürsten bedacht.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wo? → **Paulskirche, Frankfurt** – nicht Versailles, nicht Sedan, nicht Königsberg.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann Beginn? → **Mai 1848** – nach der Märzrevolution, nicht 1815 oder 1871.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **Frankfurt** · **Mai 1848** · **Grundrechte & Verfassung** · **Scheitern 1849 (Machtfrage)**.",
     },
     { type: "h2", id: "arbeit", text: "Grundrechte und Verfassung" },
+    {
+      type: "figure",
+      src: "/articles/paulskirche/arbeit.jpg",
+      alt: "Arbeit der Nationalversammlung: Grundrechte und Reichsverfassung 1849",
+      width: 1200,
+      height: 675,
+      caption: "Verfassungsarbeit – liberaler Kompromiss.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Die Versammlung verabschiedete einen **Grundrechtskatalog** (u. a. Presse-, Meinungs- und Glaubensfreiheit) und arbeitete eine **Reichsverfassung** aus.",
     },
     {
       type: "p",
-      text: "Geplant war ein erblicher Kaiser mit konstitutioneller Einbindung und einem Reichstag – ein Kompromiss zwischen Monarchie und Parlament.",
+      text: "Geplant war ein **erblicher Kaiser** mit konstitutioneller Einbindung und einem **Reichstag** – ein Kompromiss zwischen Monarchie und Parlament, nicht reine Republik.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was erarbeitete sie? → **Grundrechte und Reichsverfassung** – nicht nur Rheinbund oder Goldene Bulle.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Einigungskonflikt? → **kleindeutsch vs. großdeutsch** – mit oder ohne Österreich im Reich.",
+    },
+    {
+      type: "p",
+      text: "Die **Reichsverfassung von 1849** blieb historisch wichtig als **Vorbild** späterer Verfassungen, auch wenn sie nicht durchgesetzt wurde.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "**Paulskirchenverfassung 1849** (gescheitert) ≠ **Reichsverfassung 1871** (Bismarcksches Kaiserreich) – ähnliche Begriffe, anderer Kontext.",
+    },
+    {
+      type: "p",
+      text: "Kleindeutsch: **Kaiserwürde** sollte **Friedrich Wilhelm IV.** von Preußen angeboten werden – er lehnte ab, weil er die Krone nicht vom Parlament annehmen wollte.",
     },
     { type: "h2", id: "machtfrage", text: "Die Machtfrage" },
     {
+      type: "figure",
+      src: "/articles/paulskirche/machtfrage.jpg",
+      alt: "Machtfrage Paulskirche: keine Kontrolle über Heer und Verwaltung",
+      width: 1200,
+      height: 675,
+      caption: "Parlament ohne Machtmittel – Abhängigkeit von den Fürsten.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "Ohne eigenes Heer und ohne gesicherte Verwaltung blieb die Paulskirche auf die Einzelstaaten angewiesen. **Österreich** und **Preußen** verfolgten eigene Interessen.",
+      text: "Ohne eigenes **Heer** und ohne gesicherte **Verwaltung** blieb die Paulskirche auf die Einzelstaaten angewiesen. **Österreich** und **Preußen** verfolgten eigene Interessen.",
     },
     {
       type: "p",
       text: "Die **kleindeutsche** Mehrheit wollte Preußen die Kaiserwürde antragen – und scheiterte an **Friedrich Wilhelm IV.**",
     },
+    {
+      type: "p",
+      text: "Quiz: Was fehlte? → **Eigene Macht über Heer und Verwaltung** – nicht „nur Bücher“ oder „nur eine Flagge“.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann scheiterte das Projekt praktisch? → **1849** – Ablehnung der Krone und Niederschlagung.",
+    },
+    {
+      type: "p",
+      text: "Wem Kaiserwürde kleindeutsch? → **König von Preußen** – Friedrich Wilhelm IV.",
+    },
+    {
+      type: "callout",
+      title: "Symbol und Realität",
+      text: "Die Paulskirche bleibt **Symbol** für Freiheit und Einheit – die **Realität** 1871 kam über Kriege und Fürsten unter [Bismarck](/spiel/epoche/epoche-06/artikel/bismarck-einigung).",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
       text: "Die Paulskirche blieb Symbol für Freiheit und Einheit. Zurück zur [Revolution 1848/49](/spiel/epoche/epoche-06/artikel/revolution-1848).",
+    },
+    {
+      type: "p",
+      text: "Drei Quiz-Punkte: **Frankfurt** – **Grundrechte** – **1849 Machtfrage**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

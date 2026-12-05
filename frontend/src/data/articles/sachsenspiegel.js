@@ -13,9 +13,9 @@ export const ARTICLE_SACHSENSPIEGEL = {
     title: "Sachsenspiegel: Eike von Repgow & deutsches Recht | Deutsche Eroberung",
     description:
       "Der Sachsenspiegel des Eike von Repgow (um 1220–1235): Gewohnheitsrecht auf Deutsch, bebilderte Handschriften und Nachwirkung bis ins 19. Jahrhundert.",
-    image: "/articles/sachsenspiegel/hero.svg",
+    image: "/articles/sachsenspiegel/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was ist der Sachsenspiegel?",
@@ -40,12 +40,29 @@ export const ARTICLE_SACHSENSPIEGEL = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/sachsenspiegel/hero.jpg",
+      alt: "Der Sachsenspiegel: Eike von Repgow und deutsches Gewohnheitsrecht im Mittelalter",
+      width: 1200,
+      height: 675,
+      caption: "Eike von Repgow um 1220–1235 – Recht auf Deutsch.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "Während Rudolf von Habsburg das Königtum neu ordnet, gehört zur gleichen Epoche ein älteres, aber lange wirksames Werk: der **Sachsenspiegel**. Er ist kein Reichsgesetz, sondern eine Aufzeichnung von **Gewohnheitsrecht**.",
+      text: "Während [Rudolf von Habsburg](/spiel/epoche/epoche-03/artikel/rudolf) das Königtum neu ordnet, gehört zur gleichen Epoche ein älteres, aber lange wirksames Werk: der **Sachsenspiegel**. Er ist kein Reichsgesetz, sondern eine Aufzeichnung von **Gewohnheitsrecht**.",
     },
     {
       type: "p",
       text: "Vertiefung zu Folge 1 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03), Parent-Thema [Rudolf I. von Habsburg](/spiel/epoche/epoche-03/artikel/rudolf).",
+    },
+    {
+      type: "p",
+      text: "Die Heidelberg-Nachkopie **Cod. Pal. germ. 164** ist weltweit eines der bekanntesten bebilderten Exemplare. Für Quiz und Unterricht gilt der Stub des Lexikons.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Eike von Repgow** – **1220–1235** – **deutsch** statt Latein – **bebilderte Handschriften** – Nachwirkung bis **19. Jh.**",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Sachsenspiegel" },
     {
@@ -63,7 +80,16 @@ export const ARTICLE_SACHSENSPIEGEL = {
     },
     {
       type: "p",
+      text: "Quiz-Fallen: Autor = **Eike von Repgow**, nicht Walther, nicht Einhard; nicht **gedruckt** (Buchdruck erst Gutenberg); nicht **päpstliches** Reichsgesetz.",
+    },
+    {
+      type: "p",
       text: "„Spiegel“ heißt: Das Buch will das Recht **abbilden**, das man ohnehin übt – nicht ein neues Gesetz „erfinden“.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: Eike von Repgow · 1220–1235 · Deutsch · bebilderte Handschriften.",
     },
     { type: "h2", id: "eike", text: "Eike von Repgow" },
     {
@@ -74,16 +100,55 @@ export const ARTICLE_SACHSENSPIEGEL = {
       type: "p",
       text: "Der Text steht in der Tradition mündlich und lokal geübten Rechts. Die Schriftform macht Regeln vergleichbarer und lehrbarer – ein Schritt von Brauch zu Buch.",
     },
+    {
+      type: "p",
+      text: "**Gewohnheitsrecht** gilt durch Übung und Überlieferung in einer Landschaft. Eike dokumentiert das sächsische Recht – er erfindet es nicht als Gesetzgeber im modernen Sinn.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Autor = **Eike von Repgow**, Zeit = **1220–1235**, Aufzeichnung = **sächsisches Gewohnheitsrecht**.",
+    },
     { type: "h2", id: "deutsch", text: "Erstmals auf Deutsch" },
     {
-      type: "p",
-      text: "Das Neue: Der Sachsenspiegel entsteht **in deutscher Sprache**. Rechtsbücher waren sonst meist **lateinisch**. Damit wird Recht für eine breitere Schicht von Hörern und Lesern zugänglich, die Latein nicht beherrschen.",
+      type: "figure",
+      src: "/articles/sachsenspiegel/deutsch.jpg",
+      alt: "Sachsenspiegel in deutscher Sprache: Rechtsbuch statt lateinischer Gelehrtensprache",
+      width: 1200,
+      height: 675,
+      caption: "Neuheit: Recht auf Deutsch statt in Latein.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
-      text: "Quiz-Kern: Autor = **Eike von Repgow**, Neuheit = **auf Deutsch geschrieben**.",
+      text: "Das Neue: Der Sachsenspiegel entsteht **in deutscher Sprache**. Rechtsbücher waren sonst meist **lateinisch** – wie an den [Universitäten](/spiel/epoche/epoche-03/artikel/universitaeten) später gelehrt wird.",
+    },
+    {
+      type: "p",
+      text: "Damit wird Recht für eine breitere Schicht von Hörern und Lesern zugänglich, die Latein nicht beherrschen. Volks- und Landessprache treten neben die Gelehrtensprache.",
+    },
+    {
+      type: "p",
+      text: "Das ist keine „Druck“-Neuheit – Gutenberg kommt erst im 15. Jahrhundert. Die Sprachwahl ist der dokumentierte Durchbruch im 13. Jahrhundert.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Kern: Autor = **Eike von Repgow**, Neuheit = **auf Deutsch geschrieben**, sonstige Rechtsbücher meist = **Latein**.",
+    },
+    {
+      type: "callout",
+      title: "Sprache merken",
+      text: "Sachsenspiegel = Deutsch. Spätere Universitätslehre = meist Latein. Zwei Ebenen – beide prüfungsrelevant.",
     },
     { type: "h2", id: "handschriften", text: "Bebilderte Handschriften" },
+    {
+      type: "figure",
+      src: "/articles/sachsenspiegel/handschriften.jpg",
+      alt: "Bebilderte Sachsenspiegel-Handschriften: Bilder erklären Rechtsvorstellungen",
+      width: 1200,
+      height: 675,
+      caption: "Bilder als Didaktik: Recht sichtbar machen.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**Bebilderte Handschriften** zeigen, wie Recht damals verstanden wurde. Bilder erklären Verfahren, Stände und Streitfälle – visuelle Didaktik vor dem Buchdruck.",
@@ -93,23 +158,48 @@ export const ARTICLE_SACHSENSPIEGEL = {
       text: "Ein bekanntes Exemplar verwahrt die Universitätsbibliothek Heidelberg (**Cod. Pal. germ. 164**). Die Bilder sind keine Dekoration allein: Sie transportieren Rechtsvorstellungen der Zeit.",
     },
     {
+      type: "p",
+      text: "Stände, Gerichtsabläufe und Sachverhalte werden anschaulich – ähnlich wie später Holzschnitte Werke erklären, aber hier in teurer Handschrift.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Bilder zeigen **Rechtsvorstellungen** – keine Landkarten, keine Kochrezepte, keine Sternbilder.",
+    },
+    {
       type: "callout",
       title: "Bilder = Rechtsverständnis",
       text: "Im Quiz: Bebilderte Handschriften zeigen Rechtsvorstellungen – keine Landkarten, Kochrezepte oder Sternbilder.",
     },
     { type: "h2", id: "nachwirkung", text: "Nachwirkung bis ins 19. Jahrhundert" },
     {
+      type: "figure",
+      src: "/articles/sachsenspiegel/nachwirkung.jpg",
+      alt: "Nachwirkung des Sachsenspiegels: Rechtsbuch mit langem Einfluss bis ins 19. Jahrhundert",
+      width: 1200,
+      height: 675,
+      caption: "Lange Nachwirkung im Rechtsraum Sachsens.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Der Sachsenspiegel wirkte in Teilen **bis ins 19. Jahrhundert** nach. Er blieb Bezugspunkt für Rechtspraxis und Rechtsgeschichte – weit über das Mittelalter hinaus.",
     },
     {
       type: "p",
-      text: "Er galt nicht „in ganz Europa“ und stammte nicht vom Papst. Sein Raum ist der sächsisch geprägte Rechtskreis und dessen Ausstrahlung.",
+      text: "Er galt nicht „in ganz Europa“ und stammte nicht vom Papst. Sein Raum ist der sächsisch geprägte Rechtskreis und dessen Ausstrahlung – nicht ein universales Kirchengesetz.",
+    },
+    {
+      type: "p",
+      text: "Für die Einordnung: Rudolf und Karl IV. regieren später im Reich; der Sachsenspiegel ist älter als Rudolfs Wahl, aber Teil derselben Saison als Rechtszeugnis.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Nachwirkung = **bis ins 19. Jahrhundert** (in Teilen), nicht nur ein Jahr oder nur bis 1273.",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Zurück zur Politik: [Rudolf I.](/spiel/epoche/epoche-03/artikel/rudolf) und die Habsburger. Später setzen Universitäten und Buchdruck neue Formen der Wissensverbreitung – Folge 5 und 6 dieser Saison.",
+      text: "Zurück zur Politik: [Rudolf I.](/spiel/epoche/epoche-03/artikel/rudolf) und die Habsburger. Später setzen Universitäten und [Gutenberg](/spiel/epoche/epoche-03/artikel/gutenberg) neue Formen der Wissensverbreitung – Folge 5 und 6 dieser Saison.",
     },
     {
       type: "p",

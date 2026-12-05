@@ -3,7 +3,7 @@ import Layout from "@/components/Layout";
 import { RequireAuth } from "@/components/RequireAuth";
 import { RequireAdmin } from "@/components/RequireAdmin";
 import { ReaderShell } from "@/components/site/reader-shell";
-import { SHOP_ENABLED } from "@/lib/features";
+import { REDAKTION_ENABLED, SHOP_ENABLED } from "@/lib/features";
 import Landing from "@/pages/Landing";
 import Legal from "@/pages/Legal";
 import Learn from "@/pages/Learn";
@@ -23,8 +23,11 @@ import Auth from "@/pages/Auth";
 
 function LegacyRedirect() {
   const { pathname, search } = useLocation();
-  const target = pathname === "/admin" ? "/spiel/redaktion" : `/spiel${pathname}`;
-  return <Navigate to={`${target}${search}`} replace />;
+  if (pathname === "/admin") {
+    const target = REDAKTION_ENABLED ? "/spiel/redaktion" : "/spiel";
+    return <Navigate to={`${target}${search}`} replace />;
+  }
+  return <Navigate to={`/spiel${pathname}${search}`} replace />;
 }
 
 function AppShop({ embedded }) {
@@ -94,7 +97,11 @@ export function AppRoutes() {
             <Route path="shop/:slug" element={<Navigate to="/spiel" replace />} />
           </>
         )}
-        <Route path="redaktion" element={<RequireAdmin><Admin /></RequireAdmin>} />
+        {REDAKTION_ENABLED ? (
+          <Route path="redaktion" element={<RequireAdmin><Admin /></RequireAdmin>} />
+        ) : (
+          <Route path="redaktion" element={<Navigate to="/spiel" replace />} />
+        )}
       </Route>
 
       <Route path="/spiel/epoche/:eraId/quest/:questId" element={<Protected><QuestPage /></Protected>} />

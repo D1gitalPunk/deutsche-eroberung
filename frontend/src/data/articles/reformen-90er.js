@@ -13,9 +13,9 @@ export const ARTICLE_REFORMEN_90ER = {
     title: "Reformen 1990er 2000er Agenda 2010 | Deutsche Eroberung",
     description:
       "Treuhand, Aufbau Ost und Agenda 2010 / Hartz-Reformen – faktischer Überblick zu Reformen der 1990er und 2000er Jahre.",
-    image: "/articles/reformen-90er/hero.svg",
+    image: "/articles/reformen-90er/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Welche Reformen prägten die 1990er und 2000er?",
@@ -40,12 +40,33 @@ export const ARTICLE_REFORMEN_90ER = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/reformen-90er/hero.jpg",
+      alt: "Reformen der 1990er und 2000er: Aufbau Ost und Arbeitsmarkt",
+      width: 1200,
+      height: 675,
+      caption: "Umbau Ost – später Agenda 2010.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Die [Berliner Republik](/spiel/epoche/epoche-11/artikel/berliner-republik) war innenpolitisch von **Umbau** und **Reformdruck** geprägt – zuerst im Osten, später bundesweit am Arbeitsmarkt.",
     },
     {
       type: "p",
       text: "Vertiefung zu Folge 2; Darstellung bleibt faktisch und überblicksartig.",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **bpb: Treuhandanstalt; Agenda 2010**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Treuhand** – **Aufbau Ost** – **hohe AL Ost** – **Agenda 2010 ab 2003** – **Hartz**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Agenda 2010** ≠ 1990. **Treuhand** ≠ Euro. **Hartz** ≠ Parteipolemik hier – Fakten zuerst.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Reformen 1990–2010" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_REFORMEN_90ER = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/reformen-90er/steckbrief.jpg",
+      alt: "Steckbrief Reformen 1990–2010: Treuhand und Agenda",
+      width: 1200,
+      height: 675,
+      caption: "Zwei Phasen – Ostumbau und Sozialreform.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Bewertungen der Reformen sind bis heute umstritten; hier stehen Daten und Begriffe im Vordergrund.",
     },
+    {
+      type: "p",
+      text: "Quiz: Aufgabe der Treuhand? → **Privatisierung und Abwicklung volkseigener Betriebe**. Quiz: Agenda ab? → **2003**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **Treuhand** · **Aufbau Ost** · **Agenda 2010** · **Hartz**.",
+    },
+    {
+      type: "p",
+      text: "Lehrbuchton: Begriffe und Daten – keine Kampagnensprache.",
+    },
     { type: "h2", id: "aufbau-ost", text: "Treuhand und Aufbau Ost" },
+    {
+      type: "figure",
+      src: "/articles/reformen-90er/aufbau-ost.jpg",
+      alt: "Aufbau Ost: Transfers und Umbau in den neuen Ländern",
+      width: 1200,
+      height: 675,
+      caption: "Aufbau und Brüche zugleich.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Die **Treuhandanstalt** sollte volkseigene Betriebe der DDR **privatisieren** oder abwickeln. Viele Betriebe schlossen; die Arbeitslosigkeit in den neuen Ländern stieg stark.",
@@ -74,7 +126,29 @@ export const ARTICLE_REFORMEN_90ER = {
       type: "p",
       text: "**Aufbau Ost** fasst Transfers, Infrastruktur und Förderprogramme zusammen. Gleichzeitig blieben wirtschaftliche Unterschiede zwischen Ost und West lange sichtbar.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was meint Aufbau Ost? → **Transfers und Aufbauleistungen in den neuen Ländern**. Quiz: Problem? → **Hohe Arbeitslosigkeit**.",
+    },
+    {
+      type: "callout",
+      title: "Bilanz",
+      text: "Modernisierung und Arbeitsplatzverlust lagen oft eng beieinander.",
+    },
+    {
+      type: "p",
+      text: "Die Treuhand blieb politisch umstritten – hier zählen Auftrag und Folgen, nicht Schlagworte.",
+    },
     { type: "h2", id: "agenda", text: "Agenda 2010 und Hartz-Reformen" },
+    {
+      type: "figure",
+      src: "/articles/reformen-90er/agenda.jpg",
+      alt: "Agenda 2010 und Hartz-Reformen: Arbeitsmarkt und Grundsicherung",
+      width: 1200,
+      height: 675,
+      caption: "Arbeitsmarktumbau der 2000er – faktisch.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Ab **2003** bündelte die **Agenda 2010** Reformen zu Arbeitsmarkt, Sozialhilfe und Wirtschaft. Die **Hartz-Gesetze** veränderten Vermittlung, Zumutbarkeit und Grundsicherung (u. a. Zusammenlegung von Arbeitslosen- und Sozialhilfe).",
@@ -83,10 +157,27 @@ export const ARTICLE_REFORMEN_90ER = {
       type: "p",
       text: "Ziel laut Regierung war die Senkung der Arbeitslosigkeit und die Modernisierung des Sozialstaats; Kritik betraf soziale Härten und Stigmatisierung.",
     },
+    {
+      type: "p",
+      text: "Quiz: Hartz-Gesetze? → **Arbeitsmarkt- und Sozialreformen**. Quiz: Was veränderten sie u. a.? → **Arbeitsvermittlung und Grundsicherung**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wie behandeln? → **Faktisch und überblicksartig**.",
+    },
+    {
+      type: "callout",
+      title: "Ton",
+      text: "Daten und Begriffe – keine Parteipolemik.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
       text: "Folge 3: [Maastricht und Euro](/spiel/epoche/epoche-11/artikel/maastricht-euro) – europäische Integration der 1990er/2000er.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Treuhand** – **Agenda 2010** – **Hartz**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

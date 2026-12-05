@@ -13,9 +13,9 @@ export const ARTICLE_DOLCHSTOSSLEGENDE = {
     title: "Dolchstoßlegende kritisch einordnen | Deutsche Eroberung",
     description:
       "Was die Dolchstoßlegende behauptete, warum sie falsch ist und wie sie die Weimarer Republik belastete – Kernfakten zur kritischen Einordnung.",
-    image: "/articles/dolchstosslegende/hero.svg",
+    image: "/articles/dolchstosslegende/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war die Dolchstoßlegende?",
@@ -40,12 +40,33 @@ export const ARTICLE_DOLCHSTOSSLEGENDE = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/dolchstosslegende/hero.jpg",
+      alt: "Dolchstoßlegende kritisch: widerlegte Propaganda gegen die Republik",
+      width: 1200,
+      height: 675,
+      caption: "Eine Lüge mit politischer Sprengkraft – klar widerlegt.",
+      credit: "Illustration · Deutsche Eroberung · kritische Einordnung",
+    },
+    {
       type: "p",
       text: "Die **Dolchstoßlegende** ist eine der wirkmächtigsten Lügen der Nachkriegszeit. Sie muss klar als **Propaganda** und als **Geschichtsfälschung** eingeordnet werden.",
     },
     {
       type: "p",
       text: "Vertiefung zu [Versailles & Nachkrieg](/spiel/epoche/epoche-08/artikel/versailles).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Barth, B.: Dolchstoßlegenden und politische Desintegration (2003)** und **Winkler, H. A.: Weimar 1918–1933 (1993)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Behauptung falsch** – **Heer 1918 erschöpft** – **Feindbilder Republik/Linke** – **oft antisemitisch** – **Delegitimierung**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: Die Legende ist **nicht** „umstrittene Meinung“, sondern **widerlegt**. **Novemberverbrecher** = Schimpfwort, kein historischer Fachbegriff.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Dolchstoßlegende" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_DOLCHSTOSSLEGENDE = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/dolchstosslegende/steckbrief.jpg",
+      alt: "Steckbrief Dolchstoßlegende: Behauptung widerlegt, politische Wirkung",
+      width: 1200,
+      height: 675,
+      caption: "Fakten gegen Mythos – fürs Quiz und für die Erinnerung.",
+      credit: "Illustration · Deutsche Eroberung · kritische Einordnung",
+    },
+    {
       type: "p",
       text: "Bereits 1919 wurde die Erzählung öffentlich gepflegt. Sie verband sich mit dem Kampf gegen Versailles und gegen die „Novemberverbrecher“.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was behauptete die Legende? → **Heer unbesiegt, von der Heimat verraten**. Quiz: Historiker-Bewertung? → **Falsch / widerlegt**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Drei Sätze: **Was behauptet?** · **Warum falsch?** · **Wozu politisch genutzt?**",
+    },
+    {
+      type: "p",
+      text: "Teile der OHL hatten die Niederlage vorbereitet und wollten die Verantwortung abschieben. Die Legende war strategisch – nicht naiv.",
+    },
     { type: "h2", id: "behauptung", text: "Was wurde behauptet?" },
+    {
+      type: "figure",
+      src: "/articles/dolchstosslegende/behauptung.jpg",
+      alt: "Propagandabehauptung der Dolchstoßlegende kritisch dargestellt",
+      width: 1200,
+      height: 675,
+      caption: "Die Behauptung – nicht die Wahrheit.",
+      credit: "Illustration · Deutsche Eroberung · kritische Einordnung",
+    },
     {
       type: "p",
       text: "Laut Legende sei das deutsche Heer **im Feld ungeschlagen** gewesen. Die Niederlage komme von einem **„Dolchstoß“** der Heimat: Revolution, Streiks, Sozialisten – oft mit **antisemitischen** Unterstellungen.",
@@ -74,7 +126,33 @@ export const ARTICLE_DOLCHSTOSSLEGENDE = {
       type: "p",
       text: "So wurde die Schuld von Militärführung und Kriegsrealität auf die junge Demokratie und ihre Unterstützer verschoben.",
     },
+    {
+      type: "p",
+      text: "Das Bild vom „Dolch im Rücken“ war eingängig und giftig. Es erklärte nicht den Krieg – es suchte Sündenböcke.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann verbreitet? → **ab 1918/19**. Quiz: Wen machte Propaganda verantwortlich? → **Republik, Linke – oft antisemitisch aufgeladen**.",
+    },
+    {
+      type: "callout",
+      title: "Warnung",
+      text: "Die Legende **wiederholen** ohne Einordnung reproduziert Hetze. Immer: **Behauptung → Widerlegung → Wirkung**.",
+    },
+    {
+      type: "p",
+      text: "Auch das Schimpfwort **„Novemberverbrecher“** gehört in diesen Zusammenhang: Revolution und Waffenstillstand wurden kriminalisiert.",
+    },
     { type: "h2", id: "einordnung", text: "Kritische Einordnung" },
+    {
+      type: "figure",
+      src: "/articles/dolchstosslegende/einordnung.jpg",
+      alt: "Kritische Einordnung: militärische Erschöpfung 1918 widerlegt den Mythos",
+      width: 1200,
+      height: 675,
+      caption: "1918: Erschöpfung und Zusammenbruch – nicht „unbesiegt“.",
+      credit: "Illustration · Deutsche Eroberung · kritische Einordnung",
+    },
     {
       type: "p",
       text: "Historisch war die deutsche Lage **1918** militärisch und wirtschaftlich aussichtslos: Erschöpfung, Materialüberlegenheit der Entente, Zusammenbruch der Verbündeten. Der Waffenstillstand folgte auf eine reale Niederlage.",
@@ -83,10 +161,31 @@ export const ARTICLE_DOLCHSTOSSLEGENDE = {
       type: "p",
       text: "Die Dolchstoßlegende ist daher **keine Erklärung**, sondern **Propaganda**. Sie untergrub Vertrauen in die Republik und bereitete den Boden für weitere rechte Gewalt und Hetze.",
     },
+    {
+      type: "p",
+      text: "Hindenburg und andere griffen das Narrativ öffentlich auf. Die Wirkung reichte weit über 1919 hinaus – bis in die Sprache der Feinde der Demokratie.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was war 1918 militärisch real? → **Erschöpfung und drohender Zusammenbruch**. Quiz: Politischer Zweck? → **Delegitimierung der Weimarer Republik**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Schimpfwort der Rechten? → **„Novemberverbrecher“**. Quiz: Parent-Thema? → **Versailles & Nachkrieg**.",
+    },
+    {
+      type: "callout",
+      title: "Parent-Thema",
+      text: "Gehört zu **[Versailles & Nachkrieg](/spiel/epoche/epoche-08/artikel/versailles)** – Vertiefung Folge 2.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Zurück zu [Versailles](/spiel/epoche/epoche-08/artikel/versailles). Folge 3: Putschversuche und Hyperinflation 1923.",
+      text: "Zurück zu [Versailles](/spiel/epoche/epoche-08/artikel/versailles). Folge 3: [Krisenjahre](/spiel/epoche/epoche-08/artikel/krisenjahre-weimar).",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Behauptung** – **widerlegt (1918)** – **Delegitimierung**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

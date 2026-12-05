@@ -13,9 +13,9 @@ export const ARTICLE_PEST = {
     title: "Schwarzer Tod 1348/49: Pest im Reich | Deutsche Eroberung",
     description:
       "Die große Pest 1347–1351: Ankunft 1348/49 im Reich, etwa ein Drittel Tote in Europa, Geißlerbewegung und steigende Löhne bei Arbeitskräftemangel.",
-    image: "/articles/pest/hero.svg",
+    image: "/articles/pest/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war der Schwarze Tod?",
@@ -40,12 +40,29 @@ export const ARTICLE_PEST = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Mitten in der Zeit Karls IV. und der Hanse trifft Europa eine Katastrophe: die **Pest**. Der **Schwarze Tod** (1347–1351) verändert demographische und wirtschaftliche Verhältnisse tief.",
+      type: "figure",
+      src: "/articles/pest/hero.jpg",
+      alt: "Schwarzer Tod 1348/49: Pestwelle, Geißler und wirtschaftliche Folgen im Reich",
+      width: 1200,
+      height: 675,
+      caption: "1348/49 – etwa ein Drittel – Geißler und Löhne.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Folge 4 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03). Die gewalttätige Folge für jüdische Gemeinden: [Pestpogrome](/spiel/epoche/epoche-03/artikel/pogrome).",
+      text: "Mitten in der Zeit [Karl IV.](/spiel/epoche/epoche-03/artikel/karl-iv) und der [Hanse](/spiel/epoche/epoche-03/artikel/hanse) trifft Europa eine Katastrophe: die **Pest**. Der **Schwarze Tod** (1347–1351) verändert demographische und wirtschaftliche Verhältnisse tief.",
+    },
+    {
+      type: "p",
+      text: "Folge 4 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03). Die gewaltsame Folge für jüdische Gemeinden behandelt der Artikel [Pestpogrome](/spiel/epoche/epoche-03/artikel/pogrome) – mit klarer Trennung von Seuche und Hetze.",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Bergdolt, K.: Der Schwarze Tod in Europa (2017)**. Chroniken, Steuerlisten und Friedhöfe helfen, Ausmaß und Folgen zu schätzen – immer mit regionaler Vorsicht.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **1348/49** im Reich – **etwa ein Drittel** in Europa – **Geißler** (Buße) – **Löhne steigen** (Arbeitskräftemangel).",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Schwarzer Tod" },
     {
@@ -61,47 +78,133 @@ export const ARTICLE_PEST = {
         ["Wirtschaft", "Löhne steigen (Arbeitskräftemangel)"],
       ],
     },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **1348/49** ≠ **1356** (Goldene Bulle); Sterblichkeit **ein Drittel** ≠ „fast niemand“ oder „neun Zehntel“; Geißler **heilen nicht** – sie üben Buße.",
+    },
+    {
+      type: "p",
+      text: "Wirtschaft: Löhne **steigen**, nicht sinken. Dörfer **veröden** – keine Hansegründung und keine Universitätsgründung als direkte Lexikon-Antwort auf Pestfolgen im Stub.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: 1348/49 · etwa ein Drittel · Geißler (öffentliche Buße) · steigende Löhne.",
+    },
     { type: "h2", id: "ankunft", text: "1348/49: Die Pest im Reich" },
     {
-      type: "p",
-      text: "Die Pest erreicht **1348/49** das Reich – aus dem **Mittelmeerraum** kommend. In Europa stirbt **etwa ein Drittel** der Bevölkerung; in manchen Städten mehr. Regional ist die Sterblichkeit sehr unterschiedlich.",
+      type: "figure",
+      src: "/articles/pest/ankunft.jpg",
+      alt: "Pest erreicht 1348/49 das Reich aus dem Mittelmeerraum",
+      width: 1200,
+      height: 675,
+      caption: "Ausbreitung aus dem Mittelmeerraum.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
-      text: "Quiz-Kern: Jahr im Reich = **1348/49**, Größenordnung = **ein Drittel** – nicht ein Zehntel und nicht neun Zehntel als Merksatz.",
+      text: "Die Pest erreicht **1348/49** das Reich – aus dem **Mittelmeerraum** kommend. Handelswege und Städte verbinden Südeuropa mit dem Norden; die Welle rollt über Jahr und Region ungleichmäßig.",
+    },
+    {
+      type: "p",
+      text: "In Europa stirbt **etwa ein Drittel** der Bevölkerung; in manchen Städten **mehr**. Regional ist die Sterblichkeit sehr unterschiedlich – ein einzelner Prozentwert für jedes Dorf gilt heute nicht.",
+    },
+    {
+      type: "p",
+      text: "Die Gesamtwelle wird oft **1347–1351** datiert; fürs Reich merken viele Schülerinnen und Schüler **1348/49** als Ankunftszeit – genau das verlangt das Quiz.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Kern: Jahr im Reich = **1348/49**, Größenordnung Europa = **ein Drittel**, Herkunftsrichtung = **Mittelmeerraum** – nicht „aus Amerika“ oder isoliert „aus Island“.",
+    },
+    {
+      type: "p",
+      text: "Die Pest steht zeitlich neben Karl IV. und der Goldenen Bulle, gehört aber **nicht** zu Verfassung oder Königswahl – eigene Folge, eigene Konsequenzen.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "Schwarzer Tod = Pestwelle Mitte 14. Jh. – nicht Schwarze Pest als Alltagswort für jede Krankheit, nicht 1517 (Reformation) oder 1415 (Konzil) als Jahr der Ankunft.",
     },
     { type: "h2", id: "geissler", text: "Die Geißler" },
+    {
+      type: "figure",
+      src: "/articles/pest/geissler.jpg",
+      alt: "Geißlerbewegung: öffentliche Selbstgeißelung als Buße in der Pestzeit",
+      width: 1200,
+      height: 675,
+      caption: "Bußbewegung – keine Seuchenhygiene.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**Geißler** ziehen durch das Land und versuchen, Gottes Strafe durch **öffentliche Selbstgeißelung** abzuwenden. Sie heilen keine Kranken und bauen keine Krankenhäuser – sie üben Buße.",
     },
     {
+      type: "p",
+      text: "Viele Zeitgenossen deuten die Pest als **Strafe Gottes**. Die Geißlerbewegung ist Ausdruck dieser religiösen Krise – nicht moderne Medizin oder Quarantänepolitik.",
+    },
+    {
+      type: "p",
+      text: "Im Multiple-Choice: „Sie geißelten sich öffentlich als Buße“ ist richtig; „Sie heilten Kranke“ oder „Sie bauten Krankenhäuser“ sind bewusste Fallen.",
+    },
+    {
+      type: "p",
+      text: "Geißler ≠ Flagellanten nur als Schulfachbegriff: Im Lexikon und Quiz heißt die Bewegung **Geißler**; Merksatz = öffentliche Buße, nicht Ärzteorden.",
+    },
+    {
       type: "callout",
       title: "Deutung der Zeit",
-      text: "Viele Zeitgenossen deuten die Pest als Strafe Gottes. Die Geißlerbewegung ist Ausdruck dieser religiösen Krise – nicht moderne Seuchenhygiene.",
+      text: "Religiöse Erklärung (Strafe Gottes) prägt Reaktionen – Geißler sind ein sichtbares Zeichen davon. Das ersetzt kein Wissen über Sterblichkeit und Wirtschaft.",
     },
     { type: "h2", id: "folgen", text: "Verödung und steigende Löhne" },
+    {
+      type: "figure",
+      src: "/articles/pest/folgen.jpg",
+      alt: "Folgen der Pest: verödete Dörfer und steigende Löhne",
+      width: 1200,
+      height: 675,
+      caption: "Demographie und Arbeitsmarkt.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Ganze **Dörfer veröden**. Weil Arbeitskräfte fehlen, **steigen die Löhne**. Die Pest hat also nicht „keine Folgen“ und lässt Löhne nicht sinken – der Stub und die Quest nennen den Anstieg klar.",
     },
     {
       type: "p",
-      text: "Demographie und Arbeitsmarkt hängen zusammen: Weniger Menschen auf dem Land und in den Städten bedeuten höhere Nachfrage nach Arbeit.",
+      text: "Demographie und Arbeitsmarkt hängen zusammen: Weniger Menschen auf dem Land und in den Städten bedeuten höhere Nachfrage nach Arbeit – ein Grund für langfristige soziale Spannungen (z. B. Statuten gegen zu hohe Löhne kommen später).",
+    },
+    {
+      type: "p",
+      text: "Quiz: wirtschaftliche Folge = **Löhne steigen, Arbeitskräfte fehlten** – nicht „Löhne sanken stark“ oder „Geld wurde abgeschafft“.",
+    },
+    {
+      type: "p",
+      text: "Verödete Dörfer sind **demographische** Folge; sie sind nicht dasselbe wie Pestpogrome – dazu siehe [Pestpogrome](/spiel/epoche/epoche-03/artikel/pogrome).",
+    },
+    {
+      type: "callout",
+      title: "Stub-Kern",
+      text: "Dörfer veröden + Löhne steigen = Standardpaar in Prüfungen. Umgekehrt zu formulieren ist eine typische Falle.",
     },
     { type: "h2", id: "quellen", text: "Wie wir das wissen" },
     {
       type: "p",
       text: "Vertiefend u. a. **Bergdolt, K.: Der Schwarze Tod in Europa (2017)**. Chroniken, Steuerlisten und Friedhöfe helfen, Ausmaß und Folgen zu schätzen – immer mit regionaler Vorsicht.",
     },
+    {
+      type: "p",
+      text: "Für Spiel und Schule zählen die stabilen Kernfakten: **1348/49**, **ein Drittel**, **Geißler**, **steigende Löhne** – medizinische Erregerkenntnis ist modern, die historische Deutung damals war religiös.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Die Pestwelle geht mit Gewalt gegen Juden einher: [Die Pestpogrome 1348–1350](/spiel/epoche/epoche-03/artikel/pogrome). Später: Universitäten und Konzil.",
+      text: "Die Pestwelle geht mit Gewalt gegen Juden einher: [Die Pestpogrome 1348–1350](/spiel/epoche/epoche-03/artikel/pogrome). Später: [Universitäten](/spiel/epoche/epoche-03/artikel/universitaeten) und [Konzil von Konstanz](/spiel/epoche/epoche-03/artikel/konstanz).",
     },
     {
       type: "p",
-      text: "Drei Punkte: 1348/49; etwa ein Drittel; Geißler und steigende Löhne. Dann: Wissen beweisen.",
+      text: "Drei Punkte: **1348/49**; **etwa ein Drittel**; **Geißler** und **steigende Löhne**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

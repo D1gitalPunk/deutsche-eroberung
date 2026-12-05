@@ -13,9 +13,9 @@ export const ARTICLE_KARL_FELDZUEGE = {
     title: "Karl der Grosse Feldzuege: 774, Awaren, Roland 778 | Deutsche Eroberung",
     description:
       "Karls Eroberungen: Koenig ab 768, Langobarden 774, Awarenreich in den 790ern, Niederlage Roncesvalles 778 und Rolandslied – Feldzugsbogen der Karolingerzeit.",
-    image: "/articles/karl-feldzuege/hero.svg",
+    image: "/articles/karl-feldzuege/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-05",
   },
   takeaways: [
     "Karl wird 768 König (mit Karlmann), ab 771 alleiniger Herrscher.",
@@ -36,12 +36,12 @@ export const ARTICLE_KARL_FELDZUEGE = {
   blocks: [
     {
       type: "figure",
-      src: "/articles/karl-feldzuege/hero.svg",
-      alt: "Illustration: Charlemagne's realm stretching conceptually from Ebro to Elbe",
+      src: "/articles/karl-feldzuege/hero.jpg",
+      alt: "Fränkisches Heer Karls des Großen auf einem Höhenzug über weite Flusslandschaften",
       width: 1200,
       height: 675,
-      caption: "Illustration: Ein Reich waechst – von den Pyrenaeen bis zur Elbe.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "Ein Reich wächst – von den Pyrenäen bis zur Elbe.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -90,12 +90,12 @@ export const ARTICLE_KARL_FELDZUEGE = {
     { type: "h2", id: "langobarden", text: "774: Das Langobardenreich" },
     {
       type: "figure",
-      src: "/articles/karl-feldzuege/langobarden.svg",
-      alt: "Illustration: Fall of Pavia and Lombard kingdom 774",
+      src: "/articles/karl-feldzuege/langobarden.jpg",
+      alt: "Belagerung Pavias 774: fränkisches Heer vor der langobardischen Hauptstadt",
       width: 1200,
       height: 675,
-      caption: "774: Nach der Belagerung Pavias – Karl wird Koenig der Langobarden.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "774: Nach der Belagerung Pavias – Karl wird König der Langobarden.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
@@ -125,12 +125,12 @@ export const ARTICLE_KARL_FELDZUEGE = {
     { type: "h2", id: "roncesvalles", text: "778: Roncesvalles und das Rolandslied" },
     {
       type: "figure",
-      src: "/articles/karl-feldzuege/roncesvalles.svg",
-      alt: "Illustration: Ambush at Roncesvalles 778",
+      src: "/articles/karl-feldzuege/roncesvalles.jpg",
+      alt: "Hinterhalt bei Roncesvalles 778 in einem Pyrenäenpass",
       width: 1200,
       height: 675,
-      caption: "778: Die Nachhut faellt in den Pyrenaeen – Stoff fuer das Rolandslied.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "778: Die Nachhut fällt in den Pyrenäen – Stoff für das Rolandslied.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",

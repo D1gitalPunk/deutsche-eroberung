@@ -13,9 +13,9 @@ export const ARTICLE_DEUTSCHER_BUND = {
     title: "Deutscher Bund & Vormärz 1815–1848 | Deutsche Eroberung",
     description:
       "Wiener Kongress 1815, Deutscher Bund, Burschenschaften, Zensur und Vormärz bis 1848 – Kernfakten zur Epoche vor der Revolution.",
-    image: "/articles/deutscher-bund/hero.svg",
+    image: "/articles/deutscher-bund/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war der Deutsche Bund?",
@@ -27,7 +27,7 @@ export const ARTICLE_DEUTSCHER_BUND = {
     "Deutscher Bund ab 1815: Staatenbund, Vorsitz Österreich.",
     "Burschenschaften forderten Einheit und Freiheit.",
     "Karlsbader Beschlüsse 1819: Zensur und Überwachung.",
-    "Vormärz: Zeit der Repression und wachsenden Opposition bis 1848.",
+    "Vormärz: Zeit der Repression und wachsender Opposition bis 1848.",
   ],
   glossary: [
     { term: "Deutscher Bund", text: "Staatenbund 1815–1866; kein einheitlicher Nationalstaat." },
@@ -40,12 +40,33 @@ export const ARTICLE_DEUTSCHER_BUND = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Nach Napoleon soll Ruhe einkehren – doch viele Deutsche wollen **Einheit** und **Freiheit**. Der **Deutsche Bund** von **1815** ist ein Kompromiss der Fürsten, kein Nationalstaat.",
+      type: "figure",
+      src: "/articles/deutscher-bund/hero.jpg",
+      alt: "Deutscher Bund und Vormärz: Wiener Kongress, Burschenschaften und Zensur",
+      width: 1200,
+      height: 675,
+      caption: "1815–1848 – Staatenbund statt Nationalstaat.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Folge 3 der [Saison Napoleon & Deutsche Einigung](/spiel/epoche/epoche-06). Vertiefung: [Karlsbader Beschlüsse](/spiel/epoche/epoche-06/artikel/karlsbader-beschluesse).",
+      text: "Nach Napoleon soll **Ruhe** einkehren – doch viele Deutsche wollen **Einheit** und **Freiheit**. Der **Deutsche Bund** von **1815** ist ein Kompromiss der **Fürsten**, kein Nationalstaat mit Verfassung für alle.",
+    },
+    {
+      type: "p",
+      text: "Folge 3 der [Saison Napoleon & Deutsche Einigung](/spiel/epoche/epoche-06), nach [Befreiungskriege](/spiel/epoche/epoche-06/artikel/befreiungskriege). Vertiefung: [Karlsbader Beschlüsse](/spiel/epoche/epoche-06/artikel/karlsbader-beschluesse).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Nipperdey, T.: Deutsche Geschichte 1800–1866 (1983)** und **Siemann, W.: Metternich (2016)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Wiener Kongress 1814/15** – **Deutscher Bund 1815** – **Wartburgfest 1817** – **Karlsbad 1819** – **Vormärz bis 1848**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Deutscher Bund 1815** ≠ **Rheinbund 1806** ≠ **Norddeutscher Bund 1867** ≠ **Deutsches Kaiserreich 1871**. **Metternich** (Restauration) ≠ **Bismarck** (Einigung ab 1862) ≠ **Blücher** (Feldzug 1813).",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Deutscher Bund" },
     {
@@ -63,39 +84,150 @@ export const ARTICLE_DEUTSCHER_BUND = {
     },
     {
       type: "p",
-      text: "Rund **35** souveräne Staaten und vier freie Städte gehörten dem Bund an – die genaue Zahl schwankte mit Gebietsänderungen.",
+      text: "Rund **35** souveräne Staaten und vier freie Städte gehörten dem Bund an – die genaue Zahl **schwankte** mit Gebietsänderungen. Es blieb ein **lose** Bündnis, keine föderale Republik.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann wurde der Deutsche Bund gegründet? → **1815** – nicht 1806 (Rheinbund), nicht 1848 (Revolution), nicht 1871 (Kaiserreich).",
+    },
+    {
+      type: "p",
+      text: "Quiz: Welche Form hatte der Deutsche Bund? → **Staatenbund** – nicht Einheitsstaat mit Kaiser, nicht nur eine Stadtrepublik.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wer führte den Vorsitz? → **Österreich** – nicht Preußen allein ab 1815, nicht Frankreich oder die Schweiz.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **1815** Bund · **Österreich** Vorsitz · **Frankfurt** Bundestag · **Vormärz** bis **1848**.",
+    },
+    {
+      type: "p",
+      text: "Der **Bundestag** tagte in **Frankfurt am Main** – diplomatische Vertretung der Mitglieder, keine gewählte Volksvertretung. Liberale forderten später eine **Nationalversammlung** – die kam 1848 in der Paulskirche.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wo tagte der Bundestag? → **Frankfurt am Main** – nicht Berlin allein, nicht Paris oder Rom.",
     },
     { type: "h2", id: "wiener-kongress", text: "Wiener Kongress 1814/15" },
     {
-      type: "p",
-      text: "Auf dem **Wiener Kongress** ordneten die Großmächte Europa neu. Leitfigur der Restauration war der österreichische Staatskanzler **Metternich**.",
+      type: "figure",
+      src: "/articles/deutscher-bund/wiener-kongress.jpg",
+      alt: "Wiener Kongress 1814/15: Neuordnung Europas und Gründung des Deutschen Bundes",
+      width: 1200,
+      height: 675,
+      caption: "Restauration und Machtgleichgewicht nach Napoleon.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
-      text: "Statt eines deutschen Einheitsstaats entstand der **Deutsche Bund**: gemeinsamer Bundestag in Frankfurt, aber keine zentrale Regierung und keine allgemeine Verfassung für alle Deutschen.",
+      text: "Auf dem **Wiener Kongress** ordneten die **Großmächte** Europa neu. Leitfigur der **Restauration** war der österreichische Staatskanzler **Metternich** – Gleichgewicht, Legitimität der Monarchen, Abwehr von Revolution.",
+    },
+    {
+      type: "p",
+      text: "Statt eines **deutschen Einheitsstaats** entstand der **Deutsche Bund**: gemeinsamer **Bundestag** in Frankfurt, aber **keine zentrale Regierung** und **keine allgemeine Verfassung** für alle Deutschen.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wer galt als Leitfigur der Restauration? → **Metternich** – nicht Bismarck (später), nicht Blücher (Militär), nicht Kant (Aufklärung, viel früher).",
+    },
+    {
+      type: "p",
+      text: "Der Kongress folgte auf **[Befreiungskriege](/spiel/epoche/epoche-06/artikel/befreiungskriege)** und **Leipzig** – militärischer Sieg, politisch aber **Fürstenfrieden** statt nationaler Demokratie.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "**Wiener Kongress 1814/15** (Europa + Deutscher Bund) ≠ **Frankfurter Nationalversammlung 1848** (Paulskirche) ≠ **Versailles 1871**.",
+    },
+    {
+      type: "p",
+      text: "Preußen und Österreich blieben **Großmächte** im Bund – ihr dualistisches Spannungsfeld prägte die deutsche Geschichte bis 1866.",
     },
     { type: "h2", id: "vormaerz", text: "Burschenschaften und Vormärz" },
     {
-      type: "p",
-      text: "**Burschenschaften** (bekanntes Wartburgfest **1817**) forderten nationale Einheit, Verfassung und Abbau der Kleinstaaterei. Schwarz-Rot-Gold wurde zum Symbol.",
+      type: "figure",
+      src: "/articles/deutscher-bund/vormaerz.jpg",
+      alt: "Burschenschaften und Vormärz: Wartburgfest und nationale Bewegung",
+      width: 1200,
+      height: 675,
+      caption: "Studenten, Schwarz-Rot-Gold, Forderungen nach Einheit.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Der **Vormärz** meint die Jahrzehnte vor **1848**: Zensur, Polizeiüberwachung und zugleich wachsende liberale, nationale und soziale Unruhe.",
+      text: "**Burschenschaften** (bekanntes **Wartburgfest 1817**) forderten **nationale Einheit**, **Verfassung** und Abbau der **Kleinstaaterei**. **Schwarz-Rot-Gold** wurde zum Symbol – später auch der liberalen und demokratischen Bewegung.",
+    },
+    {
+      type: "p",
+      text: "Der **Vormärz** meint die Jahrzehnte **vor März 1848**: **Zensur**, **Polizeiüberwachung** und zugleich **wachsende** liberale, nationale und soziale Unruhe – eine gespannte Ruhe, keine echte Befriedung.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was forderten viele Burschenschaften? → **Nationale Einheit und Freiheit/Verfassung** – nicht Rückkehr Napoleons, nicht Abschaffung aller Schulen.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was kennzeichnet den Vormärz? → **Zensur, Überwachung und Opposition vor 1848** – nicht nur Kriegsjubel 1870 oder nur Reichsgründung.",
+    },
+    {
+      type: "callout",
+      title: "Symbolfarbe",
+      text: "**Schwarz-Rot-Gold** – Burschenschaft und later 1848/1919/BRD-Tradition; im Bund selbst blieben viele Staatenfarben vielfältig.",
+    },
+    {
+      type: "p",
+      text: "Neben Burschenschaften wuchsen **Gesellschaftsvereine**, **Turnbewegung** (Jahn) und **Journalistik** – trotz Zensur. Die Konflikte von 1848 waren lange vorher **vorbereitet**.",
     },
     { type: "h2", id: "zensur", text: "Zensur und Karlsbad" },
     {
-      type: "p",
-      text: "Nach der Ermordung Kotzebues **1819** folgten die **[Karlsbader Beschlüsse](/spiel/epoche/epoche-06/artikel/karlsbader-beschluesse)**: Pressezensur, Universitätskontrolle, Verbot radikaler Burschenschaften.",
+      type: "figure",
+      src: "/articles/deutscher-bund/zensur.jpg",
+      alt: "Karlsbader Beschlüsse 1819: Zensur und Überwachung im Deutschen Bund",
+      width: 1200,
+      height: 675,
+      caption: "1819 – Repression nach dem Attentat auf Kotzebue.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Das „System Metternich“ sollte Revolution und nationale Bewegung eindämmen – und trieb die Konflikte in den Vormärz weiter.",
+      text: "Nach der Ermordung **Kotzebues** (**1819**) folgten die **[Karlsbader Beschlüsse](/spiel/epoche/epoche-06/artikel/karlsbader-beschluesse)**: **Pressezensur**, **Universitätskontrolle**, Verbot **radikaler Burschenschaften**, **Zentraluntersuchungskommission**.",
+    },
+    {
+      type: "p",
+      text: "Das **„System Metternich“** sollte Revolution und nationale Bewegung **eindämmen** – und trieb Konflikte in den Vormärz **weiter**, statt sie dauerhaft zu lösen.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann fanden die Karlsbader Beschlüsse statt? → **1819** – nicht 1806, nicht 1848, nicht 1866.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was waren die Karlsbader Beschlüsse? → **Maßnahmen gegen liberale/nationale Opposition** (Zensur, Uni-Kontrolle) – nicht Gründung des Bundes (1815), nicht Reichsgründung.",
+    },
+    {
+      type: "callout",
+      title: "Kettenreaktion",
+      text: "Kotzebue **1819** → **Karlsbad** → verschärfter **Vormärz** → **März 1848** Revolution.",
+    },
+    {
+      type: "p",
+      text: "Der Deutsche Bund endete **1866** im **Deutschen Krieg** zwischen Preußen und Österreich – danach Norddeutscher Bund und Weg zum Kaiserreich. Für Saison 06 reicht: **Bund 1815**, **Vormärz**, **Zensur**, Aussicht **1848**.",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Im **März 1848** bricht die Revolution aus. Folge 4: Paulskirche, Einheit und Freiheit – und ihr Scheitern.",
+      text: "Im **März 1848** bricht die **Revolution** aus. Folge 4: **Paulskirche**, Einheit und Freiheit – und ihr Scheitern.",
+    },
+    {
+      type: "p",
+      text: "Lesetipp: [Karlsbader Beschlüsse](/spiel/epoche/epoche-06/artikel/karlsbader-beschluesse) · Rückblick [Befreiungskriege](/spiel/epoche/epoche-06/artikel/befreiungskriege).",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **1815 Deutscher Bund** – **Vormärz & Burschenschaften** – **Karlsbad 1819**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

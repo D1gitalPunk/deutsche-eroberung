@@ -13,9 +13,9 @@ export const ARTICLE_KULTURKAMPF_SOZIALISTENGESETZ = {
     title: "Kulturkampf & Sozialistengesetz | Deutsche Eroberung",
     description:
       "Kulturkampf der 1870er Jahre und Sozialistengesetz 1878–1890 – Kernfakten zu Bismarcks Innenpolitik.",
-    image: "/articles/kulturkampf-sozialistengesetz/hero.svg",
+    image: "/articles/kulturkampf-sozialistengesetz/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was waren Kulturkampf und Sozialistengesetz?",
@@ -40,12 +40,33 @@ export const ARTICLE_KULTURKAMPF_SOZIALISTENGESETZ = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/kulturkampf-sozialistengesetz/hero.jpg",
+      alt: "Kulturkampf und Sozialistengesetz: Bismarcks Innenpolitik gegen Kirche und Sozialdemokratie",
+      width: 1200,
+      height: 675,
+      caption: "Repression und Konflikt – zwei Innenfronten Bismarcks.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Bismarcks Innenpolitik kannte nicht nur Sozialversicherungen – sondern auch **Repression**: gegen die katholische Kirche und gegen die **Sozialdemokratie**.",
     },
     {
       type: "p",
-      text: "Folge 2 der [Saison Deutsches Kaiserreich](/spiel/epoche/epoche-07).",
+      text: "Folge 2 der [Saison Deutsches Kaiserreich](/spiel/epoche/epoche-07). Vorher: [Industrie & Sozialstaat](/spiel/epoche/epoche-07/artikel/industrie-sozialstaat).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Wehler, H.-U.: Deutsche Gesellschaftsgeschichte, Bd. 3 (1995)** und **Nipperdey, T.: Deutsche Geschichte 1866–1918, Bd. 2 (1992)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Kulturkampf 1870er** – **Zentrum** – **Sozialistengesetz 1878–1890** – **SPD nicht zerstört** – **nach 1890 Wachstum**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Kulturkampf** ≠ **Sozialistengesetz** (zwei Konflikte). **1878** Beginn Sozialistengesetz ≠ **1883** Krankenversicherung. **1890** Ende Gesetz ≠ Ende der SPD.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Innenpolitik Bismarcks" },
     {
@@ -62,10 +83,45 @@ export const ARTICLE_KULTURKAMPF_SOZIALISTENGESETZ = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/kulturkampf-sozialistengesetz/steckbrief.jpg",
+      alt: "Steckbrief Kulturkampf und Sozialistengesetz unter Bismarck",
+      width: 1200,
+      height: 675,
+      caption: "Zwei Konflikte – eine Kanzlerschaft bis 1890.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Beide Konflikte zeigen: Das Kaiserreich war ein Obrigkeitsstaat mit Parteienkonkurrenz – aber ohne volle demokratische Gleichberechtigung aller Kräfte.",
     },
+    {
+      type: "p",
+      text: "Quiz: In welchen Jahren lag der Kulturkampf vor allem? → **1870er Jahre** – nicht 1848/49, nicht 1914–1918.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wer war treibende Kraft hinter beiden Konflikten? → **Otto von Bismarck** – Reichskanzler bis 1890.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Zwei Paare: **Kulturkampf ↔ Zentrum/Kirche** · **Sozialistengesetz ↔ Sozialdemokratie (1878–1890)**.",
+    },
+    {
+      type: "p",
+      text: "Die Innenpolitik verband Integration (Sozialversicherung) und Ausschluss (Verbote). Wer nur eine Seite lernt, verfehlt Bismarcks Strategie.",
+    },
     { type: "h2", id: "kulturkampf", text: "Kulturkampf" },
+    {
+      type: "figure",
+      src: "/articles/kulturkampf-sozialistengesetz/kulturkampf.jpg",
+      alt: "Kulturkampf der 1870er Jahre: Staat gegen politischen Katholizismus",
+      width: 1200,
+      height: 675,
+      caption: "1870er Jahre – Konflikt um Schule, Ehe und kirchlichen Einfluss.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Im **Kulturkampf** der **1870er Jahre** verschärfte der Staat die Kontrolle über Schule, Ehe und Kirche. Katholische Geistliche und die **Zentrumspartei** gerieten unter Druck.",
@@ -74,7 +130,37 @@ export const ARTICLE_KULTURKAMPF_SOZIALISTENGESETZ = {
       type: "p",
       text: "Hintergrund war auch der Gegensatz zwischen dem protestantisch geprägten Preußen und dem katholischen Bevölkerungsanteil, verstärkt durch den Unfehlbarkeitsanspruch des Papstes (I. Vatikanum 1870).",
     },
+    {
+      type: "p",
+      text: "Gesetze wie der Kanzelparagraph und May-Gesetze griffen in kirchliche Organisation und Ausbildung ein. Viele Maßnahmen wurden später gemildert; der politische Schaden blieb spürbar.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Gegen wen richtete sich der Kulturkampf politisch auch? → **Gegen den politischen Katholizismus / das Zentrum**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann wurde das Sozialistengesetz erlassen? → **1878** – nach Attentaten auf Wilhelm I. (Übergang zum nächsten Abschnitt).",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "**Kulturkampf** (Kirche/Zentrum, 1870er) ≠ **Sozialistengesetz** (Sozialdemokratie, 1878–1890).",
+    },
+    {
+      type: "p",
+      text: "Das Zentrum blieb eine wichtige Partei. Der Kulturkampf stärkte oft die katholische Identität statt sie zu brechen – ähnlich wie das Sozialistengesetz die Sozialdemokratie nicht auslöschte.",
+    },
     { type: "h2", id: "sozialistengesetz", text: "Sozialistengesetz 1878–1890" },
+    {
+      type: "figure",
+      src: "/articles/kulturkampf-sozialistengesetz/sozialistengesetz.jpg",
+      alt: "Sozialistengesetz 1878–1890: Verbote gegen die Sozialdemokratie",
+      width: 1200,
+      height: 675,
+      caption: "Vereine, Versammlungen und Presse unter Repression – Mandate blieben möglich.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Nach Attentaten auf Kaiser Wilhelm I. (**1878**) setzte Bismarck das **Sozialistengesetz** durch. Es verbot sozialdemokratische Organisationen, Versammlungen und Presse.",
@@ -83,10 +169,31 @@ export const ARTICLE_KULTURKAMPF_SOZIALISTENGESETZ = {
       type: "p",
       text: "Die Abgeordnetenmandate blieben formal möglich; die Bewegung arbeitete unter Repression weiter. **1890** – nach Bismarcks Entlassung – wurde das Gesetz nicht verlängert.",
     },
+    {
+      type: "p",
+      text: "Trotz Verbote entstanden Ausweichstrukturen und Auslandsorganisationen. Die Sozialdemokratie nutzte Wahlen; die Partei wurde unter Druck gesetzt, aber nicht ausgelöscht.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Bis wann galt das Sozialistengesetz? → **1890**. Quiz: Was verbot es u. a.? → **Sozialdemokratische Vereine, Versammlungen und Presse**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was blieb trotz Verbote formal möglich? → **Reichstagsmandate der Sozialdemokratie**. Quiz: Was geschah mit der SPD nach 1890? → **Sie wuchs weiter**.",
+    },
+    {
+      type: "callout",
+      title: "Ergebnis merken",
+      text: "Repression **schwächte**, zerstörte aber **nicht**. Nach 1890 erstarkte die SPD – klassische Quizfalle.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Folge 3: **Wilhelminisches Zeitalter** – Wilhelm II., Flottenpolitik und Weltpolitik.",
+      text: "Folge 3: **[Wilhelminisches Zeitalter](/spiel/epoche/epoche-07/artikel/wilhelminisches-zeitalter)** – Wilhelm II., Flottenpolitik und Weltpolitik.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Kulturkampf 1870er / Zentrum** – **Sozialistengesetz 1878–1890** – **SPD wächst nach 1890**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

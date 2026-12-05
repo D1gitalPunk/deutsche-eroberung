@@ -12,9 +12,9 @@ export const ARTICLE_FRIEDLICHE_REVOLUTION = {
     title: "Friedliche Revolution & Einheit 1989/90 | Deutsche Eroberung",
     description:
       "Leipziger Montagsdemonstrationen, Mauerfall am 9. November 1989, Zwei-plus-Vier-Vertrag und Tag der Deutschen Einheit am 3. Oktober 1990.",
-    image: "/articles/friedliche-revolution/hero.svg",
+    image: "/articles/friedliche-revolution/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wie kam es zur deutschen Einheit?",
@@ -39,12 +39,33 @@ export const ARTICLE_FRIEDLICHE_REVOLUTION = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/friedliche-revolution/hero.jpg",
+      alt: "Friedliche Revolution 1989: Protest und Hoffnung auf Einheit",
+      width: 1200,
+      height: 675,
+      caption: "1989 – Protest statt Krieg.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Nach Jahrzehnten der [Mauer](/spiel/epoche/epoche-10/artikel/mauer) endet die Teilung nicht durch Krieg, sondern durch **Protest, Öffnung und Verträge**. Dieser Artikel schließt die [Saison Teilung & Wiedervereinigung](/spiel/epoche/epoche-10).",
     },
     {
       type: "p",
       text: "Fakten zuerst: Leipzig, 9. November, Zwei-plus-Vier, 3. Oktober – ohne Pathos-Überladung.",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Kowalczuk, I.-S.: Endspiel (2015)** und Dokumentationen zu 1989/90.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Leipzig 9.10.1989** – **Mauerfall 9.11.1989** – **Zwei-plus-Vier 12.9.1990** – **Einheit 3.10.1990**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **9.11.1989** ≠ **3.10.1990**. **Leipzig** ≠ Berlin allein. **Zwei-plus-Vier** ≠ Elysée-Vertrag.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: 1989/90" },
     {
@@ -60,8 +81,30 @@ export const ARTICLE_FRIEDLICHE_REVOLUTION = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/friedliche-revolution/steckbrief.jpg",
+      alt: "Steckbrief 1989/90: Stationen von Leipzig bis Einheit",
+      width: 1200,
+      height: 675,
+      caption: "Stationenkette fürs Quiz.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Quiz-Trennung: **Mauerfall = 9. November 1989**, **Einheit = 3. Oktober 1990**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: In welcher Stadt Montagsdemonstrationen? → **Leipzig**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **Leipzig 9.10.** · **9.11.1989** · **Zwei-plus-Vier** · **3.10.1990**.",
+    },
+    {
+      type: "p",
+      text: "Die Friedliche Revolution war ein Prozess – nicht nur ein einzelnes Datum.",
     },
     { type: "h2", id: "leipzig", text: "Montagsdemonstrationen in Leipzig" },
     {
@@ -72,7 +115,29 @@ export const ARTICLE_FRIEDLICHE_REVOLUTION = {
       type: "p",
       text: "Der Protest blieb wesentlich friedlich – deshalb spricht man von der **Friedlichen Revolution**.",
     },
+    {
+      type: "p",
+      text: "Rufe nach Reisefreiheit und Reformen wuchsen; die SED-Führung geriet unter Druck.",
+    },
+    {
+      type: "callout",
+      title: "Friedlich",
+      text: "Der Name betont den Charakter: Massenprotest ohne Bürgerkrieg.",
+    },
+    {
+      type: "p",
+      text: "Andere Städte demonstrierten ebenfalls – Leipzig wurde zum Symbol.",
+    },
     { type: "h2", id: "mauerfall", text: "Mauerfall am 9. November 1989" },
+    {
+      type: "figure",
+      src: "/articles/friedliche-revolution/mauerfall.jpg",
+      alt: "Mauerfall 9. November 1989: Öffnung der Grenze",
+      width: 1200,
+      height: 675,
+      caption: "9. November 1989 – die Grenze öffnet sich.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Am **9. November 1989** fiel die Berliner Mauer. Nach einer **missverständlichen Pressekonferenz** öffneten sich die Grenzübergänge.",
@@ -81,7 +146,25 @@ export const ARTICLE_FRIEDLICHE_REVOLUTION = {
       type: "p",
       text: "Menschen aus Ost und West begegneten sich an den Übergängen. Das Datum markiert das Ende der physischen Teilung Berlins – noch nicht die staatliche Einheit.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann fiel die Berliner Mauer? → **9. November 1989**.",
+    },
+    {
+      type: "callout",
+      title: "Nicht Einheit",
+      text: "**Mauerfall ≠ Einheit**. Die staatliche Einheit folgte am **3. Oktober 1990**.",
+    },
     { type: "h2", id: "einheit", text: "Zwei-plus-Vier und 3. Oktober 1990" },
+    {
+      type: "figure",
+      src: "/articles/friedliche-revolution/einheit.jpg",
+      alt: "Zwei-plus-Vier-Vertrag und deutsche Einheit 1990",
+      width: 1200,
+      height: 675,
+      caption: "Verträge und Beitritt – 3. Oktober 1990.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Der **Zwei-plus-Vier-Vertrag** regelte die **außenpolitischen Aspekte** der Einheit. Unterzeichnet wurde er am **12. September 1990 in Moskau**.",
@@ -90,10 +173,27 @@ export const ARTICLE_FRIEDLICHE_REVOLUTION = {
       type: "p",
       text: "Am **3. Oktober 1990** trat die DDR der Bundesrepublik bei. Seither ist der **3. Oktober** der **Tag der Deutschen Einheit**.",
     },
+    {
+      type: "p",
+      text: "Quiz: Welcher Vertrag regelte die außenpolitischen Aspekte? → **Zwei-plus-Vier-Vertrag**. Quiz: Tag der Deutschen Einheit? → **3. Oktober**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Welcher Kanzler stand für die Neue Ostpolitik (Kontext Teilung)? → **Willy Brandt**.",
+    },
+    {
+      type: "callout",
+      title: "Zwei plus Vier",
+      text: "Zwei deutsche Staaten + vier Siegermächte – außenpolitische Absicherung der Einheit.",
+    },
     { type: "h2", id: "weiter", text: "Bilanz der Saison" },
     {
       type: "p",
       text: "Von Potsdam und Luftbrücke über Mauerbau bis Leipzig und Einheit: Die Quest „Mauer & Einheit“ prüft genau diese Stationen – sorgfältig und faktisch.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **9.11.1989** – **Zwei-plus-Vier** – **3.10.1990**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

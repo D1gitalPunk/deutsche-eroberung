@@ -13,9 +13,9 @@ export const ARTICLE_KONZENTRATIONSLAGER_FRUEH = {
     title: "Frühe Konzentrationslager ab 1933 | Deutsche Eroberung",
     description:
       "Konzentrationslager ab 1933 als Herrschaftsinstrument – faktische Kernfakten zu Dachau, Internierung und Terror ohne Gewaltdarstellung.",
-    image: "/articles/konzentrationslager-frueh/hero.svg",
+    image: "/articles/konzentrationslager-frueh/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was waren die frühen Konzentrationslager?",
@@ -40,12 +40,33 @@ export const ARTICLE_KONZENTRATIONSLAGER_FRUEH = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/konzentrationslager-frueh/hero.jpg",
+      alt: "Frühe Konzentrationslager ab 1933: memorial, nicht grafisch",
+      width: 1200,
+      height: 675,
+      caption: "Erinnerung an Unterdrückung – ohne Gewaltbilder.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
+    {
       type: "p",
       text: "Die **frühen Konzentrationslager** gehören zum Kern der NS-Diktatur. Diese Darstellung bleibt **faktisch und kritisch** – ohne grafische Gewalt.",
     },
     {
       type: "p",
       text: "Vertiefung zu [Diktatur & Terror](/spiel/epoche/epoche-09/artikel/diktatur-terror).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Benz, W.; Distel, B. (Hg.): Der Ort des Terrors (2005ff.)** und **Evans, R. J.: Das Dritte Reich, Bd. 1 (2004)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Frühjahr 1933** – **Dachau Modell** – **politische Gegner** – **Schutzhaft** – **SS** – **Vorlauf, nicht Holocaust**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Frühe Lager** ≠ **Vernichtungslager**. **Dachau 1933** ≠ Auschwitz. **Schutzhaft** ≠ ordentliches Gericht.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Frühe Konzentrationslager" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_KONZENTRATIONSLAGER_FRUEH = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/konzentrationslager-frueh/steckbrief.jpg",
+      alt: "Steckbrief frühe Konzentrationslager: Beginn und Zweck",
+      width: 1200,
+      height: 675,
+      caption: "Fakten zur Unterdrückung – klar und nüchtern.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
+    {
       type: "p",
       text: "Wichtig: Die frühen Lager sind **nicht identisch** mit dem späteren Vernichtungssystem des Holocaust – aber sie sind dessen **historischer Vorlauf** und Teil derselben Diktatur.",
     },
+    {
+      type: "p",
+      text: "Quiz: Ab wann Lager? → **Ab 1933**. Quiz: Modelllager? → **Dachau**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **ab 1933** · **Dachau** · **politische Gegner** · **Schutzhaft ohne Gericht**.",
+    },
+    {
+      type: "p",
+      text: "Gedenkstätten und Forschung halten die Geschichte der Lager fest – als Mahnung, nicht als Spektakel.",
+    },
     { type: "h2", id: "dachau", text: "Dachau und das Modell" },
+    {
+      type: "figure",
+      src: "/articles/konzentrationslager-frueh/dachau.jpg",
+      alt: "Dachau als Modelllager: memorial Landschaft, nicht grafisch",
+      width: 1200,
+      height: 675,
+      caption: "Dachau – Modell der Unterdrückung, Ort der Erinnerung.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
     {
       type: "p",
       text: "Im **März 1933** entstand das Lager **Dachau**. Es wurde zum **Modell** für Organisation und Terror in weiteren Lagern. Die SS übernahm die Kontrolle.",
@@ -74,7 +126,33 @@ export const ARTICLE_KONZENTRATIONSLAGER_FRUEH = {
       type: "p",
       text: "Häftlinge waren zunächst vor allem **politische Gegner**. Die sogenannte „Schutzhaft“ ermöglichte Internierung **ohne ordentliches Gerichtsverfahren**.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wen zuerst? → **Politische Gegner**. Quiz: Was ermöglichte Schutzhaft? → **Haft ohne ordentliches Gerichtsverfahren**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wer kontrollierte Dachau? → **Die SS**.",
+    },
+    {
+      type: "callout",
+      title: "Willkür",
+      text: "Schutzhaft war kein normales Strafverfahren – sie war ein Instrument der Diktatur.",
+    },
+    {
+      type: "p",
+      text: "Weitere frühe Lager folgten. Die Logik blieb: Opposition entfernen, Gesellschaft einschüchtern.",
+    },
     { type: "h2", id: "funktion", text: "Funktion in der Diktatur" },
+    {
+      type: "figure",
+      src: "/articles/konzentrationslager-frueh/funktion.jpg",
+      alt: "Funktion der frühen Lager: Einschüchterung und Ausschaltung der Opposition",
+      width: 1200,
+      height: 675,
+      caption: "Drohung und Ausschaltung – Funktion der Lager.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
     {
       type: "p",
       text: "Die Lager sollten Opposition **brechen** und die Gesellschaft **einschüchtern**. Schon die Existenz der Lager wirkte als Drohung.",
@@ -83,10 +161,23 @@ export const ARTICLE_KONZENTRATIONSLAGER_FRUEH = {
       type: "p",
       text: "In den folgenden Jahren wurde das Lagersystem **ausgeweitet**. Während des Krieges veränderte und radikalisierte sich der Charakter weiter – bis zum systematischen Völkermord (Folge 5).",
     },
+    {
+      type: "p",
+      text: "Quiz: Wozu politisch? → **Einschüchterung und Ausschaltung der Opposition**. Quiz: Verhältnis zum Holocaust? → **Vorlauf derselben Diktatur, aber nicht dasselbe System**.",
+    },
+    {
+      type: "callout",
+      title: "Differenzierung",
+      text: "Frühe KZ ≠ Vernichtungslager – aber dieselbe Diktatur, dieselbe Verantwortung.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Zurück zur Folge 2 und weiter zu Folge 3: **Judenverfolgung bis 1939** – Entrechtung, Nürnberger Gesetze, Novemberpogrom.",
+      text: "Zurück zur Folge 2 und weiter zu Folge 3: **[Judenverfolgung bis 1939](/spiel/epoche/epoche-09/artikel/judenverfolgung-bis-1939)** – Entrechtung, Nürnberger Gesetze, Novemberpogrom.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **ab 1933** – **Dachau** – **Schutzhaft**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

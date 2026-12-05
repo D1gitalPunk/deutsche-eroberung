@@ -12,9 +12,9 @@ export const ARTICLE_MAUER = {
     title: "Berliner Mauer 13. August 1961 | Deutsche Eroberung",
     description:
       "Mauerbau in der Nacht zum 13. August 1961, mindestens 140 Todesopfer und Brandts Neue Ostpolitik – faktisch und sorgfältig eingeordnet.",
-    image: "/articles/mauer/hero.svg",
+    image: "/articles/mauer/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wann wurde die Berliner Mauer gebaut?",
@@ -39,12 +39,33 @@ export const ARTICLE_MAUER = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/mauer/hero.jpg",
+      alt: "Berliner Mauer: Abriegelung und Teilung, memorial und kritisch",
+      width: 1200,
+      height: 675,
+      caption: "1961 – die Teilung wird Beton.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
+    {
       type: "p",
       text: "Nach [Staatsgründungen](/spiel/epoche/epoche-10/artikel/besatzung) und [Luftbrücke](/spiel/epoche/epoche-10/artikel/luftbruecke) zementierte **1961** die Teilung physisch: die **Berliner Mauer**.",
     },
     {
       type: "p",
       text: "Darstellung bleibt faktisch und respektvoll gegenüber den Opfern – ohne Spektakel.",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Stiftung Berliner Mauer** und **Hertle, H.-H.: Die Berliner Mauer (2011)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Nacht zum 13.8.1961** – **Massenflucht stoppen** – **mindestens 140 Opfer** – **Brandt Ostpolitik 1971**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **13.8.1961** ≠ **9.11.1989**. **Mauerbau** ≠ 17. Juni 1953. **Brandt** ≠ Adenauer.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Mauerbau" },
     {
@@ -60,8 +81,30 @@ export const ARTICLE_MAUER = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/mauer/steckbrief.jpg",
+      alt: "Steckbrief Berliner Mauer: Abriegelung und Kernfakten",
+      width: 1200,
+      height: 675,
+      caption: "Datum und Folgen – klar benannt.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
+    {
       type: "p",
       text: "Quiz-Datum: **Nacht zum 13. August 1961** – nicht der 9. November.",
+    },
+    {
+      type: "p",
+      text: "Quiz: In welcher Nacht begann der Bau? → **Zum 13. August 1961**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **13.8.1961** · **Massenflucht** · **≥140 Opfer** · **Ostpolitik Brandt**.",
+    },
+    {
+      type: "p",
+      text: "Die Mauer war Herrschaftsinstrument – nicht „Schutzbau“ im propagandistischen Sinn.",
     },
     { type: "h2", id: "abriegelung", text: "Nacht zum 13. August 1961" },
     {
@@ -72,7 +115,29 @@ export const ARTICLE_MAUER = {
       type: "p",
       text: "Familien, Alltag und Stadt wurden getrennt. Die Mauer wurde zum Symbol der deutschen Teilung.",
     },
+    {
+      type: "p",
+      text: "Die Fluchtbewegung vor 1961 war massiv; die Abriegelung sollte Menschen am Verlassen der DDR hindern.",
+    },
+    {
+      type: "callout",
+      title: "Sprache",
+      text: "**Abriegelung** und **Massenflucht** – nicht die SED-Propagandaformel „antifaschistischer Schutzwall“.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Staatspartei der DDR? → **SED**.",
+    },
     { type: "h2", id: "opfer", text: "Opfer an der Mauer" },
+    {
+      type: "figure",
+      src: "/articles/mauer/opfer.jpg",
+      alt: "Gedenken an die Opfer der Berliner Mauer, memorial ohne Gewalt",
+      width: 1200,
+      height: 675,
+      caption: "Erinnern – ohne Gewaltbilder.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
     {
       type: "p",
       text: "**Mindestens 140 Menschen** kamen an der Berliner Mauer ums Leben. Die Zahl stammt aus der Erinnerungs- und Forschungsarbeit (u. a. Stiftung Berliner Mauer).",
@@ -82,7 +147,20 @@ export const ARTICLE_MAUER = {
       title: "Erinnern statt ausmalen",
       text: "Wir nennen die Opferzahl und die Verantwortung der Abriegelung. Einzelschicksale gehören in Gedenkstätten und Quellen – nicht in reißerische Spieltexte.",
     },
+    {
+      type: "p",
+      text: "Die Mauer blieb bis 1989 Todesgrenze. Gedenken und Forschung halten die Opfer im Blick.",
+    },
     { type: "h2", id: "ostpolitik", text: "Neue Ostpolitik unter Willy Brandt" },
+    {
+      type: "figure",
+      src: "/articles/mauer/ostpolitik.jpg",
+      alt: "Neue Ostpolitik: Entspannungspolitik in der Zeit der Teilung",
+      width: 1200,
+      height: 675,
+      caption: "Ostpolitik – Annäherung unter der Teilung.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "In der Zeit der Teilung stand Bundeskanzler **Willy Brandt** für die **„Neue Ostpolitik“**. Er erhielt **1971** den **Friedensnobelpreis**.",
@@ -91,10 +169,23 @@ export const ARTICLE_MAUER = {
       type: "p",
       text: "Ostpolitik verändert den Umgang mit der Grenze – sie ersetzt nicht den späteren Fall der Mauer 1989.",
     },
+    {
+      type: "p",
+      text: "Quiz: Welcher Kanzler stand für die Neue Ostpolitik? → **Willy Brandt**. Quiz: Was geschah am 17. Juni 1953? → **Volksaufstand**.",
+    },
+    {
+      type: "callout",
+      title: "Zeitachse",
+      text: "**1961 Mauer** – **1970er Ostpolitik** – **1989 Fall** – nicht vermischen.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick auf 1989" },
     {
       type: "p",
       text: "Weiter: [Friedliche Revolution und Einheit](/spiel/epoche/epoche-10/artikel/friedliche-revolution) – Montagsdemonstrationen, Mauerfall, Zwei-plus-Vier und der 3. Oktober 1990.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **13.8.1961** – **≥140 Opfer** – **Brandt Ostpolitik**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

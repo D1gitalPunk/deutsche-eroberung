@@ -13,9 +13,9 @@ export const ARTICLE_BERLINER_REPUBLIK = {
     title: "Berliner Republik Umzug Bonn Berlin | Deutsche Eroberung",
     description:
       "Begriff Berliner Republik, Umzug von Bundestag und Regierung nach Berlin und Rolle Bonns als Bundesstadt – Kernfakten.",
-    image: "/articles/berliner-republik/hero.svg",
+    image: "/articles/berliner-republik/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was meint „Berliner Republik“?",
@@ -39,12 +39,33 @@ export const ARTICLE_BERLINER_REPUBLIK = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/berliner-republik/hero.jpg",
+      alt: "Berliner Republik: politisches Zentrum Berlin nach 1990",
+      width: 1200,
+      height: 675,
+      caption: "Von Bonn nach Berlin – die politische Bühne wandert.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Nach [Einheit](/spiel/epoche/epoche-11/artikel/einigungsvertrag) und [Hauptstadtbeschluss](/spiel/epoche/epoche-11/artikel/hauptstadtbeschluss) verschob sich die politische Bühne: von der **Bonner** zur **Berliner Republik**.",
     },
     {
       type: "p",
       text: "Folge 2 der [Saison Bundesrepublik heute](/spiel/epoche/epoche-11).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **bpb: Berliner Republik** und Materialien des Bundestags zum Umzug.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Begriff nach 1990** – **Beschluss 1991** – **Umzug schrittweise** – **Bundestag 1999** – **Bonn Bundesstadt**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Berliner Republik** ≠ Weimar. **1999 Reichstag** ≠ 1991 Beschluss. **Bundesstadt** ≠ „ohne Bund“.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Berliner Republik" },
     {
@@ -61,10 +82,45 @@ export const ARTICLE_BERLINER_REPUBLIK = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/berliner-republik/steckbrief.jpg",
+      alt: "Steckbrief Berliner Republik: Umzug und Kennzeichen",
+      width: 1200,
+      height: 675,
+      caption: "Publizistischer Begriff – faktischer Umzug.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Der Begriff ist historisch-publizistisch – kein eigener Verfassungsname.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was meint Berliner Republik? → **Bundesrepublik nach 1990 mit Zentrum Berlin**. Quiz: Startschuss? → **Hauptstadtbeschluss 1991**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **nach 1990** · **1991 Beschluss** · **1999 Reichstag** · **Bonn bleibt**.",
+    },
+    {
+      type: "p",
+      text: "Die Bonner Republik endete nicht abrupt – der Wandel war ein Prozess.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Trennung: **Beschluss 1991** ≠ **Umzug fertig 1999** – beides gehört zusammen, ist aber nicht dasselbe Datum.",
+    },
     { type: "h2", id: "umzug", text: "Umzug Bonn → Berlin" },
+    {
+      type: "figure",
+      src: "/articles/berliner-republik/umzug.jpg",
+      alt: "Umzug von Parlament und Regierung von Bonn nach Berlin",
+      width: 1200,
+      height: 675,
+      caption: "Schrittweise – nicht an einem Tag.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Nach 1991 zogen **Bundestag**, Bundesrat (teilweise) und **Teile der Bundesregierung** nach **Berlin**. Der Umzug war teuer, umstritten und zog sich über Jahre.",
@@ -73,7 +129,29 @@ export const ARTICLE_BERLINER_REPUBLIK = {
       type: "p",
       text: "Ab **1999** tagte der Bundestag im umgebauten **Reichstagsgebäude**. Viele Ministerien arbeiteten mit Doppelstrukturen Berlin/Bonn.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wohin zogen Parlament und Teile der Regierung? → **Von Bonn nach Berlin**. Quiz: Bundestag im Reichstag ab? → **1999**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Zeitlich? → **Schrittweise über die 1990er Jahre**.",
+    },
+    {
+      type: "callout",
+      title: "Kosten & Kritik",
+      text: "Umzugskosten und Doppelstrukturen waren Streitpunkte – der Beschluss blieb.",
+    },
     { type: "h2", id: "wandel", text: "Politischer Wandel" },
+    {
+      type: "figure",
+      src: "/articles/berliner-republik/wandel.jpg",
+      alt: "Politischer Wandel und Medienöffentlichkeit in Berlin",
+      width: 1200,
+      height: 675,
+      caption: "Öffentlichkeit und Politik konzentrieren sich auf Berlin.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Mit dem Umzug veränderte sich auch die **Öffentlichkeit**: Medien, Lobby und internationale Präsenz konzentrierten sich stärker auf Berlin. Bonn blieb Standort wichtiger Behörden.",
@@ -82,10 +160,23 @@ export const ARTICLE_BERLINER_REPUBLIK = {
       type: "p",
       text: "Innenpolitisch prägten Aufbau Ost, Haushaltslasten und Reformdebatten die 1990er und frühen 2000er Jahre – Thema der Vertiefung.",
     },
+    {
+      type: "p",
+      text: "Quiz: Status Bonn? → **Bundesstadt**. Quiz: Was veränderte sich auch? → **Medien- und politische Öffentlichkeit**.",
+    },
+    {
+      type: "callout",
+      title: "Vertiefung",
+      text: "Reformen Ost und Agenda 2010: nächster Artikel.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
       text: "Vertiefung: [Reformen der 90er und 2000er](/spiel/epoche/epoche-11/artikel/reformen-90er). Folge 3: **Europa & Euro**.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Zentrum Berlin** – **Umzug 1990er** – **1999 Reichstag**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

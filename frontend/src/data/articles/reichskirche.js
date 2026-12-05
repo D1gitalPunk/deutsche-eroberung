@@ -13,9 +13,9 @@ export const ARTICLE_REICHSKIRCHE = {
     title: "Reichskirchensystem der Ottonen | Deutsche Eroberung",
     description:
       "Warum Ottonen und Salier Bischöfe und Reichsäbte ausstatteten, was Nicht-Vererblichkeit bedeutet und warum der Begriff „Reichskirchensystem“ heute kritisch diskutiert wird.",
-    image: "/articles/reichskirche/hero.svg",
+    image: "/articles/reichskirche/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war das Reichskirchensystem?",
@@ -34,11 +34,22 @@ export const ARTICLE_REICHSKIRCHE = {
     { term: "Investitur", text: "Einsetzung in ein Amt; später Kern des Investiturstreits zwischen König und Papst." },
     { term: "Nicht-Vererblichkeit", text: "Geistliche Ämter gehen nicht an Söhne über – im Gegensatz zu weltlichen Herzogtümern." },
     { term: "Schieffer", text: "Rudolf Schieffer kritisierte die Vorstellung eines geschlossenen „Systems“ der Reichskirchenpolitik." },
+    { term: "Reichsäbte", text: "Äbte großer Reichsklöster; wie Bischöfe politisch und wirtschaftlich vom König genutzt." },
+    { term: "Investiturstreit", text: "Späterer Konflikt um die Einsetzung von Bischöfen – Folge der engen König-Kirche-Bindung." },
   ],
   promo: {
     products: ["chronistin-tee", "lexikon-tote", "banner-poster", "feldzug-cap"],
   },
   blocks: [
+    {
+      type: "figure",
+      src: "/articles/reichskirche/hero.jpg",
+      alt: "Ottonischer König übergibt Land und Rechte an Bischof und Abt",
+      width: 1200,
+      height: 675,
+      caption: "Bischöfe und Reichsäbte: ausgestattet, nicht erblich – Stützen des Königs.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Unter [Otto dem Großen](/spiel/epoche/epoche-02/artikel/otto-grosse) und seinen Nachfolgern fällt auf: Der König stützt sich besonders auf **Bischöfe und Reichsäbte**. Warum? Weil geistliche Herrschaft **nicht vererbt** wird – und damit dem König verbunden bleibt.",
@@ -46,6 +57,14 @@ export const ARTICLE_REICHSKIRCHE = {
     {
       type: "p",
       text: "Dieser Vertiefungsartikel gehört zu Folge 1 der [Saison Heiliges Römisches Reich](/spiel/epoche/epoche-02). Er erklärt das Instrument – und die Kritik am Begriff „System“.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Land und Rechte** – **nicht vererbbar** – **Königsstütze** – Begriff **ottonisch-salisch** – Kritik an der **Geschlossenheit**.",
+    },
+    {
+      type: "p",
+      text: "Magdeburg 968 und die Kaiserpolitik Ottos bleiben ohne Reichskirche unvollständig: Kirche und Königtum greifen ineinander.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Reichskirche" },
     {
@@ -59,13 +78,32 @@ export const ARTICLE_REICHSKIRCHE = {
         ["Begriff", "ottonisch-salisches Reichskirchensystem"],
         ["Kritik", "Geschlossenheit des „Systems“ umstritten"],
         ["Leittext", "Schieffer 1998"],
+        ["Parent", "Otto der Große"],
       ],
     },
     {
       type: "p",
       text: "Quiz-Kern aus dem Boss-Quiz: Die Ottonen stützen sich besonders auf **Bischöfe und Reichsäbte** – nicht auf Städte, Söldner oder Hanse.",
     },
+    {
+      type: "p",
+      text: "Für Spielerinnen und Spieler reicht die harte Kante: Ausstattung, Nicht-Vererblichkeit, Fachbegriff, Kritik. Der Rest erklärt, warum das später zum Investiturstreit führt.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Drei Säulen: Ausstattung · Nicht-Vererblichkeit · Begriff mit Kritik (Schieffer).",
+    },
     { type: "h2", id: "ausstattung", text: "Land und Rechte für Geistliche" },
+    {
+      type: "figure",
+      src: "/articles/reichskirche/ausstattung.jpg",
+      alt: "König stattet Bischöfe und Reichsäbte mit Land und Rechten aus",
+      width: 1200,
+      height: 675,
+      caption: "Ausstattung: Land und Rechte – politische und wirtschaftliche Bindung.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Die Ottonen statteten **Bischöfe und Reichsäbte** mit **Land und Rechten** aus. Diese Herren verwalteten Güter, boten dem König Ressourcen und waren in Ritualen und Politik präsent.",
@@ -74,7 +112,20 @@ export const ARTICLE_REICHSKIRCHE = {
       type: "p",
       text: "Für den König war das attraktiv: Ein loyaler Bischof konnte Grafschaften und Abgaben besser absichern als ein erblicher Herzog, der eine eigene Dynastie baut.",
     },
+    {
+      type: "p",
+      text: "Quiz: Ausstattung = **Land und Rechte** – nicht „nur Titel“, nicht Schiffe, nicht Runen.",
+    },
     { type: "h2", id: "nicht-vererbbar", text: "Warum Nicht-Vererblichkeit zählt" },
+    {
+      type: "figure",
+      src: "/articles/reichskirche/nicht-vererbbar.jpg",
+      alt: "Vergleich: erbliches Herzogtum versus nicht vererbbares Bischofsamt",
+      width: 1200,
+      height: 675,
+      caption: "Geistliche Ämter nicht vererbbar – Güter bleiben königsnah.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Geistliche Ämter wurden **nicht vererbt**. Starb ein Bischof, fiel die Vergabe des Amtes (und damit der verbundenen Güter) wieder in den Einflussbereich des Königs – zumindest in der ottonisch-salischen Praxis, bevor der Investiturstreit das neu verhandelte.",
@@ -84,11 +135,24 @@ export const ARTICLE_REICHSKIRCHE = {
       text: "Weltliche Herzogtümer dagegen tendierten zur Erblichkeit. Genau deshalb wurden Bischöfe zu **Stützen des Königs** – ein struktureller Vorteil der Reichskirche.",
     },
     {
+      type: "p",
+      text: "Quiz-Kern: Güter bleiben dem König verbunden, **weil geistliche Ämter nicht vererbt wurden** – nicht weil Städte fehlten oder Rom sie kaufte.",
+    },
+    {
       type: "callout",
       title: "Späterer Konflikt",
       text: "Was hier als Stütze erscheint, wird im Investiturstreit zum Streitobjekt: Wer setzt Bischöfe ein – König oder Papst? Folge 4 nimmt Canossa und das Wormser Konkordat auf.",
     },
     { type: "h2", id: "begriff", text: "„System“ – und die Kritik" },
+    {
+      type: "figure",
+      src: "/articles/reichskirche/begriff.jpg",
+      alt: "Gelehrte debattieren den Begriff des ottonisch-salischen Reichskirchensystems",
+      width: 1200,
+      height: 675,
+      caption: "Fachbegriff mit Kritik: Wie geschlossen war das „System“ wirklich?",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Die Forschung spricht vom **„ottonisch-salischen Reichskirchensystem“**. Der Begriff fasst Praxis und Politik zusammen – suggeriert aber auch Geschlossenheit und Plan.",
@@ -97,6 +161,10 @@ export const ARTICLE_REICHSKIRCHE = {
       type: "p",
       text: "**Rudolf Schieffer** (1998) hat den geschichtlichen Ort dieser Politik scharf befragt: Wie systematisch war das wirklich? Für Schule gilt: Das Modell erklärt viel – aber es war kein modernes Organisationshandbuch.",
     },
+    {
+      type: "p",
+      text: "Quiz: Fachbegriff = **ottonisch-salisches Reichskirchensystem**; Kritik = **Geschlossenheit des Modells**.",
+    },
     { type: "h2", id: "warum", text: "Warum das zu Otto gehört" },
     {
       type: "p",
@@ -104,12 +172,17 @@ export const ARTICLE_REICHSKIRCHE = {
     },
     {
       type: "p",
-      text: "Drei Punkte: Ausstattung – Nicht-Vererblichkeit – Begriff mit Kritik. Dann: Wissen beweisen.",
+      text: "Drei Punkte: Ausstattung – Nicht-Vererblichkeit – Begriff mit Kritik. Späterer Konflikt = **Investiturstreit**. Dann: Wissen beweisen.",
     },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
       text: "Als Nächstes: Theophanu und die späten Ottonen. Später: Heinrich III., Reformpäpste und Canossa – wenn die Stütze zum Konflikt wird.",
+    },
+    {
+      type: "callout",
+      title: "Parent",
+      text: "Zurück zur Kaiserpolitik: [Otto der Große](/spiel/epoche/epoche-02/artikel/otto-grosse).",
     },
   ],
   faq: [
@@ -118,6 +191,9 @@ export const ARTICLE_REICHSKIRCHE = {
     { q: "Was bedeutet „Reichskirchensystem“?", a: "Die ottonisch-salische Praxis, Bischöfe und Reichsäbte mit Land und Rechten auszustatten und politisch einzubinden." },
     { q: "Ist der Begriff unumstritten?", a: "Nein – die Geschlossenheit des „Systems“ wird kritisch diskutiert (u. a. Schieffer 1998)." },
     { q: "Zu welchem Parent-Artikel gehört diese Vertiefung?", a: "Zu Otto dem Großen." },
+    { q: "Womit wurden Bischöfe und Reichsäbte ausgestattet?", a: "Mit Land und Rechten." },
+    { q: "Welcher Konflikt stellt später die Königseinsetzung infrage?", a: "Der Investiturstreit." },
+    { q: "Wer kritisierte die Geschlossenheit des „Systems“?", a: "Unter anderem Rudolf Schieffer (1998)." },
   ],
   sources: [
     "Schieffer, R.: Der geschichtliche Ort der ottonisch-salischen Reichskirchenpolitik, 1998",

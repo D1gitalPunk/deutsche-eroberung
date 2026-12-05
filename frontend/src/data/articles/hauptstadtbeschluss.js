@@ -13,9 +13,9 @@ export const ARTICLE_HAUPTSTADTBESCHLUSS = {
     title: "Hauptstadtbeschluss Berlin 1991 | Deutsche Eroberung",
     description:
       "Bundestagsbeschluss vom 20. Juni 1991: Berlin als Sitz von Parlament und Regierung; Bonn als Bundesstadt – Kernfakten.",
-    image: "/articles/hauptstadtbeschluss/hero.svg",
+    image: "/articles/hauptstadtbeschluss/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wann wurde Berlin Sitz von Parlament und Regierung?",
@@ -39,12 +39,33 @@ export const ARTICLE_HAUPTSTADTBESCHLUSS = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/hauptstadtbeschluss/hero.jpg",
+      alt: "Hauptstadtbeschluss 1991: Berlin als Sitz von Parlament und Regierung",
+      width: 1200,
+      height: 675,
+      caption: "20. Juni 1991 – knappe Entscheidung für Berlin.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Nach der [Einheit](/spiel/epoche/epoche-11/artikel/einigungsvertrag) blieb strittig, wo Parlament und Regierung tagen sollten: **Bonn** oder **Berlin**.",
     },
     {
       type: "p",
       text: "Vertiefung zu Folge 1 der [Saison Bundesrepublik heute](/spiel/epoche/epoche-11).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Stenografischer Bericht des Bundestags, 20. Juni 1991** und **Berlin/Bonn-Gesetz 1994**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **20.6.1991** – **knapp** – **Berlin Parlament/Regierung** – **Bonn Bundesstadt** – **Umzug schrittweise**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **20.6.1991** ≠ **3.10.1990**. **Beschluss** ≠ sofortiger Umzug. **1999 Reichstag** ≠ 1991.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Hauptstadtbeschluss" },
     {
@@ -61,10 +82,41 @@ export const ARTICLE_HAUPTSTADTBESCHLUSS = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/hauptstadtbeschluss/steckbrief.jpg",
+      alt: "Steckbrief Hauptstadtbeschluss: Berlin und Bonn",
+      width: 1200,
+      height: 675,
+      caption: "Berlin Sitz – Bonn bleibt Bundesstadt.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Der Beschluss war ein zentrales Symbol der „Berliner Republik“ – noch bevor der Umzug abgeschlossen war.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann Beschluss? → **20. Juni 1991**. Quiz: Was beschlossen? → **Berlin als Sitz von Parlament und Regierung**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **20.6.1991** · **knapp** · **Berlin** · **Bonn Bundesstadt**.",
+    },
+    {
+      type: "p",
+      text: "Parent: [Einigungsvertrag](/spiel/epoche/epoche-11/artikel/einigungsvertrag).",
+    },
     { type: "h2", id: "abstimmung", text: "Die Abstimmung 1991" },
+    {
+      type: "figure",
+      src: "/articles/hauptstadtbeschluss/abstimmung.jpg",
+      alt: "Abstimmung im Bundestag zum Hauptstadtbeschluss 1991",
+      width: 1200,
+      height: 675,
+      caption: "Lange Debatte – knappe Mehrheit.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Am **20. Juni 1991** entschied der **Bundestag** nach langer Debatte: **Berlin** wird Sitz von Parlament und Regierung. Die Mehrheit war **knapp**.",
@@ -73,7 +125,29 @@ export const ARTICLE_HAUPTSTADTBESCHLUSS = {
       type: "p",
       text: "Argumente für Bonn betonten Kontinuität der Bonner Demokratie und Kosten; Argumente für Berlin betonten historische Hauptstadtrolle und Signal der Einheit.",
     },
+    {
+      type: "p",
+      text: "Quiz: Mehrheit? → **Knapp**. Quiz: Symbolik? → **Schritt zur Berliner Republik**.",
+    },
+    {
+      type: "callout",
+      title: "Demokratie",
+      text: "Eine knappe Mehrheit ist trotzdem eine Mehrheit – der Beschluss galt.",
+    },
+    {
+      type: "p",
+      text: "Fraktionen und Länderinteressen waren gespalten; die Debatte prägte die frühe Berliner Republik.",
+    },
     { type: "h2", id: "bonn", text: "Bonn als Bundesstadt" },
+    {
+      type: "figure",
+      src: "/articles/hauptstadtbeschluss/bonn.jpg",
+      alt: "Bonn als Bundesstadt mit bedeutenden Bundeseinrichtungen",
+      width: 1200,
+      height: 675,
+      caption: "Bonn bleibt – Aufgaben werden geteilt.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**Bonn** blieb **Bundesstadt**. Viele Einrichtungen des Bundes blieben oder wurden dort gebündelt; die Aufgabenverteilung wurde später gesetzlich festgeschrieben (u. a. **Berlin/Bonn-Gesetz 1994**).",
@@ -82,10 +156,27 @@ export const ARTICLE_HAUPTSTADTBESCHLUSS = {
       type: "p",
       text: "Der physische Umzug von Bundestag und Teilen der Regierung zog sich über die 1990er Jahre; der Bundestag tagte ab **1999** im Reichstagsgebäude in Berlin.",
     },
+    {
+      type: "p",
+      text: "Quiz: Status Bonn? → **Bundesstadt mit bedeutenden Einrichtungen**. Quiz: Gesetz 1994? → **Berlin/Bonn-Gesetz**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Bundestag im Reichstag ab? → **1999**.",
+    },
+    {
+      type: "callout",
+      title: "Zwei Standorte",
+      text: "Berlin = Parlament/Regierung. Bonn = Bundesstadt mit wichtigen Behörden.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
       text: "Folge 2: [Berliner Republik](/spiel/epoche/epoche-11/artikel/berliner-republik) – Umzug, Reformen und Wandel der 1990er/2000er Jahre.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **20.6.1991** – **knapp** – **Bonn Bundesstadt**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

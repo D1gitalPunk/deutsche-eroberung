@@ -13,9 +13,9 @@ export const ARTICLE_WILHELMINISCHES_ZEITALTER = {
     title: "Wilhelminisches Zeitalter | Deutsche Eroberung",
     description:
       "Wilhelm II. ab 1888, Entlassung Bismarcks 1890, Weltpolitik und Flottenrüstung – Kernfakten zum Wilhelminischen Zeitalter.",
-    image: "/articles/wilhelminisches-zeitalter/hero.svg",
+    image: "/articles/wilhelminisches-zeitalter/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war das Wilhelminische Zeitalter?",
@@ -40,12 +40,33 @@ export const ARTICLE_WILHELMINISCHES_ZEITALTER = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/wilhelminisches-zeitalter/hero.jpg",
+      alt: "Wilhelminisches Zeitalter: Wilhelm II., Flotte und Weltpolitik",
+      width: 1200,
+      height: 675,
+      caption: "Ab 1888 – persönlicher Stil, lautere Weltpolitik.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "**1888** wird **Wilhelm II.** Kaiser. Zwei Jahre später entlässt er **Bismarck** – und das Reich steuert in eine lautere, riskantere **Weltpolitik**.",
     },
     {
       type: "p",
-      text: "Folge 3 der [Saison Deutsches Kaiserreich](/spiel/epoche/epoche-07).",
+      text: "Folge 3 der [Saison Deutsches Kaiserreich](/spiel/epoche/epoche-07). Vertiefung: [Flottenpolitik](/spiel/epoche/epoche-07/artikel/flottenpolitik).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Röhl, J. C. G.: Wilhelm II.** und **Nipperdey, T.: Deutsche Geschichte 1866–1918, Bd. 2 (1992)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **1888 Wilhelm II.** – **1890 Entlassung Bismarcks** – **Neuer Kurs** – **Weltpolitik** – **Flotte vs. Großbritannien** – **Ende November 1918**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **1888** Thron ≠ **1890** Entlassung. **Weltpolitik** ≠ Bismarcksche Bündnisvorsicht. **Wilhelm II.** ≠ Wilhelm I. (Reichsgründung).",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Wilhelminisches Zeitalter" },
     {
@@ -62,31 +83,121 @@ export const ARTICLE_WILHELMINISCHES_ZEITALTER = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/wilhelminisches-zeitalter/steckbrief.jpg",
+      alt: "Steckbrief Wilhelminisches Zeitalter: Kaiser, Weltpolitik, Flotte",
+      width: 1200,
+      height: 675,
+      caption: "Hof, Stadt und Inszenierung – politische Kultur der Epoche.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Das „Wilhelminische“ meint nicht nur den Kaiser persönlich, sondern eine politische Kultur aus Nationalismus, Industriemacht und militärischem Prestige.",
     },
+    {
+      type: "p",
+      text: "Quiz: Ab wann war Wilhelm II. Deutscher Kaiser? → **1888** – nach dem kurzen Kaisertum Friedrichs III.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann entließ Wilhelm II. Bismarck? → **1890** – Ende der Bismarck-Ära.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Drei Merker: **1888** Kaiser · **1890** Bismarck weg · **Weltpolitik/Flotte** bis **November 1918**.",
+    },
+    {
+      type: "p",
+      text: "Reden, Uniformen und Flottenparaden gehörten zur öffentlichen Inszenierung. Der persönliche Herrschaftsanspruch stieß an Verfassung und Parteienrealität – Reibungen waren programmiert.",
+    },
     { type: "h2", id: "wilhelm", text: "Wilhelm II. und das Ende Bismarcks" },
+    {
+      type: "figure",
+      src: "/articles/wilhelminisches-zeitalter/wilhelm.jpg",
+      alt: "Wilhelm II. entlässt Bismarck 1890",
+      width: 1200,
+      height: 675,
+      caption: "1890 – der Reichsgründer muss gehen.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**Wilhelm II.** bestieg **1888** den Thron (nach dem kurzen Kaisertum Friedrichs III.). **1890** entließ er **Bismarck** als Reichskanzler.",
     },
     {
       type: "p",
-      text: "Damit endete die Ära des Reichsgründers. Der „Neue Kurs“ brach mit Teilen der vorsichtigen Bündnispolitik Bismarcks.",
+      text: "Damit endete die Ära des Reichsgründers. Der „Neue Kurs“ brach mit Teilen der vorsichtigen Bündnispolitik Bismarcks und setzte auf lautere Machtansprüche.",
+    },
+    {
+      type: "p",
+      text: "Konflikte um Sozialpolitik, Sozialistengesetz und den Einfluss des Kaisers spielten eine Rolle. Personell und stilistisch war 1890 ein Bruch – nicht das Ende des Kaiserreichs selbst.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was endete 1890 personell an der Reichsspitze der Regierung? → **Bismarcks Kanzlerschaft** – nicht das Kaiserreich selbst.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Welchen Regierungsstil verband man mit Wilhelm II.? → **Persönliche Herrschaftsansprüche und Inszenierung**. Quiz: Was folgte oft genannt? → Der **„Neue Kurs“**.",
+    },
+    {
+      type: "callout",
+      title: "Drei Kaiser 1888",
+      text: "**Wilhelm I.** stirbt · **Friedrich III.** kurz · **Wilhelm II.** ab 1888 – „Dreikaiserjahr“.",
+    },
+    {
+      type: "p",
+      text: "Nachfolger Bismarcks wechselten; der Kaiser blieb die zentrale Symbolfigur. Außenpolitisch wuchs das Risiko von Isolation und Misstrauen.",
     },
     { type: "h2", id: "weltpolitik", text: "Weltpolitik" },
+    {
+      type: "figure",
+      src: "/articles/wilhelminisches-zeitalter/weltpolitik.jpg",
+      alt: "Weltpolitik des Kaiserreichs: globale Machtansprüche, Kolonien und Flotte",
+      width: 1200,
+      height: 675,
+      caption: "Globale Mitgestaltung – und wachsende Spannungen.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**Weltpolitik** bedeutete den Anspruch, als Großmacht weltweit mitzureden – über Kolonien, Flotte und internationale Krisen.",
     },
     {
       type: "p",
-      text: "Diese Haltung steigerte Misstrauen bei den Nachbarn. Besonders die Flottenrüstung belastete das Verhältnis zu **Großbritannien**.",
+      text: "Diese Haltung steigerte Misstrauen bei den Nachbarn. Besonders die Flottenrüstung belastete das Verhältnis zu **Großbritannien** – Details in der [Flottenpolitik](/spiel/epoche/epoche-07/artikel/flottenpolitik).",
+    },
+    {
+      type: "p",
+      text: "Kolonialerwerb und Krisendiplomatie gehörten dazu. Die Rhetorik der „Weltgeltung“ überholte oft die vorsichtige Balance, die Bismarck noch angestrebt hatte.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was bezeichnet „Weltpolitik“? → **Globale Macht- und Mitgestaltungsansprüche**. Quiz: Welche Waffe steigerte den Gegensatz zu Großbritannien? → **Schlachtflotte / Flottenrüstung**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann endete die Herrschaft Wilhelms II.? → **November 1918** – Thronverzicht und Revolution.",
+    },
+    {
+      type: "callout",
+      title: "Brücke zum Krieg",
+      text: "Weltpolitik, Flotte und Bündnisse bereiten den [Weg in den Weltkrieg](/spiel/epoche/epoche-07/artikel/weg-weltkrieg) vor – ohne denselben zu „erklären“ allein.",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Folge 4: **Kolonialismus** – deutsche Kolonien und der Völkermord an Herero und Nama.",
+      text: "Folge 4: **[Kolonialismus](/spiel/epoche/epoche-07/artikel/kolonialismus)** – deutsche Kolonien und der Völkermord an Herero und Nama.",
+    },
+    {
+      type: "p",
+      text: "Lesetipp: [Flottenpolitik](/spiel/epoche/epoche-07/artikel/flottenpolitik) als Vertiefung zu Tirpitz und der Rivalität mit Großbritannien.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **1888 / 1890** – **Weltpolitik** – **Flotte vs. GB**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

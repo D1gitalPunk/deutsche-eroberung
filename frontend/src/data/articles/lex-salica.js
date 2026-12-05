@@ -13,9 +13,9 @@ export const ARTICLE_LEX_SALICA = {
     title: "Lex Salica & Reichsteilungen: Bußen, Söhne, Teilreiche | Deutsche Eroberung",
     description:
       "Lex Salica als Volksrecht der salischen Franken, Bußgelder statt Verfassung, Reichsteilung unter Chlodwigs Söhnen – Austrasien, Neustrien, Burgund erklärt.",
-    image: "/articles/lex-salica/hero.svg",
+    image: "/articles/lex-salica/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-05",
   },
   takeaways: [
     "Die Lex Salica ist das unter Chlodwig aufgezeichnete Volksrecht der salischen Franken.",
@@ -36,12 +36,12 @@ export const ARTICLE_LEX_SALICA = {
   blocks: [
     {
       type: "figure",
-      src: "/articles/lex-salica/hero.svg",
-      alt: "Illustration: Lex Salica als aufgezeichnetes Volksrecht",
+      src: "/articles/lex-salica/hero.jpg",
+      alt: "Schreiber zeichnet die Lex Salica auf Pergament in einer fränkischen Halle auf",
       width: 1200,
       height: 675,
-      caption: "Illustration: Recht wird Schrift – Bußen, nicht Verfassung.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "Recht wird Schrift – Bußen, nicht Verfassung.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -102,12 +102,12 @@ export const ARTICLE_LEX_SALICA = {
     { type: "h2", id: "teilung", text: "Reichsteilung: Brauch, nicht Betriebsunfall" },
     {
       type: "figure",
-      src: "/articles/lex-salica/teilung.svg",
-      alt: "Illustration der merowingischen Teilreiche Austrasien, Neustrien, Burgund",
+      src: "/articles/lex-salica/teilung.jpg",
+      alt: "Drei merowingische Teilreiche Austrasien, Neustrien und Burgund in einer Landschaft",
       width: 1200,
       height: 675,
       caption: "Drei Farben, eine Dynastie: Teilreiche rivalisieren über Generationen.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",

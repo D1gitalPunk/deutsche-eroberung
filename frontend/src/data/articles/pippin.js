@@ -13,9 +13,9 @@ export const ARTICLE_PIPPIN = {
     title: "Pippin 751: Koenigssalbung & Pippinsche Schenkung | Deutsche Eroberung",
     description:
       "Pippin der Juengere wird 751 Koenig, Childerich III. abgesetzt, paepstlicher Segen, Pippinsche Schenkung 754/756 und Kirchenstaat – Karolinger-Dynastiewechsel erklärt.",
-    image: "/articles/pippin/hero.svg",
+    image: "/articles/pippin/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-05",
   },
   takeaways: [
     "751 lässt sich Pippin der Jüngere zum König erheben und salben.",
@@ -36,12 +36,12 @@ export const ARTICLE_PIPPIN = {
   blocks: [
     {
       type: "figure",
-      src: "/articles/pippin/hero.svg",
-      alt: "Illustration: Pippin becomes Frankish king in 751",
+      src: "/articles/pippin/hero.jpg",
+      alt: "Pippin wird 751 zum Frankenkönig erhoben, Childerich wird abgeführt",
       width: 1200,
       height: 675,
-      caption: "Illustration: 751 – der Titel folgt der Macht.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "751 – der Titel folgt der Macht.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -95,12 +95,12 @@ export const ARTICLE_PIPPIN = {
     { type: "h2", id: "salbung", text: "Salbung und paepstlicher Segen" },
     {
       type: "figure",
-      src: "/articles/pippin/salbung.svg",
-      alt: "Illustration: anointing of King Pippin",
+      src: "/articles/pippin/salbung.jpg",
+      alt: "Salbung König Pippins durch einen Bischof in einer steinernen Kirche",
       width: 1200,
       height: 675,
-      caption: "Salbung: sakrale Sprache fuer einen politischen Coup.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "Salbung: sakrale Sprache für einen politischen Coup.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -117,12 +117,12 @@ export const ARTICLE_PIPPIN = {
     { type: "h2", id: "schenkung", text: "Pippinsche Schenkung und Kirchenstaat" },
     {
       type: "figure",
-      src: "/articles/pippin/schenkung.svg",
-      alt: "Illustration: Donation of Pippin creating the Papal States",
+      src: "/articles/pippin/schenkung.jpg",
+      alt: "Pippinsche Schenkung: König übergibt dem Papst eine Urkunde vor italienischer Stadt",
       width: 1200,
       height: 675,
       caption: "754/756: Gebiete in Mittelitalien – Grundlage des Kirchenstaates.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",

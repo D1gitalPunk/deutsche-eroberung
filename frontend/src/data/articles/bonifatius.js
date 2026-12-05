@@ -13,9 +13,9 @@ export const ARTICLE_BONIFATIUS = {
     title: "Bonifatius: Donareiche 723, Fulda 744 | Deutsche Eroberung",
     description:
       "Bonifatius – Apostel der Deutschen: Mission in Hessen und Thueringen, Faellung der Donareiche 723 bei Geismar, Kloster Fulda 744, Tod 754 in Friesland.",
-    image: "/articles/bonifatius/hero.svg",
+    image: "/articles/bonifatius/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-05",
   },
   takeaways: [
     "Bonifatius war ein angelsächsischer Mönch und gilt als „Apostel der Deutschen“.",
@@ -36,12 +36,12 @@ export const ARTICLE_BONIFATIUS = {
   blocks: [
     {
       type: "figure",
-      src: "/articles/bonifatius/hero.svg",
-      alt: "Illustration: Bonifatius on mission in forested Hessen",
+      src: "/articles/bonifatius/hero.jpg",
+      alt: "Bonifatius als Missionar mit Kreuz und Buch in einem hessischen Wald",
       width: 1200,
       height: 675,
-      caption: "Illustration: Mission zwischen Waldkult und Bischofssitz.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "Mission zwischen Waldkult und Bischofssitz.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -95,12 +95,12 @@ export const ARTICLE_BONIFATIUS = {
     { type: "h2", id: "geismar", text: "723: Die Donareiche bei Geismar" },
     {
       type: "figure",
-      src: "/articles/bonifatius/geismar.svg",
-      alt: "Illustration: felling of the Donar oak at Geismar",
+      src: "/articles/bonifatius/geismar.jpg",
+      alt: "Fällung der Donareiche bei Geismar 723 unter Bonifatius",
       width: 1200,
       height: 675,
-      caption: "723 Geismar: Die dem Gott Donar geweihte Eiche faellt – ein oeffentlicher Bruch mit dem alten Kult.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "723 Geismar: Die dem Gott Donar geweihte Eiche fällt – ein öffentlicher Bruch mit dem alten Kult.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
@@ -117,12 +117,12 @@ export const ARTICLE_BONIFATIUS = {
     { type: "h2", id: "fulda", text: "744: Fulda – Kloster und Grab" },
     {
       type: "figure",
-      src: "/articles/bonifatius/fulda.svg",
-      alt: "Illustration: Fulda monastery",
+      src: "/articles/bonifatius/fulda.jpg",
+      alt: "Gründung des Klosters Fulda 744 mit Mönchen und Abteikirche im Bau",
       width: 1200,
       height: 675,
-      caption: "744: Fulda wird gegruendet – spaeter Grab und geistiges Zentrum.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "744: Fulda wird gegründet – später Grab und geistiges Zentrum.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",

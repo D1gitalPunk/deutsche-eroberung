@@ -13,9 +13,9 @@ export const ARTICLE_GOLDENE_ZWANZIGER = {
     title: "Goldene Zwanziger Weimar | Deutsche Eroberung",
     description:
       "Stabilisierung, Kultur und Stresemann – Kernfakten zu den sogenannten Goldenen Zwanzigern der Weimarer Republik.",
-    image: "/articles/goldene-zwanziger/hero.svg",
+    image: "/articles/goldene-zwanziger/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was waren die Goldenen Zwanziger?",
@@ -40,12 +40,33 @@ export const ARTICLE_GOLDENE_ZWANZIGER = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/goldene-zwanziger/hero.jpg",
+      alt: "Goldene Zwanziger: relative Stabilisierung und Kulturblüte in Weimar",
+      width: 1200,
+      height: 675,
+      caption: "Mittlere 1920er – Atempause, nicht Dauerzustand.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Nach Chaos und Inflation wirken die mittleren **1920er Jahre** wie eine Atempause: **relative Stabilisierung**, Kulturboom – und eine Politik der internationalen Verständigung.",
     },
     {
       type: "p",
       text: "Folge 4 der [Saison Weimarer Republik](/spiel/epoche/epoche-08).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Wright, J.: Gustav Stresemann (2002)** und **Winkler, H. A.: Weimar 1918–1933 (1993)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Dawes 1924** – **Stresemann** – **Locarno 1925** – **Völkerbund 1926** – **Berliner Kultur** – **Ende ab 1929**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: „Golden“ ≠ für alle. **1925 Locarno** ≠ **1929 Crash**. **Stresemann** ≠ Wilhelm II.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Goldene Zwanziger" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_GOLDENE_ZWANZIGER = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/goldene-zwanziger/steckbrief.jpg",
+      alt: "Steckbrief Goldene Zwanziger: Wirtschaft, Außenpolitik, Kultur",
+      width: 1200,
+      height: 675,
+      caption: "Relative Erholung – und klare Grenzen des Begriffs.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Der Begriff „golden“ gilt vor allem für Teile der städtischen Mittelschichten und die Kulturmetropolen – Armut und politische Feindschaft verschwanden nicht.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was meint „Goldene Zwanziger“? → **Relative Stabilisierung und Kulturblüte in den mittleren 1920ern**. Quiz: Außenpolitik? → **Gustav Stresemann**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **Dawes** · **Stresemann/Locarno/Völkerbund** · **Kultur Berlin** · **brüchig bis 1929**.",
+    },
+    {
+      type: "p",
+      text: "Rechts und links blieben organisiert. Die Atempause war real – und zeitlich begrenzt.",
+    },
     { type: "h2", id: "stabilisierung", text: "Relative Stabilisierung" },
+    {
+      type: "figure",
+      src: "/articles/goldene-zwanziger/stabilisierung.jpg",
+      alt: "Relative Stabilisierung nach Dawes-Plan und Krediten",
+      width: 1200,
+      height: 675,
+      caption: "Erholung mit Auslandskrediten – anfällig für Schocks.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Nach der Währungsstabilisierung und dem **Dawes-Plan 1924** flossen Kredite; Industrie und Städte erholten sich teilweise. Die parlamentarische Politik funktionierte zeitweise besser als in den Krisenjahren.",
@@ -74,7 +126,33 @@ export const ARTICLE_GOLDENE_ZWANZIGER = {
       type: "p",
       text: "Zugleich blieb die Wirtschaft anfällig für externe Schocks – viele Kredite kamen aus dem Ausland, vor allem aus den USA.",
     },
+    {
+      type: "p",
+      text: "Wohnungsbau, Konsum und neue Industrien (Elektro, Chemie) prägen das Bild der Erholung – ungleich verteilt zwischen Stadt und Land.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was erleichterte 1924 die Erholung? → **Der Dawes-Plan**. Quiz: Was blieb riskant? → **Abhängigkeit von Auslandskrediten**.",
+    },
+    {
+      type: "callout",
+      title: "Relative",
+      text: "**Relativ** stabil heißt: besser als 1923 – nicht „krisenfrei für alle“.",
+    },
+    {
+      type: "p",
+      text: "Als die US-Kredite 1929 stockten, zeigte sich die Abhängigkeit sofort – Übergang zur nächsten Folge.",
+    },
     { type: "h2", id: "stresemann", text: "Stresemann und Kultur" },
+    {
+      type: "figure",
+      src: "/articles/goldene-zwanziger/stresemann.jpg",
+      alt: "Stresemanns Verständigungspolitik und Weimarer Kulturblüte",
+      width: 1200,
+      height: 675,
+      caption: "Locarno, Völkerbund – und moderne Kultur.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**Gustav Stresemann** betrieb Verständigung mit den Westmächten: **Locarno 1925**, **Völkerbundbeitritt 1926**. 1926 erhielt er mit Aristide Briand den **Friedensnobelpreis**.",
@@ -83,10 +161,31 @@ export const ARTICLE_GOLDENE_ZWANZIGER = {
       type: "p",
       text: "Kulturell waren die Jahre geprägt von Experimenten: **Bauhaus**, Film, Literatur, Kabarett – besonders in **Berlin**. Die Moderne polarisierte; Konservative und Rechte bekämpften sie oft scharf.",
     },
+    {
+      type: "p",
+      text: "Stresemann starb 1929. Mit ihm verlor die Republik eine zentrale Figur der Verständigung – kurz vor dem globalen Einbruch.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Locarno? → **1925**. Quiz: Völkerbund? → **1926**. Quiz: Kulturmetropole? → **Berlin**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Womit endete die relative Stabilität? → **Mit der Weltwirtschaftskrise ab 1929**.",
+    },
+    {
+      type: "callout",
+      title: "Zwei Seiten",
+      text: "**Diplomatie + Kultur** der mittleren 1920er ≠ **Ende der Feindschaft** gegen die Republik.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Folge 5: **Weltwirtschaftskrise** – der Einbruch ab 1929 und die politische Radikalisierung.",
+      text: "Folge 5: **[Weltwirtschaftskrise](/spiel/epoche/epoche-08/artikel/weltwirtschaftskrise)** – Einbruch ab 1929 und Radikalisierung.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Dawes/Kredite** – **Stresemann Locarno/Völkerbund** – **brüchig bis 1929**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

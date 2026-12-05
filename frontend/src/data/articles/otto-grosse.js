@@ -13,9 +13,9 @@ export const ARTICLE_OTTO_GROSSE = {
     title: "Otto der Große: Lechfeld 955 & Kaiser 962 | Deutsche Eroberung",
     description:
       "Otto I. der Große: Krönung in Aachen 936, Sieg auf dem Lechfeld 955, Kaiserkrönung in Rom 962, Erzbistum Magdeburg 968 – Ottonenherrschaft erklärt.",
-    image: "/articles/otto-grosse/hero.svg",
+    image: "/articles/otto-grosse/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wer war Otto der Große?",
@@ -34,11 +34,22 @@ export const ARTICLE_OTTO_GROSSE = {
     { term: "Kaiserkrönung 962", text: "Papst Johannes XII. krönt Otto I. am 2. Februar 962 in Rom." },
     { term: "Magdeburg", text: "968 von Otto als Erzbistum gegründet; Zentrum der Ostmission." },
     { term: "Memleben", text: "Sterbeort Ottos I. 973." },
+    { term: "Johannes XII.", text: "Papst, der Otto am 2. Februar 962 in Rom zum Kaiser krönt." },
+    { term: "Aachen 936", text: "Königskrönung Ottos in der Pfalzkapelle Karls – nicht die Kaiserkrönung." },
   ],
   promo: {
     products: ["chronistin-tee", "reichskarte-hoodie", "banner-poster", "kaiser-tasse"],
   },
   blocks: [
+    {
+      type: "figure",
+      src: "/articles/otto-grosse/hero.jpg",
+      alt: "Otto der Große als Kaiser mit Reichsapfel und Szepter",
+      width: 1200,
+      height: 675,
+      caption: "936–973: Aachen, Lechfeld, Rom – Otto I. wird Kaiser.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Mit **Otto I.** wird aus der sächsischen Königsherrschaft eine **Kaiserpolitik**. Sohn [Heinrichs I.](/spiel/epoche/epoche-02/artikel/heinrich-i), gekrönt **936 in Aachen**, siegt er **955** auf dem **Lechfeld** und wird **962** in Rom Kaiser.",
@@ -49,7 +60,11 @@ export const ARTICLE_OTTO_GROSSE = {
     },
     {
       type: "p",
-      text: "Merksatz: Aachen 936 – Lechfeld 955 – Rom 962 – Magdeburg 968 – Tod 973 in Memleben.",
+      text: "Merksatz: Aachen **936** – Lechfeld **955** – Rom **962** – Magdeburg **968** – Tod **973** in Memleben.",
+    },
+    {
+      type: "p",
+      text: "Riade 933 war Heinrichs erster Ungarnsieg. Ottos Lechfeld ist der Einschnitt, den Schule als Ende der großen Streifzüge merkt – und die Kaiserkrönung macht aus dem Sachsenkönig einen römischen Kaiser.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Otto I." },
     {
@@ -69,37 +84,85 @@ export const ARTICLE_OTTO_GROSSE = {
       type: "p",
       text: "Althoff (2013) und das Kulturhistorische Museum Magdeburg bündeln Herrschaft, Ritual und Mission – für Schule reichen die stabilen Merksätze oben.",
     },
+    {
+      type: "p",
+      text: "Quiz-Fallen: Aachen 936 ≠ Rom 962; Lechfeld ≠ Riade; Johannes XII. ≠ Leo III. (Karl 800).",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Fünf Zahlen: 936 · 955 · 962 · 968 · 973. Fünf Inhalte – nicht vermischen.",
+    },
     { type: "h2", id: "aachen", text: "936: Krönung in Aachen" },
+    {
+      type: "figure",
+      src: "/articles/otto-grosse/aachen.jpg",
+      alt: "Königskrönung Ottos I. in der Aachener Pfalzkapelle 936",
+      width: 1200,
+      height: 675,
+      caption: "936 Aachen: Krönung in der Pfalzkapelle Karls – Signal der Tradition.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "**936** wird Otto in **Aachen** gekrönt – in der Pfalzkapelle **Karls des Großen**. Das Signal ist klar: Er stellt sich in die karolingische Tradition, obwohl er Sachse ist.",
     },
     {
       type: "p",
-      text: "Quiz-Kern: Ort der Königskrönung = **Aachen**, nicht Rom. Rom kommt erst mit der **Kaiserkrönung 962**.",
+      text: "Quiz-Kern: Ort der Königskrönung = **Aachen**, nicht Rom. Rom kommt erst mit der **Kaiserkrönung 962**. Vater Heinrich war in Fritzlar erhoben worden – Otto wählt bewusst Aachen.",
+    },
+    {
+      type: "p",
+      text: "Die Pfalzkapelle ist Erinnerungsort und Herrschaftstheater zugleich. Wer hier krönt, beansprucht Kontinuität zum Frankenreich Karls.",
     },
     { type: "h2", id: "lechfeld", text: "955: Das Lechfeld bei Augsburg" },
+    {
+      type: "figure",
+      src: "/articles/otto-grosse/lechfeld.jpg",
+      alt: "Schlacht auf dem Lechfeld 955: Otto I. besiegt die Ungarn",
+      width: 1200,
+      height: 675,
+      caption: "955 Lechfeld: Ende der großen ungarischen Streifzüge.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**955** besiegt Otto die Ungarn auf dem **Lechfeld** bei Augsburg. Danach enden die großen Streifzüge; die Ungarn werden im **Karpatenbecken sesshaft**.",
     },
     {
       type: "p",
-      text: "Nicht verwechseln mit **Riade 933** (Heinrich I.). Lechfeld ist der Einschnitt, den Schule und Quiz als Ende der Ungarngefahr merken.",
+      text: "Nicht verwechseln mit **Riade 933** ([Heinrich I.](/spiel/epoche/epoche-02/artikel/heinrich-i)). Lechfeld ist der Einschnitt, den Schule und Quiz als Ende der Ungarngefahr merken.",
     },
     {
       type: "callout",
       title: "Nach dem Lechfeld",
       text: "Die Ungarn verschwinden nicht – sie werden sesshaft. Der Wandel von Reiterkrieg zu Königreich Ungarn gehört zur europäischen Neuordnung des 10. Jahrhunderts.",
     },
+    {
+      type: "p",
+      text: "Quiz: Schlacht **955** = **Lechfeld**; Folge = sesshaft im **Karpatenbecken** – nicht „sie erobern Rom“.",
+    },
     { type: "h2", id: "kaiser", text: "962: Kaiserkrönung in Rom" },
+    {
+      type: "figure",
+      src: "/articles/otto-grosse/kaiser.jpg",
+      alt: "Kaiserkrönung Ottos I. durch Papst Johannes XII. in Rom 962",
+      width: 1200,
+      height: 675,
+      caption: "2. Februar 962: Johannes XII. krönt Otto in Rom zum Kaiser.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Am **2. Februar 962** krönt Papst **Johannes XII.** Otto in **Rom** zum Kaiser. Damit knüpft der Westen wieder an Kaisertum und Rom-Idee an – Grundlage dessen, was später **Heiliges Römisches Reich** heißt.",
     },
     {
       type: "p",
-      text: "Quiz: Jahr **962**, Ort **Rom**, Papst **Johannes XII.** – nicht 800 (Karl) und nicht 936 (Königskrönung).",
+      text: "Quiz: Jahr **962**, Ort **Rom**, Papst **Johannes XII.** – nicht 800 (Karl / Leo III.) und nicht 936 (Königskrönung Aachen).",
+    },
+    {
+      type: "p",
+      text: "Die Kaiserwürde bindet Ottos Herrschaft an Rom und an die Papstpolitik – mit Folgen für die nächsten Generationen bis zu den Saliern und dem Investiturstreit.",
     },
     { type: "h2", id: "magdeburg", text: "968: Erzbistum Magdeburg" },
     {
@@ -110,6 +173,10 @@ export const ARTICLE_OTTO_GROSSE = {
       type: "p",
       text: "Otto stirbt **973 in Memleben**. Die Ottonen stützen sich besonders auf **Bischöfe und Reichsäbte** – nicht auf Städte oder Söldnerheere im späteren Sinn.",
     },
+    {
+      type: "p",
+      text: "Quiz: Erzbistum **Magdeburg 968**; Tod **973 Memleben**; Stütze = **Bischöfe und Reichsäbte**.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
@@ -117,7 +184,12 @@ export const ARTICLE_OTTO_GROSSE = {
     },
     {
       type: "p",
-      text: "Drei Punkte: Aachen 936 – Lechfeld 955 – Kaiser 962. Dann: Wissen beweisen.",
+      text: "Drei Punkte: Aachen **936** – Lechfeld **955** – Kaiser **962**. Dazu Magdeburg und Memleben. Dann: Wissen beweisen.",
+    },
+    {
+      type: "callout",
+      title: "Weiter",
+      text: "Vertiefung: [Das Reichskirchensystem](/spiel/epoche/epoche-02/artikel/reichskirche).",
     },
   ],
   faq: [
@@ -127,6 +199,8 @@ export const ARTICLE_OTTO_GROSSE = {
     { q: "Welches Erzbistum gründete Otto 968?", a: "Magdeburg – Zentrum der Ostmission." },
     { q: "Wo starb Otto I.?", a: "973 in Memleben." },
     { q: "Worauf stützten sich die Ottonen besonders?", a: "Auf Bischöfe und Reichsäbte." },
+    { q: "Welcher Papst krönte Otto 962?", a: "Johannes XII." },
+    { q: "Was geschah nach dem Lechfeld mit den Ungarn?", a: "Sie wurden im Karpatenbecken sesshaft." },
   ],
   sources: [
     "Althoff, G.: Die Ottonen, 2013",

@@ -13,9 +13,9 @@ export const ARTICLE_KOLONIALISMUS = {
     title: "Deutscher Kolonialismus | Deutsche Eroberung",
     description:
       "Deutsche Kolonien ab den 1880er Jahren, Herrschaftspraxis und Verweis auf den Völkermord an Herero und Nama – Kernfakten.",
-    image: "/articles/kolonialismus/hero.svg",
+    image: "/articles/kolonialismus/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war der deutsche Kolonialismus?",
@@ -40,12 +40,33 @@ export const ARTICLE_KOLONIALISMUS = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/kolonialismus/hero.jpg",
+      alt: "Deutscher Kolonialismus: Herrschaft und Ungleichheit in Übersee",
+      width: 1200,
+      height: 675,
+      caption: "Ab den 1880er Jahren – Kolonialmacht mit Gewaltgeschichte.",
+      credit: "Illustration · Deutsche Eroberung · kritische Erinnerung",
+    },
+    {
       type: "p",
       text: "Auch das junge Kaiserreich wurde **Kolonialmacht**. Die Geschichte dieser Herrschaft gehört zur kritischen Erinnerung – nicht zur Heldengeschichte.",
     },
     {
       type: "p",
-      text: "Folge 4 der [Saison Deutsches Kaiserreich](/spiel/epoche/epoche-07).",
+      text: "Folge 4 der [Saison Deutsches Kaiserreich](/spiel/epoche/epoche-07). Vertiefung: [Herero und Nama](/spiel/epoche/epoche-07/artikel/herero-nama).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Conrad, S.: Deutsche Kolonialgeschichte (2008)** und **Zimmerer, J.: Von Windhuk nach Auschwitz? (2011)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **1880er Kolonien** – **Berliner Konferenz 1884/85** – **Schutzgebiete** – **Zwang und Gewalt** – **Völkermord Herero/Nama 1904–1908**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Kolonialismus** ≠ „Zivilisierungsmission“ als Fakt. **Schutzgebiete** = Kolonien. **Südwestafrika** = heutiges **Namibia**.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Deutscher Kolonialismus" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_KOLONIALISMUS = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/kolonialismus/steckbrief.jpg",
+      alt: "Steckbrief Kolonialismus: europäische Aufteilung Afrikas",
+      width: 1200,
+      height: 675,
+      caption: "Berliner Konferenz 1884/85 – Aufteilung ohne Zustimmung der Betroffenen.",
+      credit: "Illustration · Deutsche Eroberung · kritische Erinnerung",
+    },
+    {
       type: "p",
       text: "Auf der Berliner Konferenz **1884/85** regelten europäische Mächte Ansprüche in Afrika – im Geist der Aufteilung ohne Zustimmung der betroffenen Gesellschaften.",
     },
+    {
+      type: "p",
+      text: "Quiz: Ab wann erwarb das Reich intensiv Kolonien? → **1880er Jahre**. Quiz: Wann fand die Berliner Konferenz statt? → **1884/85**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **1880er** · **Afrika/Pazifik** · **Schutzgebiete** · **Gewalt / Völkermord in Südwestafrika**.",
+    },
+    {
+      type: "p",
+      text: "Motive waren Rohstoffe, Märkte, Siedlungsideologien und Prestige im Konzert der Großmächte. Die „Weltpolitik“ des Wilhelminischen Zeitalters verstärkte den Druck auf koloniale Präsenz.",
+    },
     { type: "h2", id: "kolonien", text: "Deutsche Kolonien" },
+    {
+      type: "figure",
+      src: "/articles/kolonialismus/kolonien.jpg",
+      alt: "Deutsche Kolonien: u. a. Deutsch-Südwestafrika und weitere Schutzgebiete",
+      width: 1200,
+      height: 675,
+      caption: "Südwestafrika, Ostafrika, Kamerun, Togo und Pazifikgebiete.",
+      credit: "Illustration · Deutsche Eroberung · kritische Erinnerung",
+    },
     {
       type: "p",
       text: "Zu den deutschen Kolonien zählten u. a. **Deutsch-Südwestafrika**, **Deutsch-Ostafrika**, **Kamerun**, **Togo** sowie Gebiete im **Pazifik**.",
@@ -74,19 +126,70 @@ export const ARTICLE_KOLONIALISMUS = {
       type: "p",
       text: "Die zeitgenössische Sprache sprach von „Schutzgebieten“. Für die kolonisierten Menschen bedeutete das fremde Herrschaft und oft Land- und Rechtsverlust.",
     },
+    {
+      type: "p",
+      text: "Verwaltung, Mission und Unternehmen griffen in lokale Gesellschaften ein. Widerstand und Anpassung existierten nebeneinander; die Macht lag bei der Kolonialmacht.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Welche Region gehörte u. a. zu den deutschen Kolonien? → **Deutsch-Südwestafrika**. Quiz: Wie nannte man Kolonien oft? → **Schutzgebiete**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Welche Motive trieben den Kolonialismus? → **Wirtschaft, Prestige und Weltpolitik**.",
+    },
+    {
+      type: "callout",
+      title: "Sprache beachten",
+      text: "**„Schutzgebiet“** klingt neutral – meinte aber **Herrschaft**. Quiz und Unterricht sollten den Begriff kritisch einordnen.",
+    },
+    {
+      type: "p",
+      text: "Nach dem Ersten Weltkrieg verlor Deutschland die Kolonien. Die Gewaltgeschichte blieb – und gehört zur deutschen Erinnerungspflicht.",
+    },
     { type: "h2", id: "herrschaft", text: "Herrschaft und Gewalt" },
+    {
+      type: "figure",
+      src: "/articles/kolonialismus/herrschaft.jpg",
+      alt: "Kolonialherrschaft: Zwang, Ungleichheit und Gewalt ohne Glorifizierung",
+      width: 1200,
+      height: 675,
+      caption: "Zwang und Ungleichheit – keine Heldengeschichte.",
+      credit: "Illustration · Deutsche Eroberung · kritische Erinnerung",
+    },
     {
       type: "p",
       text: "Kolonialverwaltung und Unternehmen nutzten Zwangsarbeit, Steuern und militärische Gewalt. Widerstand wurde brutal unterdrückt.",
     },
     {
       type: "p",
-      text: "In **Deutsch-Südwestafrika** führten deutsche Truppen 1904–1908 den **Völkermord an den Herero und Nama** – das schwerste Verbrechen deutscher Kolonialgeschichte.",
+      text: "In **Deutsch-Südwestafrika** führten deutsche Truppen 1904–1908 den **Völkermord an den Herero und Nama** – das schwerste Verbrechen deutscher Kolonialgeschichte. Details: [Herero und Nama](/spiel/epoche/epoche-07/artikel/herero-nama).",
+    },
+    {
+      type: "p",
+      text: "Auch in anderen Kolonien gab es Aufstände und harte Niederschlagung (u. a. in Ostafrika). Gewalt war strukturell, nicht „Ausnahme“ einer ansonsten friedlichen Herrschaft.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was kennzeichnete die Kolonialherrschaft? → **Zwang, Ungleichheit und Gewalt**. Quiz: Welches Verbrechen geschah in Südwestafrika? → **Völkermord an Herero und Nama**.",
+    },
+    {
+      type: "callout",
+      title: "Erinnerung",
+      text: "Kolonialgeschichte gehört in den Unterricht als **kritische Bildungsaufgabe** – ohne Verharmlosung, ohne Spektakel.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Zu welcher Saison gehört dieses Thema? → **Saison 07 Deutsches Kaiserreich** (1871–1918).",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Folge 5: **Weg in den Weltkrieg** – Bündnisse und Julikrise 1914.",
+      text: "Vertiefung: **[Herero und Nama](/spiel/epoche/epoche-07/artikel/herero-nama)**. Folge 5: **[Weg in den Weltkrieg](/spiel/epoche/epoche-07/artikel/weg-weltkrieg)**.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **1880er / 1884/85** – **Schutzgebiete in Afrika/Pazifik** – **Gewalt und Völkermord in Südwestafrika**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

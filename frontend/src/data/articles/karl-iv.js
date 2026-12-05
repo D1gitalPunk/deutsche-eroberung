@@ -13,9 +13,9 @@ export const ARTICLE_KARL_IV = {
     title: "Karl IV. und Prag: Universität 1348 | Deutsche Eroberung",
     description:
       "Karl IV. aus dem Haus Luxemburg: Residenz Prag, Universitätsgründung 1348, Neustadt, Karlsbrücke und Karlštejn als Aufbewahrungsort der Reichskleinodien.",
-    image: "/articles/karl-iv/hero.svg",
+    image: "/articles/karl-iv/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wer war Karl IV.?",
@@ -40,12 +40,29 @@ export const ARTICLE_KARL_IV = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Nach den frühen Habsburgern prägt ein **Luxemburger** das 14. Jahrhundert: **Karl IV.** Er verbindet böhmische Königsherrschaft mit dem römisch-deutschen Königtum und baut **Prag** zur Residenz aus.",
+      type: "figure",
+      src: "/articles/karl-iv/hero.jpg",
+      alt: "Karl IV.: Luxemburger Kaiser, Prag als Residenz und Universität 1348",
+      width: 1200,
+      height: 675,
+      caption: "Luxemburg – Prag – Universität 1348.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Folge 2 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03). Die Wahlordnung erklärt die [Goldene Bulle](/spiel/epoche/epoche-03/artikel/goldene-bulle).",
+      text: "Nach den frühen Habsburgern ([Rudolf I.](/spiel/epoche/epoche-03/artikel/rudolf)) prägt ein **Luxemburger** das 14. Jahrhundert: **Karl IV.** Er verbindet böhmische Königsherrschaft mit dem römisch-deutschen Königtum und baut **Prag** zur Residenz aus.",
+    },
+    {
+      type: "p",
+      text: "Folge 2 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03). Die Wahlordnung erklärt die [Goldene Bulle](/spiel/epoche/epoche-03/artikel/goldene-bulle) **1356**.",
+    },
+    {
+      type: "p",
+      text: "Seibt (2003) verbindet Karls Politik mit Prag als kulturellem und politischem Zentrum. Das Lexikon liefert die Kernfakten für Folge 2.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Luxemburg** – **Prag** Residenz – **Universität 1348** – **Neustadt**, **Karlsbrücke**, **Karlštejn** (Reichskleinodien).",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Karl IV." },
     {
@@ -63,30 +80,99 @@ export const ARTICLE_KARL_IV = {
     },
     {
       type: "p",
-      text: "Im Quiz: Haus = **Luxemburg**, nicht Habsburg, Wittelsbach oder Staufer. Er war auch **König von Böhmen**.",
+      text: "Quiz-Fallen: Haus = **Luxemburg**, nicht Habsburg, Wittelsbach oder Staufer; Universität Prag **1348** ≠ Heidelberg **1386**; Karlštejn ≠ Universität.",
+    },
+    {
+      type: "p",
+      text: "Im Quiz: Er war auch **König von Böhmen**. Doppelrolle Luxemburg/Böhmen/Reich prägt seine Herrschaft.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: Luxemburg · Prag · Universität 1348 · Karlštejn = Reichskleinodien.",
     },
     { type: "h2", id: "prag", text: "Prag als Residenz" },
     {
       type: "p",
-      text: "Karl macht **Prag** zu seiner Residenz. Die Stadt wird politisches und kulturelles Zentrum – nicht nur böhmische Königsstadt, sondern Bühne des Reiches.",
+      text: "Karl macht **Prag** zu seiner Residenz. Die Stadt wird politisches und kulturelles Zentrum – nicht nur böhmische Königsstadt, sondern Bühne des Reiches und der luxemburgischen Dynastie.",
     },
     {
       type: "p",
-      text: "Residenz heißt: Hof, Verwaltung, Repräsentation. Prag erhält unter Karl eine neue städtebauliche und symbolische Bedeutung.",
+      text: "Residenz heißt: Hof, Verwaltung, Repräsentation. Prag erhält unter Karl eine neue städtebauliche und symbolische Bedeutung – sichtbar an Neustadt und Brücke.",
+    },
+    {
+      type: "p",
+      text: "Wer **Frankfurt** oder **Aachen** nur als Wahl- und Krönungsorte kennt, sollte **Prag** als **Lebens- und Regierungszentrum** Karls ergänzen – das ist eine typische Klausur-Falle.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Prag = **Residenz**, nicht „nur Festung“, kein Hansekontor, kein Papstsitz.",
     },
     { type: "h2", id: "universitaet", text: "1348: Universität Prag" },
     {
-      type: "p",
-      text: "**1348** gründet Karl in Prag die **erste Universität Mitteleuropas**. Heidelberg (1386), Wien (1365) und andere folgen später – Prag steht am Anfang dieser Reihe im Osten Mitteleuropas.",
+      type: "figure",
+      src: "/articles/karl-iv/universitaet.jpg",
+      alt: "Universitätsgründung 1348 in Prag: erste Universität Mitteleuropas unter Karl IV.",
+      width: 1200,
+      height: 675,
+      caption: "1348: erste Universität Mitteleuropas.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
-      text: "Quiz-Kern: Universität = **Prag**, Jahr = **1348**, Rang = **erste in Mitteleuropa**.",
+      text: "**1348** gründet Karl in Prag die **erste Universität Mitteleuropas**. Sie steht am Anfang der mittelalterlichen Universitätslandschaft im Osten – vor [Heidelberg 1386](/spiel/epoche/epoche-03/artikel/universitaeten) und anderen deutschen Gründungen in dieser Reihenfolge im Lexikon.",
+    },
+    {
+      type: "p",
+      text: "Universitäten lehren damals vor allem **Latein** und die artes liberales; Karls Gründung macht Prag zum Gelehrtenort – parallel zur städtischen Repräsentation.",
+    },
+    {
+      type: "p",
+      text: "Die Pest erreicht das Reich im selben Jahr **1348/49** – chronologisch wichtig, aber nicht mit der Universität verwechseln: Gründung und Seuche sind zwei Fakten desselben Jahrzehnts.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Kern: Universität = **Prag**, Jahr = **1348**, Rang = **erste in Mitteleuropa** – nicht Köln allein, nicht Wien vor Prag in dieser Aussage.",
+    },
+    {
+      type: "callout",
+      title: "Universitäts-Reihenfolge",
+      text: "Prag 1348 (Karl IV.) steht vor Heidelberg 1386 im typischen Schulstoff dieser Saison.",
     },
     { type: "h2", id: "bauten", text: "Neustadt, Karlsbrücke, Karlštejn" },
     {
+      type: "figure",
+      src: "/articles/karl-iv/bauten.jpg",
+      alt: "Prager Neustadt und Karlsbrücke: Stadtbau unter Karl IV.",
+      width: 1200,
+      height: 675,
+      caption: "Stadtausbau: Neustadt und Karlsbrücke.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
+      type: "figure",
+      src: "/articles/karl-iv/karlstejn.jpg",
+      alt: "Burg Karlštejn: Aufbewahrungsort der Reichskleinodien unter Karl IV.",
+      width: 1200,
+      height: 675,
+      caption: "Karlštejn: Reichskleinodien sicher verwahren.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "Unter Karl entstehen die **Prager Neustadt**, die **Karlsbrücke** und die Burg **Karlštejn**. Karlštejn dient als **Aufbewahrungsort der Reichskleinodien** – Herrschaftszeichen brauchen einen sicheren Ort.",
+      text: "Unter Karl entstehen die **Prager Neustadt**, die **Karlsbrücke** und die Burg **Karlštejn**. Neustadt und Brücke prägen das Stadtbild; Karlštejn dient als **Aufbewahrungsort der Reichskleinodien** – Herrschaftszeichen brauchen einen sicheren Ort.",
+    },
+    {
+      type: "p",
+      text: "Die **Reichskleinodien** sind kaiserliche Insignien und Schatz des Reiches. Karlštejn ist keine Universität, kein Hansetag, keine Synagoge – im Quiz oft als Funktion geprüft.",
+    },
+    {
+      type: "p",
+      text: "Die **Karlsbrücke** verbindet die Stadt über die Moldau; sie gehört zu Karls Prag-Programm wie die Neustadt als Erweiterung der Residenz.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Brücke = **Karlsbrücke**; Zusatzbau Stadt = **Prager Neustadt**; Burg für Kleinodien = **Karlštejn**.",
     },
     {
       type: "callout",
@@ -105,7 +191,7 @@ export const ARTICLE_KARL_IV = {
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Die [Goldene Bulle von 1356](/spiel/epoche/epoche-03/artikel/goldene-bulle) regelt die Königswahl durch sieben Kurfürsten. Später folgen Hanse, Pest und Universitäten im Reich.",
+      text: "Die [Goldene Bulle von 1356](/spiel/epoche/epoche-03/artikel/goldene-bulle) regelt die Königswahl durch sieben Kurfürsten. Später folgen [Hanse](/spiel/epoche/epoche-03/artikel/hanse), [Pest](/spiel/epoche/epoche-03/artikel/pest) und [Universitäten](/spiel/epoche/epoche-03/artikel/universitaeten) im Reich.",
     },
     {
       type: "p",

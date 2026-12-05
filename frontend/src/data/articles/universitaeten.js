@@ -13,9 +13,9 @@ export const ARTICLE_UNIVERSITAETEN = {
     title: "Erste Universitäten: Heidelberg 1386 | Deutsche Eroberung",
     description:
       "Universitätsgründungen: Prag 1348, Wien 1365, Heidelberg 1386, Köln, Erfurt, Leipzig 1409 – freie Künste und Latein als Gelehrtensprache.",
-    image: "/articles/universitaeten/hero.svg",
+    image: "/articles/universitaeten/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Welche ist die älteste Universität im heutigen Deutschland?",
@@ -40,12 +40,29 @@ export const ARTICLE_UNIVERSITAETEN = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Neben Residenz und Handel wächst eine neue Institution: die **Universität**. Von Prag aus entsteht ein Netz von Hochschulen – auch im heutigen Deutschland.",
+      type: "figure",
+      src: "/articles/universitaeten/hero.jpg",
+      alt: "Erste Universitäten: Prag, Wien, Heidelberg 1386 und das gelehrte Netz im Reich",
+      width: 1200,
+      height: 675,
+      caption: "Prag–Wien–Heidelberg – Latein und freie Künste.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Folge 5 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03). Kirche und Reform: [Konzil von Konstanz](/spiel/epoche/epoche-03/artikel/konstanz).",
+      text: "Neben Residenz und Handel wächst eine neue Institution: die **Universität**. Von **[Prag](/spiel/epoche/epoche-03/artikel/karl-iv)** aus entsteht ein Netz von Hochschulen – auch im heutigen Deutschland.",
+    },
+    {
+      type: "p",
+      text: "Folge 5 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03). Kirche und Reform: [Konzil von Konstanz](/spiel/epoche/epoche-03/artikel/konstanz). Die [Pest](/spiel/epoche/epoche-03/artikel/pest) liegt zeitlich davor – Universitäten wachsen danach weiter.",
+    },
+    {
+      type: "p",
+      text: "Überblick: **Rüegg, W. (Hg.): Geschichte der Universität in Europa, Bd. 1 (1993)**; Gründungsurkunden und Universitätsarchive (z. B. Heidelberg) belegen die Daten.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Prag 1348**, **Wien 1365**, **Heidelberg 1386** (älteste im heutigen Deutschland) – **Köln 1388**, **Erfurt 1392**, **Leipzig 1409** – **Latein**.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Frühe Universitäten" },
     {
@@ -61,28 +78,102 @@ export const ARTICLE_UNIVERSITAETEN = {
         ["Leipzig", "1409"],
       ],
     },
+    {
+      type: "p",
+      text: "Quiz-Falle „älteste Universität überhaupt“: **Prag 1348** (Karl IV.) – „älteste im **heutigen Deutschland**“: **Heidelberg 1386**. Zwei verschiedene Fragen, zwei Antworten.",
+    },
+    {
+      type: "p",
+      text: "Leipzig **1409** entsteht nach Auszug deutscher Studenten aus **Prag** – nicht 1348 oder 1386 verwechseln.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Heidelberg 1386 · Leipzig 1409 · zuerst freie Künste · Unterrichtssprache Latein.",
+    },
     { type: "h2", id: "heidelberg", text: "Heidelberg 1386" },
+    {
+      type: "figure",
+      src: "/articles/universitaeten/heidelberg.jpg",
+      alt: "Universität Heidelberg 1386: älteste Universität im heutigen Deutschland",
+      width: 1200,
+      height: 675,
+      caption: "1386 – älteste im heutigen Deutschland.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "**1386** wird in **Heidelberg** die älteste Universität im **heutigen Deutschland** gegründet. Prag und Wien sind älter, liegen aber nicht in den heutigen deutschen Grenzen – deshalb der Merksatz „älteste im heutigen Deutschland“.",
     },
     {
       type: "p",
-      text: "Quellenpflege: Universität Heidelberg, Universitätsarchiv. Überblick: **Rüegg, W. (Hg.): Geschichte der Universität in Europa, Bd. 1 (1993)**.",
+      text: "Quellenpflege: Universität Heidelberg, Universitätsarchiv. Die Stub-Zahl **1386** ist die Kernantwort für Heidelberg-Fragen.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Multiple Choice „älteste im heutigen Deutschland“ → **Heidelberg** (nicht Köln, Leipzig oder Erfurt).",
+    },
+    {
+      type: "p",
+      text: "Heidelberg ≠ **Karlštejn** (Burg und Reichskleinodien bei Karl IV.) – Universitäten und Burgen nicht vermischen.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "Prag 1348 = Karl IV. und erste in Mitteleuropa – Heidelberg 1386 = älteste im heutigen Deutschland.",
     },
     { type: "h2", id: "weitere", text: "Köln, Erfurt, Leipzig" },
+    {
+      type: "figure",
+      src: "/articles/universitaeten/weitere.jpg",
+      alt: "Universitäten Köln 1388, Erfurt 1392 und Leipzig 1409",
+      width: 1200,
+      height: 675,
+      caption: "Reihe nach Heidelberg.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Es folgen **Köln (1388)**, **Erfurt** (eröffnet **1392**) und **Leipzig (1409)**. Leipzig entsteht nach einem **Auszug deutscher Studenten aus Prag**.",
     },
     {
       type: "p",
-      text: "Quiz: Leipzig = **1409**, nicht 1348 oder 1386. Die Reihe nach Heidelberg merken.",
+      text: "Quiz: Köln = **1388** (nach Heidelberg), Erfurt = **1392** (Eröffnung), Leipzig = **1409** – keine Daten aus der Pest- oder Bulle-Folge.",
+    },
+    {
+      type: "p",
+      text: "Erfurt verbindet sich im Gedächtnis auch mit dem [Erfurter Schatz](/spiel/epoche/epoche-03/artikel/pogrome) – die Universitätsgründung ist ein **eigenes** Thema (1392).",
+    },
+    {
+      type: "p",
+      text: "Die Reihenfolge nach Heidelberg zu kennen, hilft bei „welches Jahr gehört zu welcher Stadt?“ – typische Sortieraufgaben.",
+    },
+    {
+      type: "callout",
+      title: "Leipzig 1409",
+      text: "Gründung nach Auszug aus Prag – Merksatz für das letzte Datum in der Stub-Reihe.",
     },
     { type: "h2", id: "studium", text: "Freie Künste und Latein" },
     {
+      type: "figure",
+      src: "/articles/universitaeten/studium.jpg",
+      alt: "Mittelalterliches Studium: artes liberales und Latein als Gelehrtensprache",
+      width: 1200,
+      height: 675,
+      caption: "Zuerst freie Künste – dann höhere Fakultäten.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "Studiert werden zunächst die **„freien Künste“**, danach Theologie, Recht oder Medizin – auf **Latein**. Deutsch ist nicht die Hörsaalsprache der gelehrten Welt.",
+      text: "Studiert werden zunächst die **„freien Künste“** (artes liberales), danach Theologie, Recht oder Medizin – auf **Latein**. Deutsch ist nicht die Hörsaalsprache der gelehrten Welt.",
+    },
+    {
+      type: "p",
+      text: "Quiz: „Was studierte man zuerst?“ → **Die freien Künste** – nicht Medizin oder Jura als Einstieg. „Welche Sprache?“ → **Latein**, nicht Deutsch.",
+    },
+    {
+      type: "p",
+      text: "Was folgte auf die freien Künste? → **Theologie, Recht oder Medizin** (höhere Fakultäten) – nicht Handwerk oder Fehde als Lexikon-Antwort.",
     },
     {
       type: "callout",
@@ -94,6 +185,14 @@ export const ARTICLE_UNIVERSITAETEN = {
       type: "p",
       text: "Gründungsurkunden, Matrikeln und Statuten belegen Daten und Studienordnung. Die Stub-Zahlen zu Heidelberg, Köln, Erfurt und Leipzig sind die Quiz-Basis.",
     },
+    {
+      type: "p",
+      text: "Rüegg (1993) und die Archive der Gründungsuniversitäten liefern den Rahmen; für die App gelten die Lexikon-Kernjahre ohne jede Professorenliste.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Falle Gelehrtensprache: **Latein** – nicht Griechisch als Alltagssprache des Hörsaals, nicht Französisch des späteren Absolutismus.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
@@ -101,7 +200,7 @@ export const ARTICLE_UNIVERSITAETEN = {
     },
     {
       type: "p",
-      text: "Drei Punkte: Heidelberg 1386; Leipzig 1409; Latein und freie Künste. Dann: Wissen beweisen.",
+      text: "Drei Punkte: **Heidelberg 1386**; **Leipzig 1409**; **Latein** und **freie Künste**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

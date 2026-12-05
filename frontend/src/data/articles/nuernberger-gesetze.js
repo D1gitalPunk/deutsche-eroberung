@@ -13,9 +13,9 @@ export const ARTICLE_NUERNBERGER_GESETZE = {
     title: "Nürnberger Gesetze 1935 | Deutsche Eroberung",
     description:
       "Was die Nürnberger Gesetze 1935 bedeuteten – faktische Kernfakten zur rassistischen Entrechtung im NS-Staat.",
-    image: "/articles/nuernberger-gesetze/hero.svg",
+    image: "/articles/nuernberger-gesetze/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was waren die Nürnberger Gesetze?",
@@ -40,12 +40,33 @@ export const ARTICLE_NUERNBERGER_GESETZE = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/nuernberger-gesetze/hero.jpg",
+      alt: "Nürnberger Gesetze 1935: gesetzliche Entrechtung, kritisch und memorial",
+      width: 1200,
+      height: 675,
+      caption: "Unrecht in Gesetzesform – 1935.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
+    {
       type: "p",
       text: "Die **Nürnberger Gesetze** zeigen, wie Unrecht in **Gesetzesform** gegossen wurde. Die Darstellung bleibt **sachlich und kritisch**.",
     },
     {
       type: "p",
       text: "Vertiefung zu [Judenverfolgung bis 1939](/spiel/epoche/epoche-09/artikel/judenverfolgung-bis-1939).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Friedländer, S.: Das Dritte Reich und die Juden, Bd. 1 (1998)** und **Benz, W.: Die Juden im Dritten Reich (1988)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **September 1935** – **Nürnberg** – **Reichsbürgergesetz** – **Blutschutzgesetz** – **Antisemitismus als Staatsrecht**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Nürnberger Gesetze 1935** ≠ **Nürnberger Prozesse 1945/46**. **Reichsbürgergesetz** ≠ Weimarer Verfassung.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Nürnberger Gesetze" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_NUERNBERGER_GESETZE = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/nuernberger-gesetze/steckbrief.jpg",
+      alt: "Steckbrief Nürnberger Gesetze: Jahr, Ort und Kerninhalte",
+      width: 1200,
+      height: 675,
+      caption: "Kernfakten der Unrechtsgesetze.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
+    {
       type: "p",
       text: "Die Gesetze betrafen Hunderttausende Menschen in Deutschland und wurden später auf besetzte Gebiete ausgeweitet.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann erlassen? → **1935**. Quiz: Wo verkündet? → **In Nürnberg**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **1935** · **Nürnberg** · **Reichsbürgergesetz** · **Blutschutzgesetz**.",
+    },
+    {
+      type: "p",
+      text: "Parent: [Judenverfolgung bis 1939](/spiel/epoche/epoche-09/artikel/judenverfolgung-bis-1939) – Kontext der Stufen.",
+    },
     { type: "h2", id: "inhalt", text: "Inhalt der Gesetze" },
+    {
+      type: "figure",
+      src: "/articles/nuernberger-gesetze/inhalt.jpg",
+      alt: "Inhalt der Nürnberger Gesetze: Reichsbürger- und Blutschutzgesetz",
+      width: 1200,
+      height: 675,
+      caption: "Zwei Gesetze – eine Unrechtsordnung.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
     {
       type: "p",
       text: "Das **Reichsbürgergesetz** unterschied zwischen „Reichsbürgern“ und bloßen Staatsangehörigen. Jüdinnen und Juden verloren die volle politische Teilhabe.",
@@ -74,7 +126,33 @@ export const ARTICLE_NUERNBERGER_GESETZE = {
       type: "p",
       text: "Das **Blutschutzgesetz** verbot Ehen und außereheliche Beziehungen zwischen Juden und Nichtjuden. Es griff tief in private Lebensverhältnisse ein und markierte Menschen rassistisch.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was entzog das Reichsbürgergesetz? → **Die volle Staatsbürgerschaft**. Quiz: Was verbot das Blutschutzgesetz? → **Ehen und Beziehungen zwischen Juden und Nichtjuden**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was wurde zum Staatsrecht? → **Rassistischer Antisemitismus**.",
+    },
+    {
+      type: "callout",
+      title: "Recht als Waffe",
+      text: "Gesetze können Unrecht sein. Legalität ersetzt keine Menschenwürde.",
+    },
+    {
+      type: "p",
+      text: "Die Definition „wer Jude ist“ wurde bürokratisch und rassistisch festgeschrieben – Grundlage weiterer Verfolgung.",
+    },
     { type: "h2", id: "wirkung", text: "Wirkung und Einordnung" },
+    {
+      type: "figure",
+      src: "/articles/nuernberger-gesetze/wirkung.jpg",
+      alt: "Wirkung der Nürnberger Gesetze: Unrechtsordnung und Entrechtung",
+      width: 1200,
+      height: 675,
+      caption: "Zwischen Entrechtung und Eskalation.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
     {
       type: "p",
       text: "Mit den Nürnberger Gesetzen wurde der **staatliche Antisemitismus** rechtlich festgeschrieben. Ausgrenzung war nicht nur Praxis, sondern **Gesetz**.",
@@ -83,10 +161,23 @@ export const ARTICLE_NUERNBERGER_GESETZE = {
       type: "p",
       text: "Historisch stehen die Gesetze zwischen früher Entrechtung ab 1933 und der Eskalation 1938 sowie dem Völkermord im Krieg. Sie sind ein zentrales Dokument der **Unrechtsordnung**.",
     },
+    {
+      type: "p",
+      text: "Quiz: Zwischen welchen Phasen? → **Früher Entrechtung und späterer Eskalation/Holocaust**. Quiz: Bewertung? → **Zentrales Dokument der NS-Unrechtsordnung**.",
+    },
+    {
+      type: "callout",
+      title: "Stufen",
+      text: "1933 Ausgrenzung → 1935 Gesetze → 1938 Pogrom → Krieg/Holocaust.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Zurück zur Folge 3: Nach 1935 folgte 1938 der **Novemberpogrom**. Im Krieg eskalierte die Verfolgung zum **Holocaust**.",
+      text: "Zurück zur Folge 3: Nach 1935 folgte 1938 der **Novemberpogrom**. Im Krieg eskalierte die Verfolgung zum **[Holocaust](/spiel/epoche/epoche-09/artikel/holocaust)**.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **1935** – **Reichsbürger- / Blutschutzgesetz** – **Unrechtsordnung**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

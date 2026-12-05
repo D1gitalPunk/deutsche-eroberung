@@ -12,9 +12,9 @@ export const ARTICLE_AUGSBURG = {
     title: "Augsburger Religionsfrieden 1555 | Deutsche Eroberung",
     description:
       "Cuius regio, eius religio: lutherische Anerkennung 1555, Bestimmung der Konfession durch den Landesherrn und der Ausschluss der Calvinisten als Konfliktpotenzial.",
-    image: "/articles/augsburg/hero.svg",
+    image: "/articles/augsburg/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was regelte der Augsburger Religionsfrieden?",
@@ -39,12 +39,29 @@ export const ARTICLE_AUGSBURG = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/augsburg/hero.jpg",
+      alt: "Augsburger Religionsfrieden 1555 mit cuius regio eius religio und fragiler Konfessionsordnung",
+      width: 1200,
+      height: 675,
+      caption: "1555 – erster reichsrechtlicher Religionsfrieden.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Nach [Luther](/spiel/epoche/epoche-04/artikel/luther), Bauernkrieg und Schmalkaldischem Krieg brauchte das Reich eine Ordnung. **1555** versuchte Augsburg genau das: Anerkennung des Luthertums – mit einem klaren Herrschaftsprinzip.",
     },
     {
       type: "p",
-      text: "Dieser Artikel ist die Brücke zwischen Reformation und [Dreißigjährigem Krieg](/spiel/epoche/epoche-04/artikel/dreissigjaehriger-krieg).",
+      text: "Dieser Artikel ist die Brücke zwischen Reformation und [Dreißigjährigem Krieg](/spiel/epoche/epoche-04/artikel/dreissigjaehriger-krieg). Vertiefend u. a. **Schorn-Schütte, L.: Die Reformation (2016)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **1555 Augsburg** – **cuius regio, eius religio** – **Lutherisch ja** – **Reformierte nein bis 1648**.",
+    },
+    {
+      type: "p",
+      text: "Die [Saison Reformation & Religionskriege](/spiel/epoche/epoche-04) endet nicht in Augsburg – aber Augsburg ist die erste große **reichsrechtliche** Konfessionsregel nach dem Schmalkaldischen Krieg.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Augsburg 1555" },
     {
@@ -61,31 +78,109 @@ export const ARTICLE_AUGSBURG = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/augsburg/frieden.jpg",
+      alt: "Fragile Konfessionsfrieden nach 1555 im Heiligen Römischen Reich",
+      width: 1200,
+      height: 675,
+      caption: "Frieden – aber mit offener Lücke für Reformierte.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Quiz-Kernformel: **Cuius regio, eius religio** – nicht „Sola scriptura“ und nicht der Westfälische Friede.",
     },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **1555** ≠ **1517** (Thesen) ≠ **1547** (Mühlberg) ≠ **1648** (Westfalen). Vier Daten – vier Bedeutungen.",
+    },
+    {
+      type: "p",
+      text: "Augsburg erkannte **katholisches** Bekenntnis weiterhin als Reichsnorm – und fügte **lutherisches** Bekenntnis reichsrechtlich hinzu.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Merke: **Landesherr bestimmt Konfession** – keine moderne Glaubensfreiheit jedes Einzelnen.",
+    },
     { type: "h2", id: "cuius-regio", text: "Cuius regio, eius religio" },
+    {
+      type: "figure",
+      src: "/articles/augsburg/cuius.jpg",
+      alt: "Cuius regio eius religio: Landesherr bestimmt die Konfession der Untertanen seit Augsburg 1555",
+      width: 1200,
+      height: 675,
+      caption: "Wessen Gebiet, dessen Religion.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Der Augsburger Religionsfrieden erkannte das **lutherische Bekenntnis** reichsrechtlich an. Der Landesherr bestimmte die **Konfession seiner Untertanen**.",
     },
     {
       type: "p",
+      text: "Quiz: Welcher Grundsatz? → **Cuius regio, eius religio** – nicht Pacta sunt servanda, nicht Divide et impera.",
+    },
+    {
+      type: "p",
       text: "Das schuf relative Ruhe zwischen katholischen und lutherischen Territorien – gebunden an die Macht der Fürsten, nicht an individuelle Glaubensfreiheit im modernen Sinn.",
     },
+    {
+      type: "p",
+      text: "Kaiser **Karl V.** und die Reichsstände einigten sich nach jahrelangen Konfessionskriegen – der Frieden ist **Kompromiss**, nicht Sieg einer Seite.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "**Augsburg 1555** regelt Konfession im Reich – **Westfalen 1648** schließt Reformierte ein und beendet den Dreißigjährigen Krieg.",
+    },
+    {
+      type: "p",
+      text: "Untertanen konnten unter Umständen auswandern (**ius emigrandi**) – trotzdem bleibt das Prinzip: **Territoriale Konfession** durch den Herrscher.",
+    },
     { type: "h2", id: "calvinisten", text: "Die Lücke: Reformierte ausgeschlossen" },
+    {
+      type: "figure",
+      src: "/articles/augsburg/calvinisten.jpg",
+      alt: "Calvinisten und Reformierte blieben beim Augsburger Religionsfrieden 1555 ausgeschlossen",
+      width: 1200,
+      height: 675,
+      caption: "Reformierte – erst 1648 reichsrechtlich anerkannt.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**Calvinisten** blieben **ausgeschlossen**. Genau dieses Konfliktpotenzial trug später zum **Dreißigjährigen Krieg** bei.",
     },
     {
       type: "p",
+      text: "Quiz: Welche Konfession erst **1648**? → **Reformierte (Calvinisten)** – Lutheraner waren 1555 schon anerkannt.",
+    },
+    {
+      type: "p",
       text: "Merke die Zeitachse: 1555 lutherisch anerkannt – Reformierte erst **1648** im Westfälischen Frieden reichsrechtlich eingeschlossen.",
+    },
+    {
+      type: "p",
+      text: "Calvinistische Territorien und Herrscher standen **außerhalb** der Augsburger Zweiteilung – ein struktureller Grund für spätere Spannungen in Böhmen und anderswo.",
+    },
+    {
+      type: "callout",
+      title: "Stub-Kern Lücke",
+      text: "**1555** = Lutheraner rein · **Reformierte** warten bis **Westfalen** – typische Prüfungsfalle.",
     },
     { type: "h2", id: "weiter", text: "Ausblick auf 1618–1648" },
     {
       type: "p",
       text: "Als Nächstes: Prager Fenstersturz, schwedischer Eingriff und der Friede von Münster und Osnabrück – im Artikel zum [Dreißigjährigen Krieg](/spiel/epoche/epoche-04/artikel/dreissigjaehriger-krieg).",
+    },
+    {
+      type: "p",
+      text: "Von [Luther 1517](/spiel/epoche/epoche-04/artikel/luther) über **Augsburg 1555** bis **1618**: Die ausgeschlossenen Reformierten bleiben der rote Faden.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte: **cuius regio** – **Lutherisch anerkannt** – **Reformierte ausgeschlossen**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

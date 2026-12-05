@@ -13,9 +13,9 @@ export const ARTICLE_RUDOLF = {
     title: "Rudolf von Habsburg: 1273 & Marchfeld 1278 | Deutsche Eroberung",
     description:
       "Rudolf I. von Habsburg: Königswahl 1273, Ende des Interregnums, Sieg über Ottokar II. auf dem Marchfeld 1278 und der Gewinn Österreichs und der Steiermark.",
-    image: "/articles/rudolf/hero.svg",
+    image: "/articles/rudolf/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wer war Rudolf I. von Habsburg?",
@@ -40,16 +40,29 @@ export const ARTICLE_RUDOLF = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Nach dem Ende der Staufer zersplitterte das Reich. Die Zeit ohne allgemein anerkannten König nennt man **Interregnum**. **1273** wählen die Fürsten einen Ausweg: den schwäbischen Grafen **Rudolf von Habsburg**.",
+      type: "figure",
+      src: "/articles/rudolf/hero.jpg",
+      alt: "Rudolf I. von Habsburg: Königswahl 1273, Marchfeld und Österreich",
+      width: 1200,
+      height: 675,
+      caption: "1273 Wahl – 1278 Marchfeld – Grundstein Österreich.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Dieser Artikel eröffnet Folge 1 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03): Wahl, Marchfeld, Österreich. Zur Rechtskultur derselben Epoche siehe den [Sachsenspiegel](/spiel/epoche/epoche-03/artikel/sachsenspiegel).",
+      text: "Nach dem [Ende der Staufer](/spiel/epoche/epoche-02/artikel/ende-staufer) und dem **Interregnum** suchen die Fürsten **1273** einen König, der nicht erneut staufische Allmacht bedeutet: den schwäbischen Grafen **Rudolf von Habsburg**.",
     },
     {
       type: "p",
-      text: "Leitfaden für Schule und Quiz: **1273** Wahl, **1278** Marchfeld gegen **Ottokar II.**, Gewinn von **Österreich** und der **Steiermark**.",
+      text: "Folge 1 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03): Wahl, Marchfeld, Österreich. Zur Rechtskultur derselben Epoche siehe den [Sachsenspiegel](/spiel/epoche/epoche-03/artikel/sachsenspiegel).",
+    },
+    {
+      type: "p",
+      text: "Krieger (2003) ordnet Rudolfs Politik zwischen Fürstenwahl und Territorialgewinn ein. Für Spiel und Schule zählen die stabilen Kernfakten aus dem Lexikon.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Habsburg** (Aargau) – Wahl **1273** – **Marchfeld** **1278** gegen **Ottokar II.** – **Österreich** und **Steiermark**.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Rudolf I." },
     {
@@ -67,43 +80,100 @@ export const ARTICLE_RUDOLF = {
     },
     {
       type: "p",
-      text: "Die Habsburg liegt im heutigen Schweizer Kanton **Aargau**. „Aus Österreich“ stammten die Habsburger damals noch nicht – Österreich gewannen sie erst nach dem Marchfeld.",
+      text: "Quiz-Fallen: Habsburg liegt im **Aargau** – „aus Österreich“ stammten sie damals noch nicht; **1273** ≠ **1356** (Goldene Bulle); Rudolf ≠ Karl IV. (Luxemburg).",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: 1273 Wahl · Aargau/Schwaben · Marchfeld 1278 · Österreich und Steiermark.",
     },
     { type: "h2", id: "wahl-1273", text: "1273: Königswahl und Interregnum" },
+    {
+      type: "figure",
+      src: "/articles/rudolf/wahl.jpg",
+      alt: "Königswahl 1273: Fürsten wählen Rudolf von Habsburg und beenden das Interregnum",
+      width: 1200,
+      height: 675,
+      caption: "1273: Ende der königslosen Zwischenzeit.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "**1273** wählen die Fürsten Rudolf zum König. Das **Interregnum** – die Zeit der Unsicherheit nach den Staufern – gilt damit als beendet. Rudolf erscheint den Wählern als Graf, nicht als übermächtiger Territorialfürst.",
     },
     {
       type: "p",
-      text: "Warum gerade er? Die Quellen und die spätere Deutung betonen: Er schien den Fürsten **nicht zu mächtig**. Sie wollten ihre Rechte wahren. Reich und Machtfülle des Königs sollten nicht erneut zu Staufer-Größe anwachsen.",
+      text: "Die Fürsten suchten nach dem [Interregnum](/spiel/epoche/epoche-02/artikel/ende-staufer) einen König, der ihre **Wahlfreiheit** und **Landesrechte** nicht bedroht. Ein neuer Staufer auf dem Thron wäre ihnen suspekt gewesen.",
     },
     {
       type: "p",
-      text: "Quiz-Kern: Jahr = **1273**, Herkunft = **Aargau/Schwaben**, Motiv der Wahl = **nicht zu mächtig**.",
+      text: "Warum gerade er? Die Quellen und die spätere Deutung betonen: Er schien den Fürsten **nicht zu mächtig**. Reich und Machtfülle des Königs sollten nicht erneut zu dynastischer Größe wie unter Friedrich II. anwachsen.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Kern: Jahr = **1273**, Herkunft = **Aargau/Schwaben**, Motiv der Wahl = **nicht zu mächtig**, beendete Phase = **Interregnum**.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "Interregnum endet 1273 mit Rudolf – nicht 1268 (Konradin) oder 1250 (Friedrich II.). Drei Daten, drei Bedeutungen.",
     },
     { type: "h2", id: "marchfeld", text: "1278: Schlacht auf dem Marchfeld" },
     {
-      type: "p",
-      text: "**1278** trifft Rudolf auf **König Ottokar II. von Böhmen**. Schauplatz ist das **Marchfeld** bei Dürnkrut. Rudolf siegt; Ottokar fällt in der Schlacht.",
+      type: "figure",
+      src: "/articles/rudolf/marchfeld.jpg",
+      alt: "Schlacht auf dem Marchfeld 1278: Rudolf besiegt Ottokar II. von Böhmen bei Dürnkrut",
+      width: 1200,
+      height: 675,
+      caption: "1278 Dürnkrut: Ottokar fällt in der Schlacht.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Der Konflikt ging um Macht und Länder im Südosten. Ottokar hatte große Gebiete kontrolliert; Rudolf setzte königliche Ansprüche durch. Der Sieg entscheidet die Kräfteverteilung im Reich zugunsten der Habsburger.",
+      text: "**1278** trifft Rudolf auf **König Ottokar II. von Böhmen**. Schauplatz ist das **Marchfeld** bei **Dürnkrut** östlich von Wien. Rudolf siegt; Ottokar fällt in der Schlacht.",
+    },
+    {
+      type: "p",
+      text: "Der Konflikt ging um Macht und Länder im Südosten des Reiches. Ottokar hatte große Gebiete kontrolliert – unter anderem Gebiete, die Rudolf als König beanspruchte.",
+    },
+    {
+      type: "p",
+      text: "Der Sieg entscheidet die Kräfteverteilung zugunsten der Habsburger und des königlichen Anspruchs gegenüber böhmischer Expansion. Politisch ist der Marchfeld-Sieg Rudolfs wichtigstes Militäreignis.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Gegner = **Ottokar II. von Böhmen**, Jahr = **1278**, Ort = **Marchfeld** / **Dürnkrut** – nicht Legnano, nicht Roncevaux.",
     },
     {
       type: "callout",
       title: "Gegner merken",
-      text: "Marchfeld 1278 = Rudolf gegen Ottokar II. von Böhmen. Nicht mit späteren Habsburgerkriegen oder der Goldenen Bulle verwechseln.",
+      text: "Marchfeld 1278 = Rudolf gegen Ottokar II. von Böhmen. Nicht mit Habsburgerkriegen des 17. Jahrhunderts oder der Goldenen Bulle verwechseln.",
     },
     { type: "h2", id: "oesterreich", text: "Österreich und die Steiermark" },
     {
-      type: "p",
-      text: "Nach dem Sieg gehen **Österreich** und die **Steiermark** an die Habsburger. Das ist der **Grundstein** ihrer jahrhundertelangen Macht – weit über Rudolfs eigene Regierungszeit (bis 1291) hinaus.",
+      type: "figure",
+      src: "/articles/rudolf/oesterreich.jpg",
+      alt: "Nach dem Marchfeld: Österreich und die Steiermark gehen an die Habsburger",
+      width: 1200,
+      height: 675,
+      caption: "Grundstein habsburgischer Macht in Österreich.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
-      text: "Merke die Reihenfolge: zuerst Graf aus dem Südwesten, dann König, dann Landesherr in Österreich. Die Dynastie „wird“ österreichisch durch diesen Erwerb, nicht durch ihre Ursprungsburg.",
+      text: "Nach dem Sieg gehen **Österreich** und die **Steiermark** an die Habsburger. Das ist der **Grundstein** ihrer jahrhundertelangen Macht – weit über Rudolfs eigene Regierungszeit (bis **1291**) hinaus.",
+    },
+    {
+      type: "p",
+      text: "Merke die Reihenfolge: zuerst Graf aus dem Südwesten, dann König, dann Landesherr in Österreich. Die Dynastie „wird“ österreichisch durch diesen Erwerb, nicht durch ihre Ursprungsburg am Rhein.",
+    },
+    {
+      type: "p",
+      text: "Im Quiz: Gebiet = **Österreich** (mit **Steiermark**), nicht Bayern, Sachsen oder Brandenburg. Rudolf regiert als König bis **1291** – der Landesaufbau setzt sich unter seinen Söhnen fort.",
+    },
+    {
+      type: "p",
+      text: "Spätere Kaiser aus dem Haus Habsburg bauen auf diesem Fundament auf – doch der Anfang liegt bei Rudolfs Sieg und Landesgewinn, nicht bei der mittelalterlichen Burg Habsburg allein.",
     },
     { type: "h2", id: "quellen", text: "Wie wir das wissen" },
     {
@@ -112,7 +182,7 @@ export const ARTICLE_RUDOLF = {
     },
     {
       type: "p",
-      text: "Für Spiel und Schule zählen die stabilen Kernfakten: Wahl 1273, Marchfeld 1278, Österreich/Steiermark – Kontroversen als Fußnote.",
+      text: "Für Spiel und Schule zählen die stabilen Kernfakten: Wahl **1273**, Marchfeld **1278**, Österreich/Steiermark – Kontroversen zur Motivation der Fürsten bleiben Fußnote.",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
@@ -121,7 +191,7 @@ export const ARTICLE_RUDOLF = {
     },
     {
       type: "p",
-      text: "Drei Punkte zum Mitnehmen: Erstens – Wahl 1273, Ende des Interregnums. Zweitens – Marchfeld 1278 gegen Ottokar II. Drittens – Österreich und Steiermark an die Habsburger. Dann: Wissen beweisen.",
+      text: "Drei Punkte zum Mitnehmen: Erstens – Wahl **1273**, Ende des Interregnums. Zweitens – Marchfeld **1278** gegen Ottokar II. Drittens – Österreich und Steiermark an die Habsburger. Dann: Wissen beweisen.",
     },
   ],
   faq: [

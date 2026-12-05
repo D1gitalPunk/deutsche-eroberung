@@ -13,9 +13,9 @@ export const ARTICLE_INDUSTRIE_SOZIALSTAAT = {
     title: "Industrie & Sozialstaat im Kaiserreich | Deutsche Eroberung",
     description:
       "Industrialisierung, Bismarcks Sozialgesetzgebung und Arbeiterbewegung im Deutschen Kaiserreich – Kernfakten.",
-    image: "/articles/industrie-sozialstaat/hero.svg",
+    image: "/articles/industrie-sozialstaat/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was kennzeichnete Industrie und Sozialstaat im Kaiserreich?",
@@ -40,12 +40,33 @@ export const ARTICLE_INDUSTRIE_SOZIALSTAAT = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/industrie-sozialstaat/hero.jpg",
+      alt: "Industrie und Sozialstaat im Kaiserreich: Fabriken, Städte und frühe Sozialversicherung",
+      width: 1200,
+      height: 675,
+      caption: "Nach 1871 – Industriemacht und soziale Frage zugleich.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Nach **1871** wird das Kaiserreich zur **Industriemacht**. Fabriken, Eisenbahnen und Großstädte prägen Alltag und Politik – und die soziale Frage wird zum Staatsthema.",
     },
     {
       type: "p",
-      text: "Folge 1 der [Saison Deutsches Kaiserreich](/spiel/epoche/epoche-07).",
+      text: "Folge 1 der [Saison Deutsches Kaiserreich](/spiel/epoche/epoche-07). Vertiefung: [Sozialgesetzgebung](/spiel/epoche/epoche-07/artikel/sozialgesetzgebung).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Wehler, H.-U.: Deutsche Gesellschaftsgeschichte, Bd. 3 (1995)** und **Nipperdey, T.: Deutsche Geschichte 1866–1918, Bd. 1 (1990)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Industrialisierung** – **Urbanisierung** – **Krankenversicherung 1883** – **Unfall 1884** – **Alter/Invalidität 1889** – **SPD wächst trotzdem**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Sozialversicherungen der 1880er** ≠ **Novemberrevolution 1918** ≠ **Reichsgründung 1871** allein. **Bismarck** prägt Sozialpolitik ≠ **Wilhelm II.** allein als Erfinder der Versicherungen.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Industrie & Sozialstaat" },
     {
@@ -62,31 +83,125 @@ export const ARTICLE_INDUSTRIE_SOZIALSTAAT = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/industrie-sozialstaat/steckbrief.jpg",
+      alt: "Steckbrief Kaiserreich: Industrialisierung und frühe Sozialpolitik",
+      width: 1200,
+      height: 675,
+      caption: "Wirtschaftswachstum und soziale Absicherung – zwei Seiten einer Epoche.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "Deutschland holte in der zweiten Hälfte des 19. Jahrhunderts industriell stark auf und wurde zu einer der führenden Wirtschaftsmächte Europas.",
+      text: "Deutschland holte in der zweiten Hälfte des 19. Jahrhunderts industriell stark auf und wurde zu einer der führenden Wirtschaftsmächte Europas. Ruhrgebiet, Sachsen und Berlin standen für Kohle, Maschinen und Chemie.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was kennzeichnete die Wirtschaft im Kaiserreich besonders? → **Industrialisierung und Urbanisierung** – nicht Agrarstillstand, nicht Hansehandel des Mittelalters.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann wurde die Krankenversicherung eingeführt? → **1883** – nicht 1871 (Reichsgründung), nicht 1914, nicht 1918.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **Industriemacht** · **Urbanisierung** · **Sozialversicherungen 1883–1889** · **SPD wächst trotz Bindungspolitik**.",
+    },
+    {
+      type: "p",
+      text: "Die soziale Frage war politisch: Wer die Industriearbeiterschaft organisierte, konnte den Reichstag beeinflussen. Bismarck antwortete mit **Zuckerbrot** (Sozialversicherung) und später auch **Peitsche** (Sozialistengesetz – Folge 2).",
     },
     { type: "h2", id: "industrie", text: "Industrialisierung" },
+    {
+      type: "figure",
+      src: "/articles/industrie-sozialstaat/industrie.jpg",
+      alt: "Industrialisierung im Kaiserreich: Kohle, Stahl, Fabriken und Eisenbahn",
+      width: 1200,
+      height: 675,
+      caption: "Kohle, Stahl, Chemie und Maschinenbau – Motoren des Kaiserreichs.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**Kohle**, **Stahl**, **Chemie** und **Maschinenbau** wuchsen. Die **Eisenbahn** vernetzte Märkte; viele Menschen zogen vom Land in die Städte (**Urbanisierung**).",
     },
     {
       type: "p",
-      text: "Neue soziale Spannungen entstanden: lange Arbeitszeiten, unsichere Löhne, Wohnungsnot in Industriestädten. Die soziale Frage wurde politisch brisant.",
+      text: "Neue soziale Spannungen entstanden: lange Arbeitszeiten, unsichere Löhne, Wohnungsnot in Industriestädten. Die soziale Frage wurde politisch brisant – und zum Thema von Gewerkschaften und Parteien.",
+    },
+    {
+      type: "p",
+      text: "Technik und Kapital verdichteten sich in Großunternehmen. Kartelle und Bankenfinanzierung beschleunigten den Aufstieg; zugleich entstanden Massenmilieus der Industriearbeiterschaft.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was bedeutet Urbanisierung hier? → **Wachstum der Städte durch Zuzug** – nicht Burgenbau, nicht Kirchenbau allein, nicht Kolonialkriege.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann entstand die Unfallversicherung? → **1884** – ein Jahr nach der Krankenversicherung, vor Alter/Invalidität 1889.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "**Industrialisierung** (Wirtschaftsprozess) ≠ **Sozialgesetzgebung** (staatliche Antwort) ≠ **Sozialistengesetz** (Repression 1878–1890).",
+    },
+    {
+      type: "p",
+      text: "Ohne Eisenbahn und Kohle keine Massenproduktion; ohne Massenproduktion keine so starke Arbeiterbewegung. Quizfragen verknüpfen oft Wirtschaft und Sozialpolitik – deshalb beide Stränge lernen.",
     },
     { type: "h2", id: "sozialstaat", text: "Sozialgesetzgebung und Arbeiterbewegung" },
+    {
+      type: "figure",
+      src: "/articles/industrie-sozialstaat/sozialstaat.jpg",
+      alt: "Sozialstaat und Arbeiterbewegung: Versicherungen und organisierte Arbeiterschaft",
+      width: 1200,
+      height: 675,
+      caption: "Absicherung von oben – Organisation von unten.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Unter **Bismarck** entstanden staatliche Sozialversicherungen: **Krankenversicherung 1883**, **Unfallversicherung 1884**, **Invaliditäts- und Altersversicherung 1889**.",
     },
     {
       type: "p",
-      text: "Ziel war auch, die Arbeiterschaft an den Staat zu binden und die **Sozialdemokratie** zu schwächen. Die **Arbeiterbewegung** und die **SPD** wuchsen dennoch weiter.",
+      text: "Ziel war auch, die Arbeiterschaft an den Staat zu binden und die **Sozialdemokratie** zu schwächen. Die **Arbeiterbewegung** und die **SPD** wuchsen dennoch weiter – Organisation und Wahlstimmen trotz Druck.",
+    },
+    {
+      type: "p",
+      text: "Die Versicherungen waren Pflichtsysteme für Teile der Industriearbeiterschaft, beitragsfinanziert und gesetzlich geregelt. Sie gelten als frühe Grundlage des modernen deutschen Sozialstaats – Details in der [Sozialgesetzgebung](/spiel/epoche/epoche-07/artikel/sozialgesetzgebung).",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann kam die Invaliditäts- und Altersversicherung? → **1889** – dritte Säule der 1880er Jahre.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wer prägte die Sozialgesetzgebung der 1880er? → **Otto von Bismarck** – nicht Wilhelm II. allein, nicht „nur die SPD ohne Staat“.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was wuchs trotz Sozialpolitik weiter? → **Arbeiterbewegung und SPD**. Quiz: Wozu diente die Sozialpolitik auch politisch? → **Bindung der Arbeiter und Schwächung der Sozialdemokratie**.",
+    },
+    {
+      type: "callout",
+      title: "Zuckerbrot und Peitsche",
+      text: "**Sozialversicherung** (Integration) und **Sozialistengesetz** (Repression) gehören zusammen gedacht – zwei Instrumente derselben Innenpolitik.",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Folge 2: **Kulturkampf & Sozialistengesetz** – Innenpolitik Bismarcks gegen katholische Kirche und Sozialdemokratie.",
+      text: "Folge 2: **[Kulturkampf & Sozialistengesetz](/spiel/epoche/epoche-07/artikel/kulturkampf-sozialistengesetz)** – Innenpolitik Bismarcks gegen katholische Kirche und Sozialdemokratie.",
+    },
+    {
+      type: "p",
+      text: "Lesetipp: [Sozialgesetzgebung](/spiel/epoche/epoche-07/artikel/sozialgesetzgebung) als Vertiefung der drei Säulen 1883–1889.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Industrialisierung/Urbanisierung** – **1883 / 1884 / 1889** – **SPD wächst trotzdem**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

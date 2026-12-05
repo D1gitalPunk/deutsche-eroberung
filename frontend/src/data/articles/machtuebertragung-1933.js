@@ -13,9 +13,9 @@ export const ARTICLE_MACHTUEBERTRAGUNG_1933 = {
     title: "Machtübertragung 1933 | Deutsche Eroberung",
     description:
       "30. Januar 1933, Reichstagsbrandverordnung, Ermächtigungsgesetz und Gleichschaltung – faktische Kernfakten zum Beginn der NS-Diktatur.",
-    image: "/articles/machtuebertragung-1933/hero.svg",
+    image: "/articles/machtuebertragung-1933/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wie begann die NS-Herrschaft 1933?",
@@ -40,12 +40,33 @@ export const ARTICLE_MACHTUEBERTRAGUNG_1933 = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/machtuebertragung-1933/hero.jpg",
+      alt: "Machtübertragung 1933: Beginn der NS-Diktatur, kritisch und ohne Glorifizierung",
+      width: 1200,
+      height: 675,
+      caption: "30. Januar 1933 – politische Machtübertragung, nicht Schicksal.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
+    {
       type: "p",
       text: "Die NS-Diktatur beginnt mit einer **politischen Machtübertragung** – und mit der raschen Zerstörung der Weimarer Demokratie. Die Darstellung bleibt **faktisch und kritisch**.",
     },
     {
       type: "p",
-      text: "Folge 1 der [Saison NS-Zeit & Zweiter Weltkrieg](/spiel/epoche/epoche-09).",
+      text: "Folge 1 der [Saison NS-Zeit & Zweiter Weltkrieg](/spiel/epoche/epoche-09). Vertiefung: [Ermächtigungsgesetz](/spiel/epoche/epoche-09/artikel/ermaechtigungsgesetz).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Evans, R. J.: Das Dritte Reich, Bd. 1 (2004)** und **Winkler, H. A.: Der lange Weg nach Westen, Bd. 2 (2000)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **30.1.1933** – **28.2. Notverordnung** – **23.3. Ermächtigungsgesetz** – **Gleichschaltung** – **kein Schicksal**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **30.1.1933** ≠ **9.11.1918**. **Machtübertragung** ≠ „Machtergreifung“ allein. **23.3.1933** ≠ Versailles 1919.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Machtübertragung 1933" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_MACHTUEBERTRAGUNG_1933 = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/machtuebertragung-1933/steckbrief.jpg",
+      alt: "Steckbrief Machtübertragung 1933: Daten von Januar bis Gleichschaltung",
+      width: 1200,
+      height: 675,
+      caption: "Institutionen zuerst – dann die Diktatur.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
+    {
       type: "p",
       text: "Ziel dieser Folge ist Aufklärung: Wie Institutionen ausgehebelt wurden – ohne Verharmlosung und ohne spektakuläre Gewaltbilder.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann Hitler Reichskanzler? → **30. Januar 1933**. Quiz: Wer ernannte ihn? → **Paul von Hindenburg**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Drei Daten: **30.1.** · **28.2. Notverordnung** · **23.3. Ermächtigungsgesetz** – plus **Gleichschaltung**.",
+    },
+    {
+      type: "p",
+      text: "Konservative Eliten glaubten, Hitler „einrahmen“ zu können. Das war eine fatale Fehleinschätzung – und eine Entscheidung mit Verantwortung.",
+    },
     { type: "h2", id: "januar-maerz", text: "Von Januar bis März 1933" },
+    {
+      type: "figure",
+      src: "/articles/machtuebertragung-1933/januar-maerz.jpg",
+      alt: "Januar bis März 1933: Machtübertragung und Aushebelung der Grundrechte",
+      width: 1200,
+      height: 675,
+      caption: "Wenige Wochen – Demokratie unter Dauerfeuer.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
     {
       type: "p",
       text: "Am **30. Januar 1933** ernannte **Paul von Hindenburg** **Adolf Hitler** zum **Reichskanzler**. Konservative Partner glaubten, ihn kontrollieren zu können – eine fatale Fehleinschätzung.",
@@ -74,7 +126,33 @@ export const ARTICLE_MACHTUEBERTRAGUNG_1933 = {
       type: "p",
       text: "Nach dem **Reichstagsbrand** (27. Februar) setzte die Regierung die **Verordnung zum Schutz von Volk und Staat** (28. Februar) durch. Zentrale **Grundrechte** wurden außer Kraft gesetzt; Verhaftungen politischer Gegner nahmen zu.",
     },
+    {
+      type: "p",
+      text: "Die Notverordnung schuf den Rechtsrahmen für Terror und Willkür. Opposition wurde kriminalisiert, bevor das Ermächtigungsgesetz die Gesetzgebung übernahm.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was setzte die Reichstagsbrandverordnung außer Kraft? → **Zentrale Grundrechte**. Quiz: Bezeichnung 30.1.? → **Machtübertragung**.",
+    },
+    {
+      type: "callout",
+      title: "Sprache",
+      text: "**Machtübertragung** betont Eliten und Präsident – nicht „unvermeidliches Schicksal“.",
+    },
+    {
+      type: "p",
+      text: "Neuwahlen im März 1933 fanden schon unter Druck statt. Die NSDAP gewann – ohne absolute Mehrheit allein; die Diktatur brauchte weitere Schritte.",
+    },
     { type: "h2", id: "gleichschaltung", text: "Ermächtigungsgesetz und Gleichschaltung" },
+    {
+      type: "figure",
+      src: "/articles/machtuebertragung-1933/gleichschaltung.jpg",
+      alt: "Gleichschaltung 1933: Unterwerfung von Ländern, Parteien und Verbänden",
+      width: 1200,
+      height: 675,
+      caption: "Gleichschaltung – Staat und Gesellschaft unter Kontrolle.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
     {
       type: "p",
       text: "Am **23. März 1933** verabschiedete der Reichstag das **Ermächtigungsgesetz**. Die Regierung konnte fortan Gesetze ohne Parlament erlassen. Die Demokratie war formell und faktisch ausgehebelt.",
@@ -83,10 +161,27 @@ export const ARTICLE_MACHTUEBERTRAGUNG_1933 = {
       type: "p",
       text: "Parallel lief die **Gleichschaltung**: Länderregierungen wurden umgebaut, Parteien und Gewerkschaften ausgeschaltet oder aufgelöst, Verbände und Öffentlichkeit unter NS-Kontrolle gebracht.",
     },
+    {
+      type: "p",
+      text: "Details zum Gesetz: [Ermächtigungsgesetz](/spiel/epoche/epoche-09/artikel/ermaechtigungsgesetz). Quiz: Was konnte die Regierung danach? → **Gesetze ohne Parlament erlassen**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was meint Gleichschaltung? → **Unterwerfung von Ländern, Parteien und Verbänden**. Quiz: Was folgte politisch? → **Aufbau der NS-Diktatur**.",
+    },
+    {
+      type: "callout",
+      title: "Keine Automatik",
+      text: "Krise und Intrige erklären den Kontext – **30. Januar und März 1933** bleiben Entscheidungen.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Die nächste Folge behandelt **Diktatur und Terror** – Konzentrationslager als frühes Herrschaftsinstrument, Gestapo und die Ausschaltung der Opposition.",
+      text: "Folge 2: **[Diktatur & Terror](/spiel/epoche/epoche-09/artikel/diktatur-terror)** – frühe Lager, Gestapo, Ausschaltung der Opposition.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **30.1.1933** – **28.2. / 23.3.** – **Gleichschaltung**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

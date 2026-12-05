@@ -13,9 +13,9 @@ export const ARTICLE_ERMAECHTIGUNGSGESETZ = {
     title: "Ermächtigungsgesetz 1933 | Deutsche Eroberung",
     description:
       "Was das Ermächtigungsgesetz vom 23. März 1933 bedeutete – faktische Kernfakten zur Ausschaltung des Parlaments.",
-    image: "/articles/ermaechtigungsgesetz/hero.svg",
+    image: "/articles/ermaechtigungsgesetz/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war das Ermächtigungsgesetz?",
@@ -40,12 +40,33 @@ export const ARTICLE_ERMAECHTIGUNGSGESETZ = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/ermaechtigungsgesetz/hero.jpg",
+      alt: "Ermächtigungsgesetz 1933: Ende der parlamentarischen Gesetzgebung, memorial und kritisch",
+      width: 1200,
+      height: 675,
+      caption: "23. März 1933 – Parlament ohne Macht.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
+    {
       type: "p",
       text: "Das **Ermächtigungsgesetz** ist ein Schlüsselgesetz der Machtübernahme: Es ersetzt parlamentarische Kontrolle durch die **Gesetzgebungsvollmacht der Regierung**.",
     },
     {
       type: "p",
       text: "Vertiefung zu [Machtübertragung 1933](/spiel/epoche/epoche-09/artikel/machtuebertragung-1933).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Bracher, K. D.: Die deutsche Diktatur (1969)** und **Evans, R. J.: Das Dritte Reich, Bd. 1 (2004)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **23.3.1933** – **Gesetze ohne Reichstag** – **Krolloper** – **SPD dagegen** – **KPD ausgeschaltet** – **Gewaltenteilung tot**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **23.3.1933** ≠ **30.1.1933**. **Ermächtigungsgesetz** ≠ Weimarer Verfassung. **Krolloper** ≠ Reichstagsgebäude (nach Brand).",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Ermächtigungsgesetz" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_ERMAECHTIGUNGSGESETZ = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/ermaechtigungsgesetz/steckbrief.jpg",
+      alt: "Steckbrief Ermächtigungsgesetz: Datum, Ort und Wirkung",
+      width: 1200,
+      height: 675,
+      caption: "Schlüsseldaten – ohne Verharmlosung.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
+    {
       type: "p",
       text: "Die Abstimmung fand unter **Druck und Einschüchterung** statt. Das ändert nichts daran, dass das Gesetz ein **politischer Bruch** mit der Demokratie war.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann beschlossen? → **23. März 1933**. Quiz: Was erlaubte es? → **Gesetze ohne Reichstag zu erlassen**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **23.3.1933** · **ohne Parlament** · **Krolloper** · **SPD Nein / KPD ausgeschaltet**.",
+    },
+    {
+      type: "p",
+      text: "Parent-Artikel: [Machtübertragung 1933](/spiel/epoche/epoche-09/artikel/machtuebertragung-1933) – Kontext Januar bis März.",
+    },
     { type: "h2", id: "inhalt", text: "Inhalt und Wirkung" },
+    {
+      type: "figure",
+      src: "/articles/ermaechtigungsgesetz/inhalt.jpg",
+      alt: "Inhalt des Ermächtigungsgesetzes: Gesetzgebung ohne Parlament",
+      width: 1200,
+      height: 675,
+      caption: "Recht als Fassade der Diktatur.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
     {
       type: "p",
       text: "Das Gesetz ermächtigte die **Reichsregierung**, Gesetze zu erlassen – auch solche, die von der Verfassung abweichen konnten. Das Parlament verlor seine Kernfunktion.",
@@ -74,7 +126,29 @@ export const ARTICLE_ERMAECHTIGUNGSGESETZ = {
       type: "p",
       text: "Damit entstand eine **diktatorische Rechtsordnung**: Unrecht konnte in Gesetzesform gekleidet werden. Historisch ist das ein klassisches Beispiel für die Zerstörung der Demokratie von innen.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was wurde faktisch beendet? → **Die parlamentarische Gewaltenteilung**. Quiz: Einordnung? → **Zentraler Schritt zur NS-Diktatur**.",
+    },
+    {
+      type: "callout",
+      title: "Recht und Unrecht",
+      text: "Ein Gesetz kann Unrecht sein. Formale Legalität ersetzt keine Demokratie und keine Menschenrechte.",
+    },
+    {
+      type: "p",
+      text: "Nach dem Gesetz brauchte die Regierung das Parlament nicht mehr für die Gesetzgebung. Das war der institutionelle Kern der Diktatur.",
+    },
     { type: "h2", id: "abstimmung", text: "Abstimmung unter Druck" },
+    {
+      type: "figure",
+      src: "/articles/ermaechtigungsgesetz/abstimmung.jpg",
+      alt: "Abstimmung in der Krolloper unter Druck und Einschüchterung",
+      width: 1200,
+      height: 675,
+      caption: "Krolloper – Parlament unter Terror.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
     {
       type: "p",
       text: "Die Sitzung fand in der **Krolloper** statt. Kommunistische Abgeordnete waren bereits verhaftet oder flohen. Die **SPD** stimmte als einzige Fraktion geschlossen dagegen.",
@@ -83,10 +157,27 @@ export const ARTICLE_ERMAECHTIGUNGSGESETZ = {
       type: "p",
       text: "Zentrum und andere bürgerliche Parteien stimmten zu – unter Druck und mit der Illusion, Kontrolle behalten zu können. Das war eine **politische Fehlkalkulation** mit verheerenden Folgen.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wo tagte der Reichstag? → **In der Krolloper (Berlin)**. Quiz: Wer stimmte dagegen? → **Die SPD**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was war mit den KPD-Abgeordneten? → **Bereits verfolgt bzw. ausgeschaltet**.",
+    },
+    {
+      type: "callout",
+      title: "Druck zählt",
+      text: "Einschüchterung und Verhaftungen erklären den Kontext – sie entschuldigen die Zustimmung nicht.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Mit dem Ermächtigungsgesetz war der Weg zur **Gleichschaltung** und zur offenen Diktatur frei. Folge 2 behandelt Terror und die Ausschaltung der Opposition.",
+      text: "Mit dem Ermächtigungsgesetz war der Weg zur **Gleichschaltung** und zur offenen Diktatur frei. Folge 2: **[Diktatur & Terror](/spiel/epoche/epoche-09/artikel/diktatur-terror)**.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **23.3.1933** – **ohne Parlament** – **SPD dagegen**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

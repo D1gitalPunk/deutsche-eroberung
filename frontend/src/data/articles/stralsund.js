@@ -13,9 +13,9 @@ export const ARTICLE_STRALSUND = {
     title: "Stralsunder Frieden & Störtebeker | Deutsche Eroberung",
     description:
       "Stralsunder Frieden 1370 gegen Waldemar IV., Vitalienbrüder und Klaus Störtebeker um 1401, letzter Hansetag 1669.",
-    image: "/articles/stralsund/hero.svg",
+    image: "/articles/stralsund/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was markiert den Höhepunkt der Hanse?",
@@ -40,12 +40,29 @@ export const ARTICLE_STRALSUND = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Die [Hanse](/spiel/epoche/epoche-03/artikel/hanse) misst sich nicht nur im Kontor, sondern auch im Krieg. Gegen **Dänemark** erringt sie 1370 ihren berühmtesten Friedensschluss – und kämpft später gegen **Piraterie** auf See.",
+      type: "figure",
+      src: "/articles/stralsund/hero.jpg",
+      alt: "Stralsunder Frieden 1370, Vitalienbrüder und Ende der Hanse 1669",
+      width: 1200,
+      height: 675,
+      caption: "1370 Höhepunkt – Piraten – 1669 letzter Hansetag.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Vertiefung zu Folge 3 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03).",
+      text: "Die [Hanse](/spiel/epoche/epoche-03/artikel/hanse) misst sich nicht nur im Kontor, sondern auch im **Krieg**. Gegen **Dänemark** erringt sie 1370 ihren berühmtesten Friedensschluss – und kämpft später gegen **Piraterie** auf See.",
+    },
+    {
+      type: "p",
+      text: "Vertiefung zu Folge 3 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03). Parent-Artikel: Hanse; hier geht es um Machtspitze, Bedrohung und langsames Ende.",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Puhle, M.: Die Vitalienbrüder (2012)**. Friedensurkunden, Chroniken und die Störtebeker-Überlieferung sind unterschiedlich „hart“ – der Stub trennt Fakten und Legende.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Stralsund 1370** – **Waldemar IV.** – **Störtebeker** / Vitalienbrüder – **1669** letzter Hansetag.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Macht und Piraterie" },
     {
@@ -61,23 +78,83 @@ export const ARTICLE_STRALSUND = {
         ["Letzter Hansetag", "1669"],
       ],
     },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **1370** Stralsund ≠ **1356** Hansetag ≠ **1648** Westfälischer Friede. **1669** ist Ende der Versammlung, nicht sofortiger Verschwindetag jeder Handelsverbindung.",
+    },
+    {
+      type: "p",
+      text: "Störtebeker = **Vitalienbrüder**, nicht Hansetag, nicht Kurfürst. Parent-Thema im Quiz: **Hanse**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: Waldemar IV. · Stralsund 1370 Höhepunkt · Störtebeker ~1401 Hamburg · Hansetag 1669.",
+    },
     { type: "h2", id: "frieden-1370", text: "Stralsunder Frieden 1370" },
+    {
+      type: "figure",
+      src: "/articles/stralsund/frieden.jpg",
+      alt: "Stralsunder Frieden 1370: Hanse siegt über König Waldemar IV. von Dänemark",
+      width: 1200,
+      height: 675,
+      caption: "Höhepunkt der hansischen Macht.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Im Krieg gegen den dänischen König **Waldemar IV.** setzt sich die Hanse durch. Der **Stralsunder Frieden von 1370** markiert den **Höhepunkt** ihrer Macht.",
     },
     {
       type: "p",
-      text: "Nicht Westfälischer Friede, nicht Wormser Konkordat: Für die Hanse zählt **Stralsund 1370**.",
+      text: "Der Konflikt dreht sich um **Handelswege**, **Sound** und **politische Einflussnahme** im Norden – nicht um die Goldene Bulle oder das Investiturstreit-Thema.",
+    },
+    {
+      type: "p",
+      text: "Stralsund als **Ort des Friedensschlusses** gibt dem Ereignis seinen Namen. Nicht „Lübecker Frieden 1370“ als Lexikon-Antwort, nicht Westfälischer Friede.",
+    },
+    {
+      type: "p",
+      text: "Nach 1370 bleibt die Hanse mächtig, aber der **Höhepunkt** ist die typische Klausur-Formulierung für diesen Frieden – später kommen Konkurrenz, Piraten und langsame Auflösung.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Frieden = **Stralsunder Frieden**, Jahr = **1370**, Gegner = **Waldemar IV. von Dänemark**, Bedeutung = **Höhepunkt**.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "Nicht Westfälischer Friede, nicht Wormser Konkordat: Für die Hanse zählt Stralsund 1370.",
     },
     { type: "h2", id: "stoertebeker", text: "Vitalienbrüder und Störtebeker" },
+    {
+      type: "figure",
+      src: "/articles/stralsund/stoertebeker.jpg",
+      alt: "Klaus Störtebeker und die Vitalienbrüder bedrohen den Seehandel",
+      width: 1200,
+      height: 675,
+      caption: "Piraterie als Gegner des Handels.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Die Seeräuber der **Vitalienbrüder** bedrohen den Handel. Ihr bekanntester Anführer, **Klaus Störtebeker**, wurde der Überlieferung nach um **1401 in Hamburg** hingerichtet.",
     },
     {
       type: "p",
-      text: "„Der Überlieferung nach“ bleibt wichtig: Die Figur ist berühmt, Details legendär. Fürs Quiz: Name, Vitalienbrüder, Hamburg, um 1401.",
+      text: "„**Der Überlieferung nach**“ bleibt wichtig: Die Figur ist berühmt, Details legendär. Fürs Quiz: Name, Vitalienbrüder, Hamburg, um **1401**.",
+    },
+    {
+      type: "p",
+      text: "Vitalienbrüder sind **keine** offizielle Hanse-Institution – sie **bedrohen** den Handel, den die Hanse schützen will. Was bedrohten sie? → **Den Handel** (Standardantwort).",
+    },
+    {
+      type: "p",
+      text: "Hinrichtungsort in der Überlieferung: **Hamburg**, nicht Lübeck als Hansesitz, nicht Bergen oder Nowgorod als Kontore.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Anführer = **Klaus Störtebeker** – nicht Jürgen Wullenwever (spätere Hamburger Politik) als „Störtebeker-Ersatz“ in Multiple-Choice.",
     },
     {
       type: "callout",
@@ -86,13 +163,43 @@ export const ARTICLE_STRALSUND = {
     },
     { type: "h2", id: "ende-1669", text: "Letzter Hansetag 1669" },
     {
+      type: "figure",
+      src: "/articles/stralsund/ende.jpg",
+      alt: "Letzter Hansetag 1669: langsames Ende des Städtebundes",
+      width: 1200,
+      height: 675,
+      caption: "1669: letzte gemeinsame Versammlung.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Der **letzte Hansetag** findet **1669** statt. Die Hanse löst sich langsam auf – kein abruptes Ende 1500 oder 1618, sondern ein langer Niedergang bis in die Frühe Neuzeit.",
+    },
+    {
+      type: "p",
+      text: "Der **erste allgemeine** Hansetag war **1356** in Lübeck – siehe [Hanse-Artikel](/spiel/epoche/epoche-03/artikel/hanse). Zwischen 1356 und 1669 liegen über drei Jahrhunderte Handel, Kriege und Piraten.",
+    },
+    {
+      type: "p",
+      text: "1669 ≠ 1806 (Ende des Reichs) als Antwort auf „letzter Hansetag“. 1618 (Thirty Years' War begin) ist ebenfalls keine Lexikon-Antwort für den letzten Tag.",
+    },
+    {
+      type: "p",
+      text: "Quiz: letzter Hansetag = **1669** – Merksatz für das Ende-Kapitel der Hanse-Geschichte in Saison 03.",
+    },
+    {
+      type: "callout",
+      title: "Zeitachse",
+      text: "1356 erster allgemeiner Hansetag – 1370 Höhepunkt Stralsund – ~1401 Störtebeker (Überlieferung) – 1669 letzter Hansetag.",
     },
     { type: "h2", id: "quellen", text: "Wie wir das wissen" },
     {
       type: "p",
       text: "Vertiefend u. a. **Puhle, M.: Die Vitalienbrüder (2012)**. Friedensurkunden, Chroniken und die Störtebeker-Überlieferung sind unterschiedlich „hart“ – der Stub trennt Fakten und Legende.",
+    },
+    {
+      type: "p",
+      text: "Für Spiel und Schule: Stralsund 1370, Waldemar IV., Vitalienbrüder/Störtebeker, 1669 – ohne jeden Seeschlacht-Namen auszudekorieren.",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
@@ -101,7 +208,7 @@ export const ARTICLE_STRALSUND = {
     },
     {
       type: "p",
-      text: "Drei Punkte: Stralsund 1370; Störtebeker/Vitalienbrüder; letzter Hansetag 1669. Dann: Wissen beweisen.",
+      text: "Drei Punkte: **Stralsund 1370**; **Störtebeker/Vitalienbrüder**; **letzter Hansetag 1669**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

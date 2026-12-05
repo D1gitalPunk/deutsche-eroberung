@@ -13,9 +13,9 @@ export const ARTICLE_ENERGIEWENDE_KLIMA = {
     title: "Energiewende Klimapolitik Deutschland | Deutsche Eroberung",
     description:
       "EEG 2000, Atomausstieg und Pariser Klimaabkommen 2015 – faktischer Überblick zur Energiewende und Klimapolitik.",
-    image: "/articles/energiewende-klima/hero.svg",
+    image: "/articles/energiewende-klima/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was kennzeichnet Energiewende und Klimapolitik?",
@@ -40,12 +40,33 @@ export const ARTICLE_ENERGIEWENDE_KLIMA = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/energiewende-klima/hero.jpg",
+      alt: "Energiewende und Klimapolitik: erneuerbare Energien im Überblick",
+      width: 1200,
+      height: 675,
+      caption: "EEG, Atomausstieg, Paris – Stationen.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Energie und Klima gehören zu den großen Politikfeldern der Berliner Republik: **Energiewende**, **Atomausstieg**, **Klimaschutz**.",
     },
     {
       type: "p",
       text: "Folge 5 der [Saison Bundesrepublik heute](/spiel/epoche/epoche-11).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **EEG 2000 ff.**, **bpb: Energiewende** und **Paris Agreement 2015**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **EEG 2000** – **Erneuerbare** – **Fukushima 2011** – **Paris 2015** – **letzte AKW 2023**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **EEG 2000** ≠ **Paris 2015**. **Fukushima** ≠ Mauerfall. **Faktischer Überblick** ≠ Parteikampf.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Energie und Klima" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_ENERGIEWENDE_KLIMA = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/energiewende-klima/steckbrief.jpg",
+      alt: "Steckbrief Energie und Klima: EEG, Atomausstieg, Paris",
+      width: 1200,
+      height: 675,
+      caption: "Schlüsseldaten der Energiepolitik.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Technische Details und Parteistreit bleiben hier außen vor; es zählen die Stationen.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann EEG? → **2000**. Quiz: Was fördert es? → **Erneuerbare Energien**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **EEG 2000** · **Fukushima 2011** · **Paris 2015** · **2023 letzte AKW**.",
+    },
+    {
+      type: "p",
+      text: "Versorgungssicherheit und Klimaziele bleiben Daueraufgaben – parallel zum Ausbau.",
+    },
     { type: "h2", id: "eeg", text: "EEG und erneuerbare Energien" },
+    {
+      type: "figure",
+      src: "/articles/energiewende-klima/eeg.jpg",
+      alt: "EEG und Ausbau erneuerbarer Energien",
+      width: 1200,
+      height: 675,
+      caption: "Wind und Sonne – gefördert ab 2000.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Das **Erneuerbare-Energien-Gesetz (EEG)** von **2000** sicherte Einspeisevergütungen und beschleunigte den Ausbau von **Wind-** und **Solarenergie**. Der Anteil Erneuerbarer am Strommix stieg seither deutlich.",
@@ -74,7 +126,29 @@ export const ARTICLE_ENERGIEWENDE_KLIMA = {
       type: "p",
       text: "Kosten, Netze und Standortkonflikte begleiteten den Ausbau – ebenso der schrittweise **Kohleausstieg** als klimapolitisches Ziel.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was meint Energiewende? → **Umbau zu erneuerbaren Energien und Effizienz**. Quiz: Klimaziel u. a.? → **Minderung von Treibhausgasen**.",
+    },
+    {
+      type: "callout",
+      title: "Begriff",
+      text: "**Energiewende** = Richtung, nicht ein einzelnes Gesetz allein.",
+    },
+    {
+      type: "p",
+      text: "Das EEG wurde mehrfach novelliert – der Start 2000 bleibt die Quiz-Jahreszahl.",
+    },
     { type: "h2", id: "atom-klima", text: "Atomausstieg und Klimapolitik" },
+    {
+      type: "figure",
+      src: "/articles/energiewende-klima/atom-klima.jpg",
+      alt: "Atomausstieg und internationale Klimapolitik",
+      width: 1200,
+      height: 675,
+      caption: "Ausstieg und Paris – parallel gedacht.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Deutschland beschloss den **Ausstieg aus der Kernenergie**; nach der Katastrophe von **Fukushima 2011** wurde der Zeitplan **beschleunigt**. Die letzten Reaktoren gingen 2023 vom Netz.",
@@ -83,10 +157,27 @@ export const ARTICLE_ENERGIEWENDE_KLIMA = {
       type: "p",
       text: "International unterzeichnete Deutschland das **Pariser Klimaabkommen 2015**. Nationale Klimaschutzgesetze setzen Minderungsziele – Umsetzung und Zielerreichung bleiben Gegenstand öffentlicher Kontrolle.",
     },
+    {
+      type: "p",
+      text: "Quiz: Fukushima? → **beschleunigte den Atomausstieg**. Quiz: Paris? → **2015**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Letzte Kernkraftwerke vom Netz? → **2023**. Quiz: Ton? → **Faktischer Überblick**.",
+    },
+    {
+      type: "callout",
+      title: "Darstellung",
+      text: "Keine Katastrophenbilder – Stationen und Verantwortung.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
       text: "Folge 6: [Außenpolitik nach 1990](/spiel/epoche/epoche-11/artikel/aussenpolitik-nach-1990).",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **EEG 2000** – **Fukushima 2011** – **Paris 2015**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

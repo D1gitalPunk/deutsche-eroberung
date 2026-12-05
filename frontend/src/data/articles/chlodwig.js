@@ -13,9 +13,9 @@ export const ARTICLE_CHLODWIG = {
     title: "Chlodwig I. & Merowinger: Soissons, Taufe, Paris | Deutsche Eroberung",
     description:
       "Chlodwig I. einte die Franken, siegte bei Soissons über Syagrius (486/487), Taufe durch Remigius in Reims (um 496/498), Hauptsitz Paris – Merowinger quellenbasiert erklärt.",
-    image: "/articles/chlodwig/hero.svg",
+    image: "/articles/chlodwig/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-05",
   },
   takeaways: [
     "Chlodwig I. (um 466–511) stammte aus dem Geschlecht der Merowinger und einte fränkische Teilstämme.",
@@ -36,12 +36,12 @@ export const ARTICLE_CHLODWIG = {
   blocks: [
     {
       type: "figure",
-      src: "/articles/chlodwig/hero.svg",
-      alt: "Illustration: frühes Frankenreich unter Chlodwig",
+      src: "/articles/chlodwig/hero.jpg",
+      alt: "Fränkischer König vor Halle, Fluss und römischen Ruinen im frühen Frankenreich",
       width: 1200,
       height: 675,
-      caption: "Illustration: Aus gallorömischen Resten und fränkischen Teilstämmen wird ein Reich.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "Aus gallorömischen Resten und fränkischen Teilstämmen wird ein Reich.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -94,12 +94,12 @@ export const ARTICLE_CHLODWIG = {
     { type: "h2", id: "soissons", text: "Soissons 486/487: Das Ende des „römischen“ Gallien" },
     {
       type: "figure",
-      src: "/articles/chlodwig/soissons.svg",
-      alt: "Illustration zur Schlacht bei Soissons",
+      src: "/articles/chlodwig/soissons.jpg",
+      alt: "Schlacht bei Soissons: Franken gegen spätromanische Truppen am Fluss",
       width: 1200,
       height: 675,
       caption: "Soissons: Syagrius fällt – der letzte römische Machtblock in Gallien weicht.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
@@ -116,12 +116,12 @@ export const ARTICLE_CHLODWIG = {
     { type: "h2", id: "taufe", text: "Die Taufe: Remigius, Reims, römische Kirche" },
     {
       type: "figure",
-      src: "/articles/chlodwig/taufe.svg",
-      alt: "Illustration: Taufe Chlodwigs durch Remigius in Reims",
+      src: "/articles/chlodwig/taufe.jpg",
+      alt: "Taufe Chlodwigs durch Bischof Remigius in einem steinernen Baptisterium in Reims",
       width: 1200,
       height: 675,
       caption: "Reims: Bischof Remigius tauft den König – Politik trifft Bekenntnis.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",

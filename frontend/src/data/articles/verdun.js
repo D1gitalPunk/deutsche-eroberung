@@ -13,9 +13,9 @@ export const ARTICLE_VERDUN = {
     title: "Vertrag von Verdun 843 & Straßburger Eide | Deutsche Eroberung",
     description:
       "Fontenoy 841, Straßburger Eide 842 in Altfranzösisch und Althochdeutsch, Vertrag von Verdun 843: West-, Ost- und Mittelreich erklärt.",
-    image: "/articles/verdun/hero.svg",
+    image: "/articles/verdun/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was regelte der Vertrag von Verdun 843?",
@@ -34,11 +34,22 @@ export const ARTICLE_VERDUN = {
     { term: "Straßburger Eide", text: "Bündnis 842; Textzeugen in Altfranzösisch und Althochdeutsch." },
     { term: "Vertrag von Verdun", text: "Teilung des Frankenreichs 843 in West-, Ost- und Mittelreich." },
     { term: "Lothringen", text: "Name von Lotharii regnum – dem Mittelreich Lothars." },
+    { term: "Nithard", text: "Zeitgenosse; seine Historiae berichten vom Bruderkrieg und den Eiden." },
+    { term: "Mittelreich", text: "Anteil Lothars I. 843 mit Kaiserwürde; später zerfallend." },
   ],
   promo: {
     products: ["chronistin-tee", "reichskarte-hoodie", "banner-poster", "kaiser-tasse"],
   },
   blocks: [
+    {
+      type: "figure",
+      src: "/articles/verdun/hero.jpg",
+      alt: "Vertrag von Verdun 843: drei Brüder teilen das Frankenreich an einem Tisch",
+      width: 1200,
+      height: 675,
+      caption: "843: West-, Ost- und Mittelreich – die klassische Wegmarke der Teilung.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Nach [Ludwig dem Frommen](/spiel/epoche/epoche-01/artikel/ludwig-fromme) zerbricht die Einheit sichtbar: Folge 5 der [Saison Frankenreich & Karolinger](/spiel/epoche/epoche-01) endet mit **Fontenoy**, **Straßburg** und **Verdun**.",
@@ -49,7 +60,11 @@ export const ARTICLE_VERDUN = {
     },
     {
       type: "p",
-      text: "Langfristig wachsen aus West- und Ostfranken Räume, die man später Frankreich und das ostfränkisch-deutsche Reich nennt. Verdun ist die klassische Wegmarke.",
+      text: "Langfristig wachsen aus West- und Ostfranken Räume, die man später Frankreich und das ostfränkisch-deutsche Reich nennt. Verdun ist die klassische Wegmarke – nicht der Endpunkt aller Grenzen, aber der Merksatz der Dreiteilung.",
+    },
+    {
+      type: "p",
+      text: "Der Konflikt um Karl den Kahlen unter Ludwig dem Frommen bereitet diesen Bruderkrieg vor. Hier zählt die Eskalation nach **840**: Schlacht, Eid, Vertrag.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Von Fontenoy nach Verdun" },
     {
@@ -58,38 +73,75 @@ export const ARTICLE_VERDUN = {
       headers: ["Feld", "Angabe"],
       rows: [
         ["841", "Schlacht von Fontenoy (blutig)"],
-        ["842", "Strassburger Eide (Altfranzoesisch & Althochdeutsch)"],
+        ["842", "Straßburger Eide (Altfranzösisch & Althochdeutsch)"],
         ["843", "Vertrag von Verdun"],
         ["Westen", "Karl der Kahle"],
         ["Osten", "Ludwig der Deutsche"],
         ["Mitte / Kaiser", "Lothar I. → Lothringen"],
+        ["Quelle", "u. a. Nithard, Historiae"],
       ],
     },
     {
       type: "p",
-      text: "Quellenrahmen: u. a. **Nithard, Historiae**. Quiz-Fallen: Verdun 843 ≠ Verdener Blutgericht 782 (Sachsenkriege).",
+      text: "Quellenrahmen: u. a. **Nithard, Historiae**. Quiz-Fallen: Verdun 843 ≠ Verdener Blutgericht 782 ([Sachsenkriege](/spiel/epoche/epoche-01/artikel/sachsenkriege)). Ludwig der Deutsche ≠ Ludwig der Fromme.",
+    },
+    {
+      type: "p",
+      text: "Für Spielerinnen und Spieler reicht die harte Kante: 841–842–843, Sprachen der Eide, West/Ost/Mitte. Der Rest erklärt, warum die Karte so aussieht.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Drei Jahre, drei Stationen: Fontenoy · Straßburg · Verdun. Drei Empfänger: Karl · Ludwig · Lothar.",
     },
     { type: "h2", id: "fontenoy", text: "Fontenoy 841" },
+    {
+      type: "figure",
+      src: "/articles/verdun/fontenoy.jpg",
+      alt: "Schlacht von Fontenoy 841: karolingische Heere im Bruderkrieg",
+      width: 1200,
+      height: 675,
+      caption: "841: Fontenoy – blutige Schlacht der Brüder nach Ludwigs Tod.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Nach dem Tod Ludwigs des Frommen (**840**) kämpfen die Brüder um Anteile. Die Schlacht von **Fontenoy (841)** gilt als besonders **blutig** – Brüder und Gefolgschaften gegeneinander.",
     },
     {
       type: "p",
-      text: "Quiz-Kern: Jahr **841**, Ort **Fontenoy**, Charakter **Bruderkrieg / blutig** – nicht Lechfeld, nicht Poitiers.",
+      text: "Fontenoy entscheidet nicht endgültig die Karte, aber es zwingt zu neuen Bündnissen. Der Schock der Verluste macht klar: ohne Absprachen droht Dauerkrieg.",
     },
     {
       type: "p",
-      text: "Fontenoy entscheidet nicht endgültig die Karte, aber es zwingt zu neuen Bündnissen.",
+      text: "Quiz-Kern: Jahr **841**, Ort **Fontenoy**, Charakter **Bruderkrieg / blutig** – nicht Lechfeld, nicht Poitiers, nicht Andernach als Merksatz dieser Folge.",
+    },
+    {
+      type: "callout",
+      title: "Nach 840",
+      text: "Ludwig tot → Brüderkrieg → Fontenoy. Die Ordinatio von 817 hält die Praxis nicht mehr.",
     },
     { type: "h2", id: "strassburg", text: "Straßburger Eide 842" },
+    {
+      type: "figure",
+      src: "/articles/verdun/strassburg.jpg",
+      alt: "Straßburger Eide 842: Ludwig der Deutsche und Karl der Kahle schließen Bündnis",
+      width: 1200,
+      height: 675,
+      caption: "842: Straßburger Eide – Bündnis in Altfranzösisch und Althochdeutsch.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**842** verbünden sich **Ludwig der Deutsche** und **Karl der Kahle** mit den **Straßburger Eiden**. Die Überlieferung in **Altfranzösisch** und **Althochdeutsch** macht sie zu frühen Sprachzeugnissen beider Seiten.",
     },
     {
       type: "p",
-      text: "Politisch: zwei jüngere Brüder gegen den älteren Kaiserbruder Lothar. Sprachlich: Volkssprachen neben Latein – selten so früh greifbar.",
+      text: "Politisch: zwei jüngere Brüder gegen den älteren Kaiserbruder Lothar. Sprachlich: Volkssprachen neben Latein – selten so früh greifbar und deshalb quizrelevant.",
+    },
+    {
+      type: "p",
+      text: "Jeder schwört in der Sprache des anderen Heeres – so die klassische Erzählung. Merke die Sprachenpaare, nicht den genauen Wortlaut.",
     },
     {
       type: "callout",
@@ -98,20 +150,38 @@ export const ARTICLE_VERDUN = {
     },
     {
       type: "p",
-      text: "Quiz-Kern: Jahr **842**, Sprachen **Altfranzösisch und Althochdeutsch**.",
+      text: "Quiz-Kern: Jahr **842**, Sprachen **Altfranzösisch und Althochdeutsch**, Partner **Ludwig der Deutsche** und **Karl der Kahle**.",
     },
     { type: "h2", id: "verdun-843", text: "Vertrag von Verdun 843" },
+    {
+      type: "figure",
+      src: "/articles/verdun/vertrag.jpg",
+      alt: "Vertrag von Verdun 843: drei Brüder teilen das Frankenreich am Verhandlungstisch",
+      width: 1200,
+      height: 675,
+      caption: "843 Verdun: Westen Karl, Osten Ludwig, Mitte und Kaiserwürde Lothar.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "**843** teilen die Brüder das Reich in **Verdun**: **Karl der Kahle** erhält den **Westen**, **Ludwig der Deutsche** den **Osten**, **Lothar I.** das **Mittelreich** mit der **Kaiserwürde**.",
     },
     {
       type: "p",
-      text: "Nach Lothar ist **Lothringen** benannt – **Lotharii regnum**. Das Mittelreich zerfällt später weiter; Teile wandern an Ost und West (siehe Meersen/Ribemont in Folge 6).",
+      text: "Nach Lothar ist **Lothringen** benannt – **Lotharii regnum**. Das Mittelreich zerfällt später weiter; Teile wandern an Ost und West (siehe Meersen/Ribemont im Artikel [Ostfrankenreich](/spiel/epoche/epoche-01/artikel/ostfranken)).",
     },
     {
       type: "p",
-      text: "Drei Punkte zum Mitnehmen: Erstens – Fontenoy 841. Zweitens – Straßburger Eide 842. Drittens – Verdun 843 mit West, Ost und Mitte/Lothar. Dann: Wissen beweisen.",
+      text: "Quiz-Fallen: Westen ≠ Lothar, Osten ≠ Karl der Kahle, Kaiserwürde 843 = **Lothar**. Verdun teilt – es krönt niemanden neu in Rom.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte zum Mitnehmen: Erstens – Fontenoy **841**. Zweitens – Straßburger Eide **842** (Altfranzösisch & Althochdeutsch). Drittens – Verdun **843** mit West, Ost und Mitte/Lothar. Dann: Wissen beweisen.",
+    },
+    {
+      type: "callout",
+      title: "Weiter",
+      text: "Ostfranken, Lothringen, Ende der Karolinger: [Ostfrankenreich](/spiel/epoche/epoche-01/artikel/ostfranken).",
     },
   ],
   faq: [
@@ -142,6 +212,10 @@ export const ARTICLE_VERDUN = {
     {
       q: "Wer erhielt den Westen?",
       a: "Karl der Kahle.",
+    },
+    {
+      q: "Wann wurden die Straßburger Eide geschworen?",
+      a: "842 – Bündnis vor Verdun.",
     },
   ],
   sources: [

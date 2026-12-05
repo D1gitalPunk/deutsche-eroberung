@@ -13,9 +13,9 @@ export const ARTICLE_REVOLUTION_1848 = {
     title: "Revolution 1848/49: März & Paulskirche | Deutsche Eroberung",
     description:
       "Märzrevolution 1848, Frankfurter Nationalversammlung, Grundrechte und Scheitern von Einheit und Freiheit 1849 – Kernfakten.",
-    image: "/articles/revolution-1848/hero.svg",
+    image: "/articles/revolution-1848/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Warum scheiterte die Revolution 1848/49?",
@@ -40,12 +40,33 @@ export const ARTICLE_REVOLUTION_1848 = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/revolution-1848/hero.jpg",
+      alt: "Revolution 1848/49: Märzrevolution, Paulskirche und Scheitern",
+      width: 1200,
+      height: 675,
+      caption: "1848/49 – Einheit und Freiheit in der Krise.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "**1848** steht Europa in Flammen. Auch in Deutschland fordern Bürger **Freiheit**, **Verfassung** und einen **Nationalstaat**. Die Hoffnung heißt **Paulskirche** – und scheitert.",
+      text: "**1848** steht Europa in Flammen. Auch in Deutschland fordern Bürger **Freiheit**, **Verfassung** und einen **Nationalstaat**. Die Hoffnung heißt **Paulskirche** – und scheitert **1849**.",
     },
     {
       type: "p",
       text: "Folge 4 der [Saison Napoleon & Deutsche Einigung](/spiel/epoche/epoche-06). Vertiefung: [Paulskirche](/spiel/epoche/epoche-06/artikel/paulskirche).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Nipperdey, T.: Deutsche Geschichte 1800–1866 (1983)** und **Siemann, W.: Die deutsche Revolution von 1848/49 (1985)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **März 1848** – **Schwarz-Rot-Gold** – **Paulskirche** – **kleindeutsch / großdeutsch** – **1849 Krone abgelehnt** – **Fürstenrestauration**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Revolution 1848/49** ≠ **Bismarcksche Einigung 1871** ≠ **Karlsbad 1819** ≠ **Rheinbund 1806**.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Revolution 1848/49" },
     {
@@ -63,39 +84,137 @@ export const ARTICLE_REVOLUTION_1848 = {
     },
     {
       type: "p",
-      text: "Auslöser lagen in sozialen Notlagen, politischer Unfreiheit und der europäischen Revolutionswelle (u. a. Frankreich Februar 1848).",
+      text: "Auslöser lagen in **sozialen Notlagen**, **politischer Unfreiheit** und der europäischen Revolutionswelle (u. a. **Frankreich** Februar 1848). Der Deutsche Bund war kein Nationalstaat – die Revolution wollte das ändern.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Beginn? → **März 1848** – nicht 1815, nicht 1866, nicht 1871.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Parlament? → **Frankfurter Nationalversammlung** in der **Paulskirche** – nicht Versailles, nicht nur Berlin.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **März 1848** · **Paulskirche** · **1849 Krone abgelehnt** · **Scheitern von Einheit und Freiheit**.",
     },
     { type: "h2", id: "maerz", text: "Märzrevolution" },
     {
-      type: "p",
-      text: "Im **März 1848** kam es zu Protesten, Barrikadenkämpfen (u. a. Berlin) und Petitionen. Viele Fürsten bewilligten vorübergehend **Märzforderungen**: Pressefreiheit, Volksbewaffnung, Verfassungen, deutsche Nationalversammlung.",
+      type: "figure",
+      src: "/articles/revolution-1848/maerz.jpg",
+      alt: "Märzrevolution 1848: Barrikaden, Forderungen und Schwarz-Rot-Gold",
+      width: 1200,
+      height: 675,
+      caption: "März 1848 – Zugeständnisse und nationale Symbole.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Schwarz-Rot-Gold wurde zum Symbol der Bewegung. Die Einheit blieb umstritten: **kleindeutsch** (ohne Österreich) oder **großdeutsch** (mit Österreich).",
+      text: "Im **März 1848** kam es zu Protesten, Barrikadenkämpfen (u. a. **Berlin**) und Petitionen. Viele Fürsten bewilligten vorübergehend **Märzforderungen**: Pressefreiheit, Volksbewaffnung, Verfassungen, deutsche Nationalversammlung.",
+    },
+    {
+      type: "p",
+      text: "**Schwarz-Rot-Gold** wurde zum Symbol der Bewegung – Farben aus der Burschenschaft und dem Wartburgfest, später Nationalsymbol der Liberalen.",
+    },
+    {
+      type: "p",
+      text: "Die Einheit blieb umstritten: **kleindeutsch** (ohne Österreich, unter preußischer Führung) oder **großdeutsch** (mit Österreich). Dieser Streit prägte die Paulskirche.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Farben? → **Schwarz-Rot-Gold** – nicht nur Weiß-Blau (Bayern), nicht nur Schwarz-Weiß (Preußen allein als Revolutionssymbol).",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was forderten viele? → **Verfassung, Grundrechte und nationale Einheit** – nicht Rückkehr Napoleons.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "**Februarrevolution Paris 1848** (Louis-Philippe fällt) ≠ **Märzrevolution** in deutschen Staaten – zusammenhängend, aber nicht identisch.",
+    },
+    {
+      type: "p",
+      text: "Nach dem ersten Schub relativierten Fürsten viele Zugeständnisse – die Revolution bleibt ein **Ringen**, kein durchgängiger Sieg der Demokratie.",
     },
     { type: "h2", id: "paulskirche", text: "Paulskirche und Verfassung" },
     {
-      type: "p",
-      text: "Ab Mai **1848** tagte die Nationalversammlung in der [Paulskirche](/spiel/epoche/epoche-06/artikel/paulskirche). Sie erarbeitete Grundrechte und eine Reichsverfassung.",
+      type: "figure",
+      src: "/articles/revolution-1848/paulskirche.jpg",
+      alt: "Frankfurter Paulskirche: Nationalversammlung 1848/49",
+      width: 1200,
+      height: 675,
+      caption: "Mai 1848 – gewähltes Parlament in Frankfurt.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Ohne eigene Macht über Heer und Verwaltung blieb das Parlament abhängig vom Wohlwollen der Einzelstaaten – besonders Preußens und Österreichs.",
+      text: "Ab Mai **1848** tagte die Nationalversammlung in der [Paulskirche](/spiel/epoche/epoche-06/artikel/paulskirche). Sie erarbeitete **Grundrechte** und eine **Reichsverfassung**.",
+    },
+    {
+      type: "p",
+      text: "Ohne eigene Macht über **Heer** und **Verwaltung** blieb das Parlament abhängig vom Wohlwollen der Einzelstaaten – besonders **Preußens** und **Österreichs**.",
+    },
+    {
+      type: "p",
+      text: "Die **kleindeutsche Lösung** (Einheit ohne Österreich unter preußischer Führung) sollte später **1871** Realität werden – aber 1849 scheiterte sie am König.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Tagungsort? → **Paulskirche** in Frankfurt – nicht Berliner Schloss, nicht Versailles.",
+    },
+    {
+      type: "p",
+      text: "Quiz: kleindeutsch? → **Einheit ohne Österreich unter preußischer Führung** – nicht „nur Schweiz“, nicht „nur Rheinbund“.",
+    },
+    {
+      type: "p",
+      text: "Vertiefung: Grundrechtskatalog, Gagern, Reichsverfassung – alles im Artikel [Paulskirche](/spiel/epoche/epoche-06/artikel/paulskirche).",
     },
     { type: "h2", id: "scheitern", text: "Scheitern 1849" },
     {
-      type: "p",
-      text: "**Friedrich Wilhelm IV.** von Preußen lehnte **1849** die ihm angetragene Kaiserkrone ab („aus der Gosse“). Die Verfassung konnte nicht durchgesetzt werden.",
+      type: "figure",
+      src: "/articles/revolution-1848/scheitern.jpg",
+      alt: "Scheitern 1849: Friedrich Wilhelm IV. und militärische Niederschlagung",
+      width: 1200,
+      height: 675,
+      caption: "1849 – Krone abgelehnt, Revolution niedergeschlagen.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Militärische Niederschlagung (u. a. in Baden und der Pfalz) beendete die Revolution. Einheit und Freiheit blieben unerfüllt – bis zur Einigung „von oben“ unter Bismarck.",
+      text: "**Friedrich Wilhelm IV.** von Preußen lehnte **1849** die ihm angetragene Kaiserkrone ab („aus der **Gosse**“). Die Verfassung konnte nicht durchgesetzt werden.",
+    },
+    {
+      type: "p",
+      text: "Militärische Niederschlagung (u. a. in **Baden** und der **Pfalz**) beendete die Revolution. **Einheit und Freiheit** blieben unerfüllt – bis zur Einigung „von oben“ unter [Bismarck](/spiel/epoche/epoche-06/artikel/bismarck-einigung).",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wer lehnte die Krone ab? → **Friedrich Wilhelm IV.** – nicht Metternich (war 1848 schon gestürzt), nicht Napoleon III.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Jahr des praktischen Scheiterns der Kaiserwahl? → **1849** – nicht 1815, nicht 1864.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Ausgang? → **Scheitern und Fürstenrestauration** – nicht „Demokratie für immer“.",
+    },
+    {
+      type: "callout",
+      title: "Folge in der Saison",
+      text: "1848/49 gescheitert · **1862** Bismarck · **1864–1871** Einigungskriege · [Reichsgründung](/spiel/epoche/epoche-06/artikel/reichsgruendung-1871).",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Folge 5: **Bismarcks Einigungskriege** 1864–1871 – der Weg zur kleindeutschen Reichsgründung.",
+      text: "Folge 5: **[Bismarcks Einigungskriege](/spiel/epoche/epoche-06/artikel/bismarck-einigung)** 1864–1871 – der Weg zur kleindeutschen Reichsgründung.",
+    },
+    {
+      type: "p",
+      text: "Drei Quiz-Punkte: **März 1848** – **Paulskirche** – **1849 Friedrich Wilhelm IV.** Dann: Wissen beweisen.",
     },
   ],
   faq: [

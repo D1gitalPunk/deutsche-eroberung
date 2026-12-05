@@ -13,9 +13,9 @@ export const ARTICLE_LUDWIG_FROMME = {
     title: "Ludwig der Fromme: Ordinatio 817 & Söhne | Deutsche Eroberung",
     description:
       "Ludwig der Fromme 814–840, Ordinatio imperii 817, Lothar als Kaisererbe, Konflikt um Karl den Kahlen – Bruderkrieg vor Verdun erklärt.",
-    image: "/articles/ludwig-fromme/hero.svg",
+    image: "/articles/ludwig-fromme/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wer war Ludwig der Fromme?",
@@ -34,22 +34,37 @@ export const ARTICLE_LUDWIG_FROMME = {
     { term: "Ordinatio imperii", text: "Regelung von 817 zur Reichseinheit unter dem ältesten Sohn Lothar." },
     { term: "Lothar I.", text: "Ältester Sohn Ludwigs; sollte als Kaiser die Einheit führen." },
     { term: "Karl der Kahle", text: "Jüngster Sohn Ludwigs; Erbe für ihn löste Konflikte mit den älteren Brüdern aus." },
+    { term: "Ludwig der Deutsche", text: "Sohn Ludwigs; später Herrscher im Ostfrankenreich – nicht mit dem Vater verwechseln." },
+    { term: "Fontenoy", text: "Schlacht 841 im Bruderkrieg nach Ludwigs Tod; Wegmarke vor Verdun." },
   ],
   promo: {
     products: ["chronistin-tee", "reichskarte-hoodie", "banner-poster", "kaiser-tasse"],
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/ludwig-fromme/hero.jpg",
+      alt: "Ludwig der Fromme als Kaiser mit Kreuz und Reichsapfel, Söhne im Hintergrund",
+      width: 1200,
+      height: 675,
+      caption: "814–840: Ordinatio, Erbe und streitende Söhne – die Einheit wankt.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Nach [Karl dem Großen](/spiel/epoche/epoche-01/artikel/karl-der-grosse) kommt der Sohn: Folge 5 der [Saison Frankenreich & Karolinger](/spiel/epoche/epoche-01) beginnt mit **Ludwig dem Frommen** – und endet mit dem Zerbrechen der Einheit.",
     },
     {
       type: "p",
-      text: "Die Teilung selbst steht im Artikel [Straßburger Eide und Verdun](/spiel/epoche/epoche-01/artikel/verdun). Hier: Regierung 814–840, Ordinatio, Söhne.",
+      text: "Die Teilung selbst steht im Artikel [Straßburger Eide und Verdun](/spiel/epoche/epoche-01/artikel/verdun). Hier: Regierung 814–840, Ordinatio, Söhne. Ohne diesen Konflikt kein Weg nach 843.",
     },
     {
       type: "p",
-      text: "Merkspruch: **814** Nachfolge – **817** Ordinatio – Konflikt um **Karl den Kahlen**.",
+      text: "Merkspruch: **814** Nachfolge – **817** Ordinatio – Konflikt um **Karl den Kahlen** – Tod **840**.",
+    },
+    {
+      type: "p",
+      text: "Ludwig erbt das Kaisertum, nicht den unbestrittenen Frieden. Fränkischer Erbbrauch teilt unter Söhnen; das westliche Kaisertum will Einheit. Genau dazwischen steht seine Regierung.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Ludwig der Fromme" },
     {
@@ -58,29 +73,52 @@ export const ARTICLE_LUDWIG_FROMME = {
       headers: ["Feld", "Angabe"],
       rows: [
         ["Person", "Ludwig der Fromme (Sohn Karls)"],
-        ["Regierung", "814-840"],
+        ["Regierung", "814–840"],
         ["Erlass", "Ordinatio imperii (817)"],
         ["Ziel 817", "Reichseinheit unter Lothar"],
         ["Konflikt", "Erbe für Karl den Kahlen"],
-        ["Folge", "Aufstände der aelteren Soehne; spaeter Verdun"],
+        ["Ältere Söhne", "u. a. Lothar, Ludwig der Deutsche"],
+        ["Folge", "Aufstände; nach 840 Weg nach Verdun"],
       ],
     },
     {
       type: "p",
-      text: "Quiz-Fallen: Nachfolger 814 = **Ludwig der Fromme**, nicht sofort Lothar als Alleinherrscher und nicht Karl der Kahle.",
+      text: "Quiz-Fallen: Nachfolger 814 = **Ludwig der Fromme**, nicht sofort Lothar als Alleinherrscher und nicht Karl der Kahle. **Ludwig der Deutsche** = Sohn, nicht der Vater.",
+    },
+    {
+      type: "p",
+      text: "Für Spielerinnen und Spieler reicht die harte Kante: 814–840, Ordinatio 817, Lothar als Kaisererbe, Konflikt um Karl den Kahlen, Ausblick Verdun. Der Rest erklärt, warum die Einheit bricht.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: Nachfolge 814 · Ordinatio 817 · Konflikt Karl der Kahle · Tod 840 → Verdun.",
     },
     { type: "h2", id: "ordinatio", text: "Ordinatio imperii 817" },
+    {
+      type: "figure",
+      src: "/articles/ludwig-fromme/ordinatio.jpg",
+      alt: "Ludwig der Fromme übergibt die Ordinatio imperii an seinen Sohn Lothar",
+      width: 1200,
+      height: 675,
+      caption: "817: Ordinatio imperii – Reichseinheit unter Lothar als Kaiser.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Mit der **Ordinatio imperii (817)** wollte Ludwig die **Reichseinheit** unter seinem ältesten Sohn **Lothar** sichern. Lothar sollte das Reich als **Kaiser** führen.",
     },
     {
       type: "p",
-      text: "Das ist der Gegenentwurf zur klassischen Teilung unter allen Söhnen: Einheit oben, Teilhabe darunter – zumindest als Plan.",
+      text: "Das ist der Gegenentwurf zur klassischen Teilung unter allen Söhnen: Einheit oben, Teilhabe darunter – zumindest als Plan. Der Kaisertitel soll das Reich zusammenhalten.",
     },
     {
       type: "p",
-      text: "Quiz-Kern: Jahr **817**, Ziel **Reichseinheit**, Träger **Lothar** als Kaisererbe.",
+      text: "„Ordinatio imperii“ heißt sinngemäß Ordnung bzw. Regelung des Kaiserreiches. Es ist kein modernes Verfassungsgesetz – aber der klassische Beleg, dass Ludwig die Einheit politisch retten will.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Kern: Jahr **817**, Ziel **Reichseinheit**, Träger **Lothar** als Kaisererbe – nicht 843, nicht Karl der Kahle als Oberkaiser.",
     },
     {
       type: "callout",
@@ -89,25 +127,56 @@ export const ARTICLE_LUDWIG_FROMME = {
     },
     { type: "h2", id: "soehne", text: "Streit um Karl den Kahlen" },
     {
+      type: "figure",
+      src: "/articles/ludwig-fromme/soehne.jpg",
+      alt: "Streit zwischen Ludwig dem Frommen und seinen Söhnen um das Erbe Karls des Kahlen",
+      width: 1200,
+      height: 675,
+      caption: "Erbe für Karl den Kahlen: die älteren Söhne erheben sich mehrfach gegen den Vater.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Als Ludwig seinem jüngsten Sohn **Karl (dem Kahlen)** ein Erbe verschaffen wollte, erhoben sich die **älteren Söhne** mehrfach gegen den Vater.",
     },
     {
       type: "p",
-      text: "Der Konflikt ist familiär und politisch zugleich: Jede neue Erbportion bedroht die Anteile der anderen. Die Ordinatio gerät unter Druck.",
+      text: "Der Konflikt ist familiär und politisch zugleich: Jede neue Erbportion bedroht die Anteile der anderen. Die Ordinatio gerät unter Druck – Einheit auf dem Pergament, Rebellion in der Praxis.",
     },
     {
       type: "p",
-      text: "Quiz: Der jüngste Sohn mit dem Konflikt-Erbe heißt **Karl der Kahle** – nicht Pippin von Italien als Merksatz dieser Folge.",
+      text: "Zu den älteren gehören **Lothar** und **Ludwig der Deutsche**. Quiz: Der jüngste Sohn mit dem Konflikt-Erbe heißt **Karl der Kahle** – nicht Pippin von Italien als Merksatz dieser Folge.",
+    },
+    {
+      type: "p",
+      text: "Mehrfach heißt: nicht ein einmaliger Streit, sondern wiederholte Erhebungen. Ludwig bleibt Kaiser, aber die Autorität der Ordinatio bröckelt – und bereitet den Bruderkrieg nach seinem Tod vor.",
     },
     { type: "h2", id: "ausblick", text: "Nach 840: Weg nach Verdun" },
+    {
+      type: "figure",
+      src: "/articles/ludwig-fromme/ausblick.jpg",
+      alt: "Drei karolingische Brüder trennen sich am Fluss – Weg zur Teilung von Verdun",
+      width: 1200,
+      height: 675,
+      caption: "Nach 840: Brüderkrieg, Fontenoy, Straßburger Eide – Verdun 843 teilt das Reich.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Ludwig stirbt **840**. Danach kämpfen die Brüder weiter – blutiger Höhepunkt **Fontenoy 841**, Bündnis **Straßburger Eide 842**, Teilung **Verdun 843**. Details: [Verdun](/spiel/epoche/epoche-01/artikel/verdun).",
     },
     {
       type: "p",
-      text: "Drei Punkte zum Mitnehmen: Erstens – Ludwig 814–840. Zweitens – Ordinatio 817 für Einheit unter Lothar. Drittens – Konflikt um Karl den Kahlen. Dann: Wissen beweisen.",
+      text: "Dieser Artikel endet bewusst vor der Teilungskarte. Hier zählt: Warum die Einheit unter Ludwig bricht. Dort zählt: Wie die Brüder das Reich zerschneiden.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte zum Mitnehmen: Erstens – Ludwig **814–840**. Zweitens – Ordinatio **817** für Einheit unter **Lothar**. Drittens – Konflikt um **Karl den Kahlen**. Dann: Wissen beweisen.",
+    },
+    {
+      type: "callout",
+      title: "Nächster Schritt",
+      text: "Quiz hier, Teilung dort: [Straßburger Eide und Verdun](/spiel/epoche/epoche-01/artikel/verdun).",
     },
     {
       type: "p",
@@ -142,6 +211,10 @@ export const ARTICLE_LUDWIG_FROMME = {
     {
       q: "Wie heißt der jüngste Sohn im Konflikt?",
       a: "Karl der Kahle.",
+    },
+    {
+      q: "Wer ist Ludwig der Deutsche?",
+      a: "Ein Sohn Ludwigs des Frommen – nicht der Vater.",
     },
   ],
   sources: [

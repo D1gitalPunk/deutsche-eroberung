@@ -13,9 +13,9 @@ export const ARTICLE_DIKTATUR_TERROR = {
     title: "NS-Diktatur und Terror ab 1933 | Deutsche Eroberung",
     description:
       "Frühe Konzentrationslager, Gestapo und Ausschaltung der Opposition – faktische, kritische Kernfakten ohne Gewaltbilder.",
-    image: "/articles/diktatur-terror/hero.svg",
+    image: "/articles/diktatur-terror/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wie sicherte das NS-Regime seine Herrschaft ab 1933?",
@@ -40,12 +40,33 @@ export const ARTICLE_DIKTATUR_TERROR = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/diktatur-terror/hero.jpg",
+      alt: "NS-Diktatur und Terror ab 1933: Kontrolle und Unterdrückung, memorial und kritisch",
+      width: 1200,
+      height: 675,
+      caption: "Terror als Herrschaftsmittel – nicht als Spektakel.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
+    {
       type: "p",
       text: "Die NS-Herrschaft stützte sich nicht nur auf Gesetze, sondern auf **Terror, Polizei und Einschüchterung**. Diese Folge bleibt **sachlich und kritisch** – ohne grafische Gewaltdarstellung.",
     },
     {
       type: "p",
-      text: "Folge 2 der [Saison NS-Zeit & Zweiter Weltkrieg](/spiel/epoche/epoche-09).",
+      text: "Folge 2 der [Saison NS-Zeit & Zweiter Weltkrieg](/spiel/epoche/epoche-09). Vertiefung: [Frühe Konzentrationslager](/spiel/epoche/epoche-09/artikel/konzentrationslager-frueh).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Benz, W.: Geschichte des Dritten Reiches (2000)** und **Evans, R. J.: Das Dritte Reich, Bd. 1–2 (2004–2005)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Lager ab 1933** – **politische Gegner** – **Gestapo** – **Gewerkschaften zerschlagen** – **NSDAP allein** – **Angst**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Frühe Lager 1933** ≠ **Vernichtungslager des Holocaust**. **Gestapo** ≠ normale Kriminalpolizei. **Mai 1933** ≠ Novemberpogrom 1938.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Diktatur & Terror" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_DIKTATUR_TERROR = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/diktatur-terror/steckbrief.jpg",
+      alt: "Steckbrief Diktatur und Terror: Lager, Gestapo, Opposition",
+      width: 1200,
+      height: 675,
+      caption: "Instrumente der Unterdrückung – klar benannt.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
+    {
       type: "p",
       text: "Erinnerung und Verantwortung verlangen klare Begriffe: Es ging um **systematische Unterdrückung**, nicht um „Ordnungspolitik“.",
     },
+    {
+      type: "p",
+      text: "Quiz: Ab wann frühe Lager? → **Ab 1933**. Quiz: Was war die Gestapo? → **Die Geheime Staatspolizei**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **Lager ab 1933** · **politische Gegner** · **Gestapo** · **Opposition ausgeschaltet**.",
+    },
+    {
+      type: "p",
+      text: "Der Terror folgte unmittelbar auf die Machtübertragung. Gesetze und Gewalt arbeiteten zusammen.",
+    },
     { type: "h2", id: "lager-gestapo", text: "Frühe Lager und Gestapo" },
+    {
+      type: "figure",
+      src: "/articles/diktatur-terror/lager-gestapo.jpg",
+      alt: "Frühe Lager und Gestapo: politische Verfolgung ab 1933",
+      width: 1200,
+      height: 675,
+      caption: "Haft und Geheimpolizei – Klima der Angst.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
     {
       type: "p",
       text: "Bereits **1933** entstanden **frühe Konzentrationslager** (u. a. Dachau). Zunächst wurden vor allem **politische Gegner** inhaftiert – Kommunisten, Sozialdemokraten, Gewerkschafter und andere Oppositionelle.",
@@ -74,7 +126,33 @@ export const ARTICLE_DIKTATUR_TERROR = {
       type: "p",
       text: "Die **Gestapo** (Geheime Staatspolizei) wurde zum zentralen Instrument der **politischen Verfolgung**. Denunziation, Überwachung und willkürliche Haft erzeugten ein Klima der Angst.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wen zuerst inhaftiert? → **Politische Gegner**. Quiz: Wozu frühe Lager? → **Internierung und Einschüchterung von Gegnern**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was erzeugte Gestapo und Denunziation? → **Ein Klima der Angst**.",
+    },
+    {
+      type: "callout",
+      title: "Darstellung",
+      text: "Hier geht es um Institutionen und Verantwortung – nicht um spektakuläre Gewaltbilder.",
+    },
+    {
+      type: "p",
+      text: "Vertiefung Dachau und Modell: [Frühe Konzentrationslager](/spiel/epoche/epoche-09/artikel/konzentrationslager-frueh).",
+    },
     { type: "h2", id: "opposition", text: "Ausschaltung der Opposition" },
+    {
+      type: "figure",
+      src: "/articles/diktatur-terror/opposition.jpg",
+      alt: "Ausschaltung der Opposition: Parteien und Gewerkschaften 1933",
+      width: 1200,
+      height: 675,
+      caption: "Einparteienstaat – Opposition verboten.",
+      credit: "Illustration · Deutsche Eroberung · kritisch",
+    },
     {
       type: "p",
       text: "Gewerkschaften wurden im **Mai 1933** zerschlagen; Parteien verboten oder zur Selbstauflösung gezwungen. Die **NSDAP** blieb als Einheitspartei übrig.",
@@ -83,10 +161,23 @@ export const ARTICLE_DIKTATUR_TERROR = {
       type: "p",
       text: "Widerstand gab es – von Einzelnen und Gruppen –, aber unter den Bedingungen von Terror und Überwachung war er lebensgefährlich. Die Diktatur duldete keine demokratische Opposition.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was geschah mit den Gewerkschaften? → **Sie wurden zerschlagen**. Quiz: Einheitspartei? → **Die NSDAP**.",
+    },
+    {
+      type: "callout",
+      title: "Keine „Ruhe“",
+      text: "Die scheinbare Ruhe der Diktatur war erzwungen – durch Angst, Verbot und Verfolgung.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Die nächste Folge behandelt die **Judenverfolgung bis 1939**: Nürnberger Gesetze und Novemberpogrom 1938 – faktisch und kritisch.",
+      text: "Die nächste Folge behandelt die **[Judenverfolgung bis 1939](/spiel/epoche/epoche-09/artikel/judenverfolgung-bis-1939)**: Nürnberger Gesetze und Novemberpogrom 1938 – faktisch und kritisch.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Lager ab 1933** – **Gestapo** – **Opposition ausgeschaltet**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

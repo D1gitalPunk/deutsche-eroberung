@@ -13,9 +13,9 @@ export const ARTICLE_GOLDENE_BULLE = {
     title: "Goldene Bulle 1356: Kurfürsten & Königswahl | Deutsche Eroberung",
     description:
       "Die Goldene Bulle von 1356: sieben Kurfürsten, Wahl in Frankfurt, Krönung in Aachen, Name vom goldenen Siegel, UNESCO-Weltdokumentenerbe seit 2013.",
-    image: "/articles/goldene-bulle/hero.svg",
+    image: "/articles/goldene-bulle/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was ist die Goldene Bulle?",
@@ -40,12 +40,29 @@ export const ARTICLE_GOLDENE_BULLE = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Unter **Karl IV.** erhält das Reich 1356 eine schriftliche Wahlordnung: die **Goldene Bulle**. Sie gilt als „Grundgesetz“ der Königswahl bis weit in die Frühe Neuzeit.",
+      type: "figure",
+      src: "/articles/goldene-bulle/hero.jpg",
+      alt: "Goldene Bulle 1356: sieben Kurfürsten, Königswahl in Frankfurt und Krönung in Aachen",
+      width: 1200,
+      height: 675,
+      caption: "1356 – Kurfürsten – Frankfurt und Aachen.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Folge 2 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03), ergänzend zu [Karl IV. und Prag](/spiel/epoche/epoche-03/artikel/karl-iv).",
+      text: "Unter **[Karl IV.](/spiel/epoche/epoche-03/artikel/karl-iv)** erhält das Reich **1356** eine schriftliche Wahlordnung: die **Goldene Bulle**. Sie gilt als „Grundgesetz“ der Königswahl bis weit in die Frühe Neuzeit – nicht als Alltagsrecht jeder Gemeinde, sondern als Verfassungskern des Königtums.",
+    },
+    {
+      type: "p",
+      text: "Folge 2 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03), ergänzend zu Karls Residenzpolitik in Prag. Vorher endete mit [Rudolf I.](/spiel/epoche/epoche-03/artikel/rudolf) das Interregnum; die Bulle ordnet die *nächste* Phase: wer wählt, wo und wie.",
+    },
+    {
+      type: "p",
+      text: "Hergemöller (2006) und das Institut für Stadtgeschichte Frankfurt vertiefen Text und Überlieferung. Für Spiel und Schule zählen die stabilen Kernfakten aus dem Lexikon.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **1356** – **sieben Kurfürsten** – **Frankfurt** wählt, **Aachen** krönt – Name vom **goldenen Siegel**.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Goldene Bulle" },
     {
@@ -63,16 +80,46 @@ export const ARTICLE_GOLDENE_BULLE = {
     },
     {
       type: "p",
+      text: "Quiz-Fallen: **1356** ≠ **1273** (Rudolf) ≠ **1348** (Universität Prag); die Bulle ist **kein** Hansevertrag und **kein** Westfälischer Friede.",
+    },
+    {
+      type: "p",
       text: "Seit **2013** gehört die Urkunde zum **UNESCO-Weltdokumentenerbe**. Das Institut für Stadtgeschichte Frankfurt gehört zu den Orten der Überlieferungspflege.",
     },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: 1356 · sieben Kurfürsten · Frankfurt/Aachen · goldenes Siegel (bulla).",
+    },
     { type: "h2", id: "kurfuersten", text: "Die sieben Kurfürsten" },
+    {
+      type: "figure",
+      src: "/articles/goldene-bulle/kurfuersten.jpg",
+      alt: "Die sieben Kurfürsten 1356: drei geistliche und vier weltliche Wähler des Königs",
+      width: 1200,
+      height: 675,
+      caption: "Drei geistliche, vier weltliche Kurfürsten.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Es wählen **sieben** Kurfürsten: die Erzbischöfe von **Mainz**, **Köln** und **Trier** (geistlich) sowie der König von **Böhmen**, der **Pfalzgraf bei Rhein**, der Herzog von **Sachsen** und der Markgraf von **Brandenburg** (weltlich).",
     },
     {
       type: "p",
-      text: "Gewählt wird mit **Mehrheit**. Der Herzog von **Bayern** gehört 1356 **nicht** dazu – Bayern erhält erst 1623 eine Kurwürde.",
+      text: "Gewählt wird mit **Mehrheit** – nicht Einstimmigkeit, nicht Volksabstimmung. Der König entsteht aus dem Ring der Kurfürsten; das Reich bleibt ein Wahlmonarchie-System.",
+    },
+    {
+      type: "p",
+      text: "Geistliche Kurfürsten sind **Metropoliten** ihrer Kirchenprovinz – im Quiz zählen **Mainz, Köln, Trier**, nicht jeder Bischof im Reich (z. B. nicht Bamberg oder Speyer als Kurfürsten 1356).",
+    },
+    {
+      type: "p",
+      text: "Der Herzog von **Bayern** gehört 1356 **nicht** dazu – Bayern erhält erst **1623** eine Kurwürde. Wer „alle großen Herzöge“ wählen lässt, verwechselt die geschlossene Liste der Bulle mit späterer Politik.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Kern: Anzahl = **sieben**, geistlich = **3**, weltlich = **4**, Bayern **nein**, Brandenburg **ja**.",
     },
     {
       type: "callout",
@@ -81,26 +128,78 @@ export const ARTICLE_GOLDENE_BULLE = {
     },
     { type: "h2", id: "wahl-kroenung", text: "Frankfurt wählt, Aachen krönt" },
     {
+      type: "figure",
+      src: "/articles/goldene-bulle/wahl.jpg",
+      alt: "Königswahl in Frankfurt und Krönung in Aachen laut Goldener Bulle",
+      width: 1200,
+      height: 675,
+      caption: "Wahlakt und Krönung sind räumlich getrennt.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Der König soll in **Frankfurt** gewählt und in **Aachen** gekrönt werden. Die Orte trennen Wahlakt und sakrale Krönung – merkwürdig fürs Quiz, klar für die Verfassungspraxis.",
     },
     {
       type: "p",
-      text: "Nicht Rom als Wahlort, nicht Prag als vorgeschriebener Wahlplatz der Bulle: **Frankfurt** und **Aachen** sind die Merksätze.",
+      text: "Frankfurt wird zum **fixen Wahlort** der Bulle – nicht Hamburg, nicht Nürnberg als vorgeschriebener Wahlplatz, nicht **Prag** als Lebenszentrum Karls IV. Die Bulle regelt das *Reichsverfahren*, nicht die Residenz des Kaisers.",
+    },
+    {
+      type: "p",
+      text: "**Aachen** bleibt der **Krönungsort** mit der Tradition Karls des Großen. Wer Wahl und Krönung verwechselt, verliert Punkte: erst wählen (Frankfurt), dann krönen (Aachen).",
+    },
+    {
+      type: "p",
+      text: "Nicht Rom als Wahlort der Bullen-Regel, nicht Speyer als Standard-Wahlstadt: **Frankfurt** und **Aachen** sind die Merksätze für diese Folge.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wahl = **Frankfurt**, Krönung = **Aachen** – beides gehört zusammen, Reihenfolge im Ablauf beachten.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "Prag = Residenz Karls IV. Frankfurt = Wahlort laut Goldener Bulle. Zwei Städte, zwei Funktionen.",
     },
     { type: "h2", id: "name-unesco", text: "Name und Weltdokumentenerbe" },
+    {
+      type: "figure",
+      src: "/articles/goldene-bulle/siegel.jpg",
+      alt: "Goldenes Siegel der Goldenen Bulle: lateinisch bulla",
+      width: 1200,
+      height: 675,
+      caption: "Name von bulla = Siegel, nicht von goldenem Papier.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Den Namen hat die Urkunde vom **goldenen Siegel**. Lateinisch **bulla** heißt Siegel – nicht „goldenes Papier“ und nicht ein Kaiser namens Gold.",
     },
     {
       type: "p",
-      text: "Die Aufnahme ins UNESCO-Weltdokumentenerbe **2013** unterstreicht den Rang der Quelle für die europäische Verfassungsgeschichte.",
+      text: "Die Bullen wurden in **Nürnberg** und **Metz** erlassen – zwei Festakte Karls IV., nicht „nur in Rom“ und nicht in Lübeck. Ort und Jahr **1356** gehören zum Standard-Merkblock.",
+    },
+    {
+      type: "p",
+      text: "Die Aufnahme ins UNESCO-Weltdokumentenerbe **2013** unterstreicht den Rang der Quelle für die europäische Verfassungsgeschichte. Das ist keine mittelalterliche Auszeichnung, sondern moderne Quellenbewertung.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Name = **goldenes Siegel** / **bulla**; UNESCO = **2013** – nicht 1978 (Welterbe-Städte) als Antwort auf „Weltdokumentenerbe der Bulle“.",
+    },
+    {
+      type: "callout",
+      title: "Sprachliche Falle",
+      text: "„Bulle“ im Schulbuch = Siegelurkunde. Nicht mit „Goldbarren“ oder „Stier“ assoziieren.",
     },
     { type: "h2", id: "quellen", text: "Wie wir das wissen" },
     {
       type: "p",
       text: "Vertiefend u. a. **Hergemöller, B.-U.: Die Goldene Bulle (2006)** und das **Institut für Stadtgeschichte Frankfurt**. Der Text des Gesetzes und die Siegelpraxis sind die Primärbasis.",
+    },
+    {
+      type: "p",
+      text: "Für Spiel und Schule: Jahr, Zahl der Kurfürsten, Orte Frankfurt/Aachen, Erlassung Nürnberg/Metz – ohne Spekulation über jeden späteren Wahlstreit hinaus dem Stub und den Quest-Fakten.",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
@@ -109,7 +208,7 @@ export const ARTICLE_GOLDENE_BULLE = {
     },
     {
       type: "p",
-      text: "Drei Punkte: 1356; sieben Kurfürsten; Frankfurt/Aachen und goldenes Siegel. Dann: Wissen beweisen.",
+      text: "Drei Punkte: **1356**; **sieben Kurfürsten**; **Frankfurt/Aachen** und **goldenes Siegel**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

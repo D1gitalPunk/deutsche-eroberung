@@ -13,9 +13,9 @@ export const ARTICLE_KANT = {
     title: "Immanuel Kant Königsberg: Sapere aude | Deutsche Eroberung",
     description:
       "Kant in Königsberg: Kritik der reinen Vernunft 1781, Aufklärungsaufsatz 1784, Sapere aude – Kernfakten für Schule und Quiz.",
-    image: "/articles/kant/hero.svg",
+    image: "/articles/kant/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wer war Immanuel Kant?",
@@ -40,12 +40,33 @@ export const ARTICLE_KANT = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Während Friedrich II. Kriege führte, dachte in **Königsberg** ein Professor die Bedingungen von Erkenntnis und Moral neu: **Immanuel Kant**.",
+      type: "figure",
+      src: "/articles/kant/hero.jpg",
+      alt: "Immanuel Kant in Königsberg: Philosophie der Aufklärung und Vernunftkritik",
+      width: 1200,
+      height: 675,
+      caption: "1724–1804 – denken in Ostpreußen.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Vertiefung zu [Deutsche Aufklärung](/spiel/epoche/epoche-05/artikel/aufklaerung-deutschland).",
+      text: "Während [Friedrich II.](/spiel/epoche/epoche-05/artikel/friedrich-ii-schlesien) Kriege führte und [Hubertusburg](/spiel/epoche/epoche-05/artikel/siebenjaehriger-krieg) die Großmacht Preußen bestätigte, dachte in **Königsberg** ein Professor die Bedingungen von Erkenntnis und Moral neu: **Immanuel Kant**.",
+    },
+    {
+      type: "p",
+      text: "Vertiefung zu [Deutsche Aufklärung](/spiel/epoche/epoche-05/artikel/aufklaerung-deutschland) – dort auch **Lessing** und **Mendelssohn**.",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Kant, I.: Kritik der reinen Vernunft (1781)** und **Kant, I.: Was ist Aufklärung? (1784)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Königsberg** – **Kritik der reinen Vernunft 1781** – **Was ist Aufklärung? 1784** – **Sapere aude** – **selbstverschuldete Unmündigkeit**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Kant (1724–1804)** ≠ Luther (1517) ≠ Marx (19. Jh.). **1781** (Kritik) ≠ **1784** (Aufklärungsaufsatz) – beide Daten oft getrennt abgefragt.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Kant" },
     {
@@ -63,39 +84,150 @@ export const ARTICLE_KANT = {
     },
     {
       type: "p",
-      text: "Kant verließ Königsberg kaum – seine Wirkung war dennoch europäisch.",
+      text: "Kant verließ Königsberg **kaum** – seine Wirkung war dennoch **europäisch**. Für Quizfragen: Ort **Königsberg**, nicht Berlin allein, nicht Paris oder Rom.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann lebte Kant? → **1724–1804** – nicht 1640–1688, nicht 1517–1546 (Reformation).",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **Königsberg** · **1781 Kritik** · **1784 Sapere aude** · **Unmündigkeit überwinden**.",
+    },
+    {
+      type: "p",
+      text: "Parent-Artikel: [Deutsche Aufklärung](/spiel/epoche/epoche-05/artikel/aufklaerung-deutschland). Kant ist **Vertiefung** zu Folge 6, nicht eigenständige Epochenfolge.",
     },
     { type: "h2", id: "koenigsberg", text: "Leben in Königsberg" },
     {
-      type: "p",
-      text: "Kant wurde **1724** in **Königsberg** geboren und starb dort **1804**. Er lehrte an der Universität und wurde zur festen Größe des städtischen Geisteslebens.",
+      type: "figure",
+      src: "/articles/kant/leben.jpg",
+      alt: "Leben Immanuel Kants in Königsberg: Universität und Alltag",
+      width: 1200,
+      height: 675,
+      caption: "Stadt, Universität, eingeschriebene Bürgerlichkeit.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
-      text: "Königsberg war preußisch – derselbe Raum, in dem 1701 die Königskrönung stattgefunden hatte.",
+      text: "Kant wurde **1724** in **Königsberg** geboren und starb dort **1804**. Er lehrte an der **Universität** und wurde zur festen Größe des städtischen Geisteslebens – Spaziergänge zur gleichen Stunde sind legendär.",
+    },
+    {
+      type: "p",
+      text: "**Königsberg** war **preußisch** – derselbe Raum, in dem 1701 die [Königskrönung](/spiel/epoche/epoche-05/artikel/koenig-in-preussen) stattgefunden hatte. Philosophie und Dynastie teilten die Stadt, nicht dasselbe Programm.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wo wirkte Kant? → **Königsberg** – Ostpreußen; heute **Kaliningrad**, historisch anderes Staatsgebiet.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Verließ er Königsberg oft? → **Nein, er blieb weitgehend in Königsberg** – nicht „ständig um die Welt“, nicht als König oder General.",
+    },
+    {
+      type: "p",
+      text: "Kant stammte aus **Handwerkerfamilie** (Sattler), studierte Theologie und Philosophie, wurde **Dozent** und später **Professor für Logik und Metaphysik** – ein Bildungsweg ohne Adel, typisch für Aufklärungsgelehrte.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "**Königsberg** (Kant, Krönung 1701) ≠ **Weimar** (Klassik später) ≠ **Berlin** (Hauptstadt ohne Kant-Lebensmittelpunkt).",
+    },
+    {
+      type: "p",
+      text: "In Königsberg lernte und lehrte Kant **Newtonsche Naturwissenschaft**, **Rousseau** und die **deutsche Schulmetaphysik** – daraus wuchs die Frage, was der Verstand **überhaupt leisten kann**.",
     },
     { type: "h2", id: "kritik", text: "Kritik der reinen Vernunft 1781" },
     {
-      type: "p",
-      text: "1781 erschien die **Kritik der reinen Vernunft**. Kant fragt, was Menschen überhaupt erkennen können und welche Grenzen die Vernunft hat – ein Grundbuch der modernen Philosophie.",
+      type: "figure",
+      src: "/articles/kant/kritik.jpg",
+      alt: "Kritik der reinen Vernunft 1781: Erkenntnistheorie und Grenzen der Vernunft",
+      width: 1200,
+      height: 675,
+      caption: "1781 – Grundbuch moderner Philosophie.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Später folgten weitere „Kritiken“ (u. a. praktische Vernunft, Urteilskraft). Für Schule und Quiz reicht der Kern: **1781**, Königsberg, Vernunftkritik.",
+      text: "**1781** erschien die **Kritik der reinen Vernunft**. Kant fragt, was Menschen **überhaupt erkennen können** und welche **Grenzen** die Vernunft hat – nicht nur, *was* wahr ist, sondern *wie* Erkenntnis möglich ist.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann erschien die Kritik? → **1781** – nicht 1648, nicht 1740 (Friedrich II. Thron), nicht 1848.",
+    },
+    {
+      type: "p",
+      text: "Das Buch ist **schwierig** – für Schule und Quiz reicht der **Kern**: Jahr **1781**, Ort Königsberg, Thema **Vernunftkritik**, Begriff **transzendentale** Fragestellung (ohne ganze Werkanalyse).",
+    },
+    {
+      type: "p",
+      text: "Später folgten weitere „**Kritiken**“: **praktische Vernunft** (Moral, u. a. kategorischer Imperativ) und **Urteilskraft** (Ästhetik und Teleologie). Für das Spiel: **1781** bleibt die Hauptschulleitplan-Marke.",
+    },
+    {
+      type: "p",
+      text: "Kants berühmte Formel: Dinge, wie sie **erscheinen**, vs. Dinge **an sich** – ein Schulstoff-Klassiker; hier nur als Hinweis, dass die Kritik nicht bloß „Lexikon“ ist, sondern **Epochemache**.",
+    },
+    {
+      type: "callout",
+      title: "Zwei Jahre",
+      text: "**1781** Kritik der reinen Vernunft · **1784** Was ist Aufklärung? – beide prägen Kants Image.",
     },
     { type: "h2", id: "aufklaerung", text: "Was ist Aufklärung? 1784" },
     {
-      type: "p",
-      text: "Im Aufsatz **1784** definiert Kant Aufklärung als **Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit**. Das Motto: **Sapere aude**.",
+      type: "figure",
+      src: "/articles/kant/aufklaerung.jpg",
+      alt: "Was ist Aufklärung? 1784: Sapere aude und Unmündigkeit",
+      width: 1200,
+      height: 675,
+      caption: "Sapere aude – aus der Enge des Nur-Befehligen-Hörens.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Damit wird Aufklärung nicht nur Gelehrtenwissen, sondern eine Haltung: selbst denken, öffentlich argumentieren – im Rahmen der damaligen Ordnung.",
+      text: "Im Aufsatz **„Beantwortung der Frage: Was ist Aufklärung?“** (**1784**) definiert Kant Aufklärung als **Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit**. Das Motto: **Sapere aude** – habe Mut, dich deines eigenen Verstandes zu bedienen.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann der Aufklärungsaufsatz? → **1784** – nicht 1701, nicht 1756, nicht 1763.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was bedeutet Sapere aude? → **Wage es, dich deines eigenen Verstandes zu bedienen** – nicht nur gehorchen, nicht nur beten oder Krieg führen.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wie definiert Kant Aufklärung? → **Als Ausgang aus selbstverschuldeter Unmündigkeit** – nicht Hofzeremoniell, nicht Steuerreform allein, nicht Heeresdrill.",
+    },
+    {
+      type: "p",
+      text: "**Unmündigkeit** ist bei Kant nicht Minderjährigkeit im Rechtssinn, sondern die **Faulheit und Feigheit**, sich des eigenen Verstands ohne fremde Leitung zu bedienen – Aufklärung ist also **Haltung**, nicht nur Buchwissen.",
+    },
+    {
+      type: "p",
+      text: "Kant betont **öffentlichen Gebrauch der Vernunft** (als Gelehrter für die Welt) vs. **privaten** (als Beamter im Dienst) – eine Nuance, die erklärt, warum Aufklärung und absolutistischer Staat **koexistieren konnten**.",
+    },
+    {
+      type: "callout",
+      title: "Lessing & Mendelssohn",
+      text: "Parallel: [Lessing](/spiel/epoche/epoche-05/artikel/aufklaerung-deutschland) (Nathan, Toleranz) und Mendelssohn (Haskala) – Kant liefert die **philosophische Definition** der Epoche.",
     },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Mit Kant, Lessing und Mendelssohn endet die Inhaltsachse dieser Saison. Die nächste Epoche führt zu Napoleon und der Neuordnung Deutschlands.",
+      text: "Mit Kant, Lessing und Mendelssohn endet die Inhaltsachse dieser [Saison](/spiel/epoche/epoche-05). **Heer, König und Denker** stehen für dasselbe 18. Jahrhundert.",
+    },
+    {
+      type: "p",
+      text: "Die nächste Epoche führt zu **Napoleon** und der Neuordnung Deutschlands – Kants philosophische **Freiheit** und politische **Revolution** werden dort auf harte Probe gestellt.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Parent-Artikel? → **[Deutsche Aufklärung](/spiel/epoche/epoche-05/artikel/aufklaerung-deutschland)** – nicht Westfälischer Friede, nicht Siebenjähriger Krieg allein, nicht Luther.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte: **Königsberg** – **1781 / 1784** – **Sapere aude**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

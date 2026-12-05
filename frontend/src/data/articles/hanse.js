@@ -13,9 +13,9 @@ export const ARTICLE_HANSE = {
     title: "Die Hanse: Lübeck, Kontore & Kogge | Deutsche Eroberung",
     description:
       "Die Hanse: Kaufleute und Städte, Lübeck als Königin der Hanse, erster Hansetag 1356, Kontore in London, Brügge, Bergen und Nowgorod, Schiffstyp Kogge.",
-    image: "/articles/hanse/hero.svg",
+    image: "/articles/hanse/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war die Hanse?",
@@ -40,12 +40,29 @@ export const ARTICLE_HANSE = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/hanse/hero.jpg",
+      alt: "Die Hanse: Handel im Nord- und Ostseeraum, Lübeck und Kogge",
+      width: 1200,
+      height: 675,
+      caption: "Bund – Lübeck – Kontore – Kogge.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "Während Kurfürsten Könige wählen, beherrschen im Norden **Kaufleute** den Handel: die **Hanse**. Sie ist kein Territorialstaat, sondern ein Bund – zuerst von Kaufleuten, später von Städten.",
+      text: "Während Kurfürsten Könige wählen ([Goldene Bulle](/spiel/epoche/epoche-03/artikel/goldene-bulle)), beherrschen im Norden **Kaufleute** den Handel: die **Hanse**. Sie ist kein Territorialstaat, sondern ein Bund – zuerst von Kaufleuten, später von Städten.",
     },
     {
       type: "p",
       text: "Folge 3 der [Saison Spätmittelalter & Goldene Bulle](/spiel/epoche/epoche-03). Machtprobe und Piraterie: [Stralsunder Frieden und Störtebeker](/spiel/epoche/epoche-03/artikel/stralsund).",
+    },
+    {
+      type: "p",
+      text: "Quellen und Museen: **Europäisches Hansemuseum Lübeck**; Überblick u. a. **Hammel-Kiesow, R.: Die Hanse (2014)**. Das Lexikon liefert die Kernfakten für Folge 3.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Lübeck** Königin – **Hansetag 1356** – **Kontore** (London bis Nowgorod) – **Kogge**.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Hanse" },
     {
@@ -63,25 +80,81 @@ export const ARTICLE_HANSE = {
     },
     {
       type: "p",
-      text: "Quellen und Museen: **Europäisches Hansemuseum Lübeck**; Überblick u. a. **Hammel-Kiesow, R.: Die Hanse (2014)**.",
+      text: "Quiz-Fallen: Hanse ≠ Reichsverfassung; **1356** ist hier der **erste allgemeine Hansetag**, nicht automatisch die Goldene Bulle (gleiches Jahr, anderer Sachverhalt).",
+    },
+    {
+      type: "p",
+      text: "Die Hanse hat **keinen einzelnen Kaiser** und **keine Hauptstadt im Sinne eines Königs** – aber Lübeck als führende Stadt mit besonderem Prestige.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: Bund, nicht Staat · Lübeck · Hansetag 1356 · Kogge und Kontore.",
     },
     { type: "h2", id: "luebeck", text: "Lübeck und der Hansetag 1356" },
+    {
+      type: "figure",
+      src: "/articles/hanse/luebeck.jpg",
+      alt: "Lübeck als Königin der Hanse und Ort des ersten allgemeinen Hansetags 1356",
+      width: 1200,
+      height: 675,
+      caption: "1356: erster allgemeiner Hansetag in Lübeck.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "**Lübeck** gilt als „**Königin der Hanse**“. **1356** tritt dort der **erste allgemeine Hansetag** zusammen – die Versammlung, die gemeinsame Politik und Handel koordiniert.",
     },
     {
       type: "p",
+      text: "Hamburg, Bremen, Danzig und viele andere Städte gehören zur Hanse – aber die **Königin**-Metapher gilt **Lübeck**, nicht Hamburg als Hansestadt schlechthin im Quiz-Sinn.",
+    },
+    {
+      type: "p",
+      text: "Der Hansetag ist **kein Reichstag** und **kein Kurfürstentag**. Er ist die Städte- und Kaufleuteversammlung der Hanse. Wer „Wahl des Königs in Lübeck“ antwortet, verwechselt Institutionen.",
+    },
+    {
+      type: "p",
+      text: "Der **letzte** Hansetag liegt erst **1669** – thematisch im Artikel [Stralsund](/spiel/epoche/epoche-03/artikel/stralsund). Der **erste** allgemeine = **1356** in Lübeck.",
+    },
+    {
+      type: "p",
       text: "Quiz-Kern: Königin = **Lübeck**, erster Hansetag = **1356** in Lübeck – nicht Hamburg, Bremen oder Danzig als „Königin“.",
     },
+    {
+      type: "callout",
+      title: "Jahr 1356",
+      text: "1356 = erster allgemeiner Hansetag (Lübeck). Auch Jahr der Goldenen Bulle – zwei Ereignisse, ein Jahr.",
+    },
     { type: "h2", id: "kontore", text: "Kontore von London bis Nowgorod" },
+    {
+      type: "figure",
+      src: "/articles/hanse/kontore.jpg",
+      alt: "Hansekontore: Stalhof London, Brügge, Bryggen Bergen, Peterhof Nowgorod",
+      width: 1200,
+      height: 675,
+      caption: "Niederlassungen am Rand des Handelsraums.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Wichtige Niederlassungen (**Kontore**): der **Stalhof** in London (englisch „Steelyard“), **Brügge**, **Bryggen** in Bergen und der **Peterhof** in Nowgorod.",
     },
     {
       type: "p",
+      text: "Kontore sind **Handelsniederlassungen** mit eigenen Rechten und Lagern – nicht Klöster, nicht Universitäten. Sie verbinden die Städtebund-Hanse mit fernen Märkten.",
+    },
+    {
+      type: "p",
       text: "**Bryggen** liegt in **Bergen** (Norwegen) – nicht in Brügge. Brügge ist ein eigenes Kontor. Bryggen ist heute UNESCO-Welterbe.",
+    },
+    {
+      type: "p",
+      text: "Der **Peterhof** liegt in **Nowgorod** im Osten – nicht in Prag, nicht in Aachen. Der **Stalhof** = **London** – typische Paar-Frage im Quiz.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Stalhof = London; Bryggen = Bergen; Peterhof = Nowgorod; Brügge = Brügge. Im Test die Paare nicht vertauschen.",
     },
     {
       type: "callout",
@@ -90,13 +163,43 @@ export const ARTICLE_HANSE = {
     },
     { type: "h2", id: "kogge", text: "Die Kogge" },
     {
+      type: "figure",
+      src: "/articles/hanse/kogge.jpg",
+      alt: "Hansekogge: bauchiges Segelschiff für Nord- und Ostseehandel",
+      width: 1200,
+      height: 675,
+      caption: "Typisches Handelsschiff der Hanse.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Typisches Schiff der Hanse ist die **Kogge** – ein bauchiges Segelschiff für den Frachtverkehr auf Nord- und Ostsee. Keine Galeere, keine Karavelle, kein Drachenboot als Standardtyp der Hanse.",
+    },
+    {
+      type: "p",
+      text: "Archäologische Funde (z. B. Wracks) und Darstellungen zeigen die Kogge als **Handels**- und nicht als reines Kriegsschiff. Krieg gegen Dänemark braucht andere Flotten – Handel lebt von der Kogge.",
+    },
+    {
+      type: "p",
+      text: "Wer im Multiple-Choice „Galeere der Hanse“ wählt, denkt oft an das Mittelmeer oder antike Seefahrt – für diese Saison ist **Kogge** die richtige Antwort.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Schiffstyp Hanse = **Kogge** – Merkwort für alle acht Fragen der Folge, wenn es um Transport geht.",
+    },
+    {
+      type: "callout",
+      title: "Schiffe merken",
+      text: "Hanse-Alltag = Kogge. Galeere/Karavelle = andere Welten – nicht Standard der hansischen Fracht.",
     },
     { type: "h2", id: "quellen", text: "Wie wir das wissen" },
     {
       type: "p",
       text: "Hanserezesse, Kontorakten und Archäologie (Schiffswracks, Hafenbauten) ergänzen die Darstellung. Museale Vermittlung: Europäisches Hansemuseum Lübeck.",
+    },
+    {
+      type: "p",
+      text: "Vertiefend **Hammel-Kiesow, R.: Die Hanse (2014)**. Für Spiel und Schule: Lübeck, 1356, Kontore, Kogge, ~200 Städte – ohne jeden Handelsstreit einzeln zu memorieren.",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
@@ -105,7 +208,7 @@ export const ARTICLE_HANSE = {
     },
     {
       type: "p",
-      text: "Drei Punkte: Lübeck; Hansetag 1356; Kontore und Kogge. Dann: Wissen beweisen.",
+      text: "Drei Punkte: **Lübeck**; **Hansetag 1356**; **Kontore** und **Kogge**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

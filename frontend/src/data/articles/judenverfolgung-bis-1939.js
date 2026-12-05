@@ -13,9 +13,9 @@ export const ARTICLE_JUDENVERFOLGUNG_BIS_1939 = {
     title: "Judenverfolgung bis 1939 | Deutsche Eroberung",
     description:
       "Nürnberger Gesetze 1935 und Novemberpogrom 1938 – faktische, kritische Kernfakten zur Judenverfolgung vor dem Zweiten Weltkrieg.",
-    image: "/articles/judenverfolgung-bis-1939/hero.svg",
+    image: "/articles/judenverfolgung-bis-1939/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wie verlief die Judenverfolgung bis 1939?",
@@ -40,12 +40,33 @@ export const ARTICLE_JUDENVERFOLGUNG_BIS_1939 = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/judenverfolgung-bis-1939/hero.jpg",
+      alt: "Judenverfolgung bis 1939: Entrechtung und Erinnerung, memorial und kritisch",
+      width: 1200,
+      height: 675,
+      caption: "Stufen der Verfolgung – klar benannt.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
+    {
       type: "p",
       text: "Die Verfolgung jüdischer Menschen war **kein Nebeneffekt**, sondern **Kern der NS-Ideologie**. Diese Folge bleibt **faktisch und kritisch**.",
     },
     {
       type: "p",
-      text: "Folge 3 der [Saison NS-Zeit & Zweiter Weltkrieg](/spiel/epoche/epoche-09).",
+      text: "Folge 3 der [Saison NS-Zeit & Zweiter Weltkrieg](/spiel/epoche/epoche-09). Vertiefung: [Nürnberger Gesetze](/spiel/epoche/epoche-09/artikel/nuernberger-gesetze).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Friedländer, S.: Das Dritte Reich und die Juden (1998/2006)** und **Benz, W.: Die Juden im Dritten Reich (1988)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **ab 1933 Boykott** – **1935 Nürnberger Gesetze** – **9./10.11.1938 Pogrom** – **staatlich gelenkt** – **vor dem Holocaust**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **9.11.1938** ≠ **9.11.1918**. **Nürnberger Gesetze 1935** ≠ Nürnberger Prozesse 1945/46. **Pogrom** ≠ spontane „Volkswut“.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Judenverfolgung bis 1939" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_JUDENVERFOLGUNG_BIS_1939 = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/judenverfolgung-bis-1939/steckbrief.jpg",
+      alt: "Steckbrief Judenverfolgung bis 1939: Stufen von 1933 bis 1938",
+      width: 1200,
+      height: 675,
+      caption: "Stufenmodell – ohne Verharmlosung.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
+    {
       type: "p",
       text: "Viele Menschen flohen; andere blieben gefangen in wachsender Ausgrenzung. Mit dem Krieg eskalierte die Verfolgung zum **systematischen Völkermord** (Folge 5).",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann Nürnberger Gesetze? → **1935**. Quiz: Wann Novemberpogrom? → **9./10. November 1938**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **ab 1933** · **1935 Gesetze** · **9./10.11.1938** · **staatlich gelenkt**.",
+    },
+    {
+      type: "p",
+      text: "Erinnerungskultur und Bildungsarbeit halten diese Stufen fest – als Verantwortung, nicht als Sensation.",
+    },
     { type: "h2", id: "entrechtung", text: "Entrechtung ab 1933" },
+    {
+      type: "figure",
+      src: "/articles/judenverfolgung-bis-1939/entrechtung.jpg",
+      alt: "Entrechtung ab 1933: Ausgrenzung und Entzug von Rechten",
+      width: 1200,
+      height: 675,
+      caption: "Boykott und Gesetz – Entrechtung Schritt für Schritt.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
     {
       type: "p",
       text: "Schon **1933** begannen Boykotte, Berufsverbote und öffentliche Demütigung. Jüdische Menschen wurden aus Ämtern, Schulen und dem Wirtschaftsleben gedrängt.",
@@ -74,7 +126,29 @@ export const ARTICLE_JUDENVERFOLGUNG_BIS_1939 = {
       type: "p",
       text: "Die **Nürnberger Gesetze** (1935) entzogen die volle Staatsbürgerschaft und verboten Ehen sowie Beziehungen zwischen Juden und Nichtjuden – rassistische Entrechtung per Gesetz.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was entzogen die Gesetze u. a.? → **Volle Staatsbürgerrechte**. Quiz: Was begann ab 1933? → **Boykott, Ausgrenzung und Entrechtung**.",
+    },
+    {
+      type: "callout",
+      title: "Vertiefung",
+      text: "Details zu Reichsbürger- und Blutschutzgesetz: [Nürnberger Gesetze](/spiel/epoche/epoche-09/artikel/nuernberger-gesetze).",
+    },
+    {
+      type: "p",
+      text: "Die Entrechtung war öffentlich, bürokratisch und alltäglich – und deshalb besonders gefährlich.",
+    },
     { type: "h2", id: "pogrom", text: "Novemberpogrom 1938" },
+    {
+      type: "figure",
+      src: "/articles/judenverfolgung-bis-1939/pogrom.jpg",
+      alt: "Novemberpogrom 1938: memorial aftermath mood, nicht Gewalt",
+      width: 1200,
+      height: 675,
+      caption: "Nach dem Pogrom – Erinnerung statt Gewaltbild.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
     {
       type: "p",
       text: "Am **9./10. November 1938** organisierte das Regime eine Gewaltwelle: Synagogen wurden zerstört, Geschäfte verwüstet, Menschen misshandelt. Tausende wurden in Konzentrationslager verschleppt.",
@@ -83,10 +157,27 @@ export const ARTICLE_JUDENVERFOLGUNG_BIS_1939 = {
       type: "p",
       text: "Der Pogrom war **staatlich gelenkt**, keine spontane „Volkswut“. Er markiert eine Eskalation der Verfolgung vor dem Krieg – und die Verantwortung der Täter und Mitläufer.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was wurde zerstört? → **Synagogen und jüdische Geschäfte**. Quiz: Organisation? → **Staatlich gelenkt**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wohin wurden Tausende verschleppt? → **In Konzentrationslager**.",
+    },
+    {
+      type: "callout",
+      title: "Darstellung",
+      text: "Hier: Folgen und Verantwortung – keine grafische Gewalt.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Folge 4 behandelt den **Zweiten Weltkrieg** ab dem Überfall auf Polen 1939. Folge 5 den **Holocaust**.",
+      text: "Folge 4 behandelt den **[Zweiten Weltkrieg](/spiel/epoche/epoche-09/artikel/zweiter-weltkrieg)** ab dem Überfall auf Polen 1939. Folge 5 den **[Holocaust](/spiel/epoche/epoche-09/artikel/holocaust)**.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **1935** – **9./10.11.1938** – **staatlich gelenkt**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

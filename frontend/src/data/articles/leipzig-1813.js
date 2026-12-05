@@ -13,9 +13,9 @@ export const ARTICLE_LEIPZIG_1813 = {
     title: "Völkerschlacht Leipzig 1813 | Deutsche Eroberung",
     description:
       "Leipzig 16.–19. Oktober 1813: Völkerschlacht, Koalition gegen Napoleon, Folgen für Rheinbund und Befreiungskriege – Kernfakten.",
-    image: "/articles/leipzig-1813/hero.svg",
+    image: "/articles/leipzig-1813/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war die Völkerschlacht bei Leipzig?",
@@ -40,12 +40,33 @@ export const ARTICLE_LEIPZIG_1813 = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Im Oktober **1813** trifft bei **Leipzig** eine riesige Koalitionsarmee auf **Napoleon**. Die Schlacht entscheidet den Krieg in Deutschland.",
+      type: "figure",
+      src: "/articles/leipzig-1813/hero.jpg",
+      alt: "Völkerschlacht bei Leipzig 1813: Koalition gegen Napoleon in Sachsen",
+      width: 1200,
+      height: 675,
+      caption: "16.–19. Oktober 1813 – auf deutschem Boden.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Vertiefung zu den [Befreiungskriegen](/spiel/epoche/epoche-06/artikel/befreiungskriege).",
+      text: "Im Oktober **1813** trifft bei **Leipzig** eine riesige **Koalitionsarmee** auf **Napoleon**. Mehrere Tage lang entscheidet sich der Krieg in **Deutschland** – mit Folgen für den Rheinbund und die gesamte napoleonische Ordnung.",
+    },
+    {
+      type: "p",
+      text: "Vertiefung zu den [Befreiungskriegen](/spiel/epoche/epoche-06/artikel/befreiungskriege). Vorgeschichte: [Ende des Alten Reichs](/spiel/epoche/epoche-06/artikel/ende-altes-reich) und **Rheinbund 1806**.",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Planert, U.: Der Mythos vom Befreiungskrieg (2007)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **16.–19. Oktober 1813** – **Leipzig (Sachsen)** – **Völkerschlacht** – **Koalition** siegt – **Rheinbund** zerfällt.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Leipzig 1813** ≠ **Waterloo 1815** ≠ **Jena/Auerstedt 1806** ≠ **Königgrätz 1866**. **Völkerschlacht** bezeichnet hier **Leipzig**, nicht jede große Schlacht.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Leipzig 1813" },
     {
@@ -62,31 +83,125 @@ export const ARTICLE_LEIPZIG_1813 = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/leipzig-1813/steckbrief.jpg",
+      alt: "Steckbrief Völkerschlacht Leipzig: Daten und Beteiligte",
+      width: 1200,
+      height: 675,
+      caption: "Kernfakten der Völkerschlacht – fürs Quiz.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "Der Name **Völkerschlacht** betont die internationale Zusammensetzung der Armeen.",
+      text: "Der Name **Völkerschlacht** betont die **internationale Zusammensetzung** der Armeen: Russen, Österreicher, Preußen, Schweden und weitere – nicht „nur Sachsen“ oder „nur Deutsche“ allein gegen Napoleon.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann fand die Völkerschlacht bei Leipzig statt? → **16.–19. Oktober 1813** – nicht 1806, nicht 18. Juni 1815, nicht März 1848.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wo lag das Schlachtfeld? → **Bei Leipzig** in Sachsen – nicht bei Waterloo, Königgrätz oder Sedan.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **16.–19. Okt. 1813** · **Leipzig** · **Koalition** gegen **Napoleon** · **Rheinbund** bricht zusammen.",
+    },
+    {
+      type: "p",
+      text: "Leipzig lag im Zentrum der **sächsischen Bahnen** – strategisch ein Knotenpunkt. Napoleon kämpfte mit verbündeten Truppen (u. a. Sachsen), während der Koalition immer mehr Kräfte zusammenströmten.",
+    },
+    {
+      type: "p",
+      text: "Parent-Thema im Spiel: **Befreiungskriege** (Folge 2). Leipzig ist keine eigene „Saison“, sondern die **Schlüsselschlacht** innerhalb von 1813–1815.",
     },
     { type: "h2", id: "verlauf", text: "Verlauf der Schlacht" },
     {
-      type: "p",
-      text: "Mehrere Tage tobten Kämpfe um Leipzig. Die Verbündeten drängten Napoleons Truppen zurück; am **19. Oktober** musste er die Stadt räumen.",
+      type: "figure",
+      src: "/articles/leipzig-1813/verlauf.jpg",
+      alt: "Verlauf der Völkerschlacht bei Leipzig 16.–19. Oktober 1813",
+      width: 1200,
+      height: 675,
+      caption: "Vier Tage Kämpfe – Rückzug am 19. Oktober.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
-      text: "Verluste und Materialverbrauch waren enorm. Die Schlacht gilt als eine der größten des 19. Jahrhunderts vor den Weltkriegen.",
+      text: "Mehrere Tage tobten Kämpfe **um und bei Leipzig**. Die Verbündeten **drängten Napoleons Truppen** aus mehreren Richtungen zurück; am **19. Oktober** musste er die Stadt **räumen** – der Rückzug über den Rhein und nach Frankreich begann.",
+    },
+    {
+      type: "p",
+      text: "**Verluste** und **Materialverbrauch** waren enorm. Die Schlacht gilt als eine der **größten des 19. Jahrhunderts** vor den Weltkriegen – Hunderttausende Soldaten waren beteiligt.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Warum heißt sie Völkerschlacht? → **Wegen der vielen beteiligten Völker/Armeen** – nicht weil nur ein Volk kämpfte, nicht weil Bismarck sie so nannte.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wer unterlag bei Leipzig? → **Napoleon** – nicht Blücher, nicht Wellington allein, nicht Metternich.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "**19. Oktober 1813** (Räumung Leipzig) ≠ **18. Juni 1815** (Waterloo) – beide Niederlagen Napoleons, andere Jahre und Orte.",
+    },
+    {
+      type: "p",
+      text: "Die **Brücke** bei Leipzig und der chaotische Rückzug sind legendär – für Prüfungen reichen oft **Datum**, **Ort**, **Sieger** und **Folge für den Rheinbund**.",
+    },
+    {
+      type: "p",
+      text: "Militärisch markierte Leipzig den Punkt, an dem Napoleon in Deutschland **nicht mehr siegreich** blieb. Die Koalition konnte **Paris** und damit das Kriegsende 1814 anstreben – wenn auch 1815 noch **Waterloo** folgte.",
     },
     { type: "h2", id: "folgen", text: "Folgen für Deutschland" },
     {
-      type: "p",
-      text: "Nach Leipzig brach der **Rheinbund** zusammen. Viele deutsche Staaten schlossen sich der Koalition an oder wurden neu ausgerichtet.",
+      type: "figure",
+      src: "/articles/leipzig-1813/folgen.jpg",
+      alt: "Folgen der Völkerschlacht: Zerfall des Rheinbunds und Befreiungskriege",
+      width: 1200,
+      height: 675,
+      caption: "Nach Leipzig: Rheinbund weg, Koalition nach Westen.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Der Weg nach Westen war offen: 1814 besetzten die Verbündeten Paris; 1815 folgte noch Waterloo nach Napoleons Rückkehr.",
+      text: "Nach Leipzig brach der **Rheinbund** zusammen. Viele deutsche Staaten **schlossen sich der Koalition an** oder wurden **neu ausgerichtet** – der napoleonische Protektoratstaat war am Ende.",
+    },
+    {
+      type: "p",
+      text: "Der Weg nach **Westen** war offen: **1814** besetzten die Verbündeten **Paris**; **1815** folgte nach Napoleons Rückkehr noch **Waterloo** – dann der **[Wiener Kongress](/spiel/epoche/epoche-06/artikel/deutscher-bund)**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was geschah mit dem Rheinbund nach Leipzig? → **Er brach zusammen** – nicht Erhebung zum Kaiserreich, nicht Anexion Frankreichs.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Welche Mächte kämpften u. a. gegen Napoleon? → **Preußen, Österreich, Russland, Schweden** – nicht nur Dänemark oder die Schweiz allein.",
+    },
+    {
+      type: "callout",
+      title: "Wendepunkt",
+      text: "Leipzig **1813** = Wendepunkt der **[Befreiungskriege](/spiel/epoche/epoche-06/artikel/befreiungskriege)** in Deutschland – vorher französische Dominanz, danach Rückzug und Neuordnung 1815.",
+    },
+    {
+      type: "p",
+      text: "Das **Völkerschlachtdenkmal** in Leipzig (Jahrhundertwende) erinnert später an die Schlacht – historisch gehört die Schlacht selbst in die **Befreiungskriege**, nicht in die Einigungskriege des 19. Jahrhunderts.",
     },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Zurück zum Überblick der [Befreiungskriege](/spiel/epoche/epoche-06/artikel/befreiungskriege) – und weiter zum Deutschen Bund.",
+      text: "Zurück zum Überblick der [Befreiungskriege](/spiel/epoche/epoche-06/artikel/befreiungskriege) – mit **Waterloo 1815** und dem politischen Epilog.",
+    },
+    {
+      type: "p",
+      text: "Weiter im Lernpfad: [Deutscher Bund](/spiel/epoche/epoche-06/artikel/deutscher-bund) – was nach dem Wiener Kongress aus der deutschen Staatenwelt wurde.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **16.–19. Okt. 1813** – **Leipzig** – **Rheinbund zerfällt**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

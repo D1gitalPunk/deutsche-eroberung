@@ -72,7 +72,7 @@ npm run build                  # inkl. Prerender
 - `frontend/src/lib/seo.js` – Title/Description/JSON-LD Builder
 - `frontend/src/data` – Epochen-, Artikel- und Fragedaten
 - `frontend/src/data/articles` – SEO-Langartikel
-- `frontend/public/guide` – Chronistin-Posen; `frontend/src/assets` – Karte & Landing-Key-Art
+- `frontend/public/guide/season-XX` – Strichmännchen-Begleiter je Saison (Posen: happy, thinking, surprised, celebrating, sad; Liste in `frontend/src/lib/guide.js`); `frontend/src/assets` – Karte & Landing-Key-Art
 - `frontend/public/articles` – Artikel-Illustrationen
 - `backend/` – FastAPI mit optionalem Printful-Proxy (`/api/shop/*`)
 - `frontend/src/data/shop-catalog.js` – lokaler Merch-Katalog (Fallback ohne Printful-Token)

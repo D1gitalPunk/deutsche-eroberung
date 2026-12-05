@@ -13,9 +13,9 @@ export const ARTICLE_KRIEGSENDE_VERANTWORTUNG = {
     title: "Kriegsende 1945 und Verantwortung | Deutsche Eroberung",
     description:
       "Bedingungslose Kapitulation 1945, Befreiung und Erinnerungspflicht – faktische, kritische Kernfakten zum Ende der NS-Herrschaft.",
-    image: "/articles/kriegsende-verantwortung/hero.svg",
+    image: "/articles/kriegsende-verantwortung/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wie endete die NS-Herrschaft – und was folgt daraus?",
@@ -40,12 +40,33 @@ export const ARTICLE_KRIEGSENDE_VERANTWORTUNG = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/kriegsende-verantwortung/hero.jpg",
+      alt: "Kriegsende 1945 und Verantwortung: Erinnerungspflicht, memorial und kritisch",
+      width: 1200,
+      height: 675,
+      caption: "Ende der Diktatur – Beginn der Erinnerungspflicht.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
+    {
       type: "p",
       text: "Das **Kriegsende 1945** beendet die NS-Diktatur – nicht die **Pflicht zur Erinnerung**. Diese Folge bleibt **faktisch und kritisch**.",
     },
     {
       type: "p",
       text: "Folge 6 der [Saison NS-Zeit & Zweiter Weltkrieg](/spiel/epoche/epoche-09).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Kershaw, I.: Das Ende (2011)** und **Frei, N.: Vergangenheitspolitik (1996)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Mai 1945 Kapitulation** – **NS-Herrschaft vorbei** – **Befreiung der Lager** – **Nürnberger Prozesse** – **Erinnerungspflicht**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **Mai 1945** ≠ **9.11.1918**. **Nürnberger Prozesse** ≠ Nürnberger Gesetze 1935. **Erinnerung** ≠ Verdrängung.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Kriegsende & Verantwortung" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_KRIEGSENDE_VERANTWORTUNG = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/kriegsende-verantwortung/steckbrief.jpg",
+      alt: "Steckbrief Kriegsende und Verantwortung: Kapitulation und Erinnerung",
+      width: 1200,
+      height: 675,
+      caption: "Kapitulation, Befreiung, Pflicht.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
+    {
       type: "p",
       text: "Verantwortung meint nicht Kollektivschuld jedes Einzelnen heute – sondern die **politische und moralische Pflicht**, Geschichte zu kennen und Menschenwürde zu schützen.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann bedingungslose Kapitulation? → **Mai 1945**. Quiz: Was endete politisch? → **Die NS-Herrschaft**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **Mai 1945** · **Befreiung** · **Nürnberger Prozesse** · **Erinnerungspflicht**.",
+    },
+    {
+      type: "p",
+      text: "Saison 09 endet hier zeitlich – die Lehre bleibt: Demokratie braucht Erinnerung.",
+    },
     { type: "h2", id: "kapitulation", text: "Kapitulation und Befreiung" },
+    {
+      type: "figure",
+      src: "/articles/kriegsende-verantwortung/kapitulation.jpg",
+      alt: "Kapitulation 1945 und Befreiung der Lager durch Alliierte",
+      width: 1200,
+      height: 675,
+      caption: "Mai 1945 – Ende des Krieges in Europa.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
     {
       type: "p",
       text: "Im **Mai 1945** kapitulierte Deutschland **bedingungslos**. Die Wehrmacht stellte den Kampf ein; die NS-Herrschaft war beendet. Hitler hatte sich zuvor das Leben genommen.",
@@ -74,7 +126,29 @@ export const ARTICLE_KRIEGSENDE_VERANTWORTUNG = {
       type: "p",
       text: "Alliierte Truppen **befreiten** die Konzentrations- und Vernichtungslager. Überlebende, Tote und Spuren der Verbrechen wurden sichtbar – Grundlage späterer Dokumentation und Erinnerung.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wer befreite die Lager? → **Alliierte Truppen**. Quiz: Was begannen 1945/46 in Nürnberg? → **Prozesse gegen Hauptkriegsverbrecher**.",
+    },
+    {
+      type: "callout",
+      title: "Befreiung",
+      text: "Befreiung meint Rettung der Überlebenden und Ende der NS-Herrschaft – nicht „Sieg ohne Verantwortung“.",
+    },
+    {
+      type: "p",
+      text: "Die bedingungslose Kapitulation schloss Verhandlungsillusionen aus. Das Regime war besiegt – die Aufarbeitung begann erst.",
+    },
     { type: "h2", id: "erinnerung", text: "Aufarbeitung und Erinnerungspflicht" },
+    {
+      type: "figure",
+      src: "/articles/kriegsende-verantwortung/erinnerung.jpg",
+      alt: "Erinnerungspflicht: Gedenken und demokratische Verantwortung",
+      width: 1200,
+      height: 675,
+      caption: "Erinnern – Aufklären – Verantwortung.",
+      credit: "Illustration · Deutsche Eroberung · memorial",
+    },
     {
       type: "p",
       text: "Ab **1945/46** fanden die **Nürnberger Prozesse** gegen Hauptkriegsverbrecher statt. Die Aufarbeitung in Gesellschaft und Justiz blieb unvollständig und langwierig – aber der Anspruch blieb: Verantwortung statt Verdrängung.",
@@ -83,10 +157,27 @@ export const ARTICLE_KRIEGSENDE_VERANTWORTUNG = {
       type: "p",
       text: "**Erinnerungspflicht** heißt: Verbrechen benennen, Opfern gedenken, Antisemitismus und Menschenfeindlichkeit widersprechen. Bildung ist Teil dieser Pflicht.",
     },
+    {
+      type: "p",
+      text: "Quiz: Was meint Erinnerungspflicht? → **Erinnern, Aufklären und Verantwortung**. Quiz: Was meint Verantwortung hier? → **Politische und moralische Pflicht zu erinnern und Menschenwürde zu schützen**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wie endet Saison 09 zeitlich? → **Mit 1945**.",
+    },
+    {
+      type: "callout",
+      title: "Nie wieder",
+      text: "Erinnerung ist kein Ritual allein – sie verpflichtet zu Demokratie und Menschenwürde.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
       text: "Saison 09 endet mit 1945. Die nächste Epoche behandelt **Teilung und Wiedervereinigung** – Besatzung, BRD/DDR und den Weg zur Einheit.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Mai 1945** – **Befreiung** – **Erinnerungspflicht**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

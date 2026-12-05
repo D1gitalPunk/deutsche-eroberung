@@ -13,9 +13,9 @@ export const ARTICLE_SACHSENKRIEGE = {
     title: "Sachsenkriege 772-804: Irminsul, Verden, Widukind | Deutsche Eroberung",
     description:
       "Sachsenkriege Karls des Grossen: Irminsul 772, ueber 30 Jahre Krieg, Verdener Blutgericht 782 umstritten, Taufe Widukinds 785, Ende um 804.",
-    image: "/articles/sachsenkriege/hero.svg",
+    image: "/articles/sachsenkriege/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-05",
   },
   takeaways: [
     "Die Sachsenkriege dauerten von 772 bis 804 – über 30 Jahre.",
@@ -36,12 +36,12 @@ export const ARTICLE_SACHSENKRIEGE = {
   blocks: [
     {
       type: "figure",
-      src: "/articles/sachsenkriege/hero.svg",
-      alt: "Illustration: Saxon Wars in forested northern Germany",
+      src: "/articles/sachsenkriege/hero.jpg",
+      alt: "Sachsenkriege: fränkische Kolonne und Sachsen im norddeutschen Wald",
       width: 1200,
       height: 675,
-      caption: "Illustration: Der laengste Krieg Karls – Wald, Aufstand, Mission.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "Der längste Krieg Karls – Wald, Aufstand, Mission.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -77,12 +77,12 @@ export const ARTICLE_SACHSENKRIEGE = {
     { type: "h2", id: "irminsul", text: "772: Die Irminsul fällt" },
     {
       type: "figure",
-      src: "/articles/sachsenkriege/irminsul.svg",
-      alt: "Illustration: Destruction of the Irminsul sanctuary in 772",
+      src: "/articles/sachsenkriege/irminsul.jpg",
+      alt: "Zerstörung des Heiligtums Irminsul 772 durch fränkische Soldaten",
       width: 1200,
       height: 675,
-      caption: "772: Das Heiligtum Irminsul wird zerstoert – genauer Ort unbekannt.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "772: Das Heiligtum Irminsul wird zerstört – genauer Ort unbekannt.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
@@ -130,12 +130,12 @@ export const ARTICLE_SACHSENKRIEGE = {
     { type: "h2", id: "widukind", text: "785: Widukind lässt sich taufen" },
     {
       type: "figure",
-      src: "/articles/sachsenkriege/widukind.svg",
-      alt: "Illustration: Baptism of Widukind in 785",
+      src: "/articles/sachsenkriege/widukind.jpg",
+      alt: "Taufe Widukinds 785 mit Karl dem Großen als Taufpate",
       width: 1200,
       height: 675,
       caption: "785: Widukind empfängt die Taufe – traditionell mit Karl als Taufpate.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",

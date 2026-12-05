@@ -13,9 +13,9 @@ export const ARTICLE_OTTO_III_HEINRICH_II = {
     title: "Otto III. & Heinrich II.: Gnesen und Bamberg | Deutsche Eroberung",
     description:
       "Otto III.s Rom-Idee und Reise nach Gnesen 1000, Heinrich II. gründet 1007 Bamberg, Kunigunde, Ende der Ottonen 1024 – späte Ottonen erklärt.",
-    image: "/articles/otto-iii-heinrich-ii/hero.svg",
+    image: "/articles/otto-iii-heinrich-ii/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was verbindet Otto III. und Heinrich II.?",
@@ -34,11 +34,22 @@ export const ARTICLE_OTTO_III_HEINRICH_II = {
     { term: "Bamberg", text: "Bistum, 1007 von Heinrich II. gegründet; sein Lieblingsort." },
     { term: "Kunigunde", text: "Frau Heinrichs II.; beide wurden später heiliggesprochen." },
     { term: "1024", text: "Todesjahr Heinrichs II. und Ende der ottonischen Dynastie." },
+    { term: "Rom-Idee", text: "Ottos III. Traum von der Erneuerung des Römischen Reiches." },
+    { term: "Salier", text: "Dynastie ab Konrad II. nach dem Ottonenende 1024." },
   ],
   promo: {
     products: ["chronistin-tee", "reichskarte-hoodie", "banner-poster", "kaiser-tasse"],
   },
   blocks: [
+    {
+      type: "figure",
+      src: "/articles/otto-iii-heinrich-ii/hero.jpg",
+      alt: "Otto III. mit Vision der Erneuerung Roms unter klassischen Ruinen",
+      width: 1200,
+      height: 675,
+      caption: "Späte Ottonen: Rom-Idee, Gnesen, Bamberg – Ende 1024.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Nach der Regentschaft [Theophanus](/spiel/epoche/epoche-02/artikel/theophanu) regiert **Otto III.** selbst – kurz, intensiv, rombezogen. Sein Nachfolger **Heinrich II.** schließt die Ottonenzeit mit Bamberg und Heiligsprechung ab.",
@@ -46,6 +57,14 @@ export const ARTICLE_OTTO_III_HEINRICH_II = {
     {
       type: "p",
       text: "Artikel der Folge 2 in der [Saison Heiliges Römisches Reich](/spiel/epoche/epoche-02). Danach beginnen die **Salier**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: Rom-Idee – **Gnesen 1000** – Tod **1002** – **Bamberg 1007** – Dynastieende **1024**.",
+    },
+    {
+      type: "p",
+      text: "Zwei Herrscher, ein Abschnitt: Ottos kurze Kaiserzeit und Heinrichs frommer Abschluss – dann Wahl Konrads II.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Späte Ottonen" },
     {
@@ -58,7 +77,17 @@ export const ARTICLE_OTTO_III_HEINRICH_II = {
         ["Gemahlin", "Kunigunde"],
         ["Dynastieende", "1024"],
         ["Heiligsprechung", "Heinrich II. und Kunigunde"],
+        ["Nachfolge", "Salier (Konrad II.)"],
       ],
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: Gnesen ≠ Bamberg; 1000 ≠ 1007; Ottonenende = **1024**, nicht 1002 (das ist nur Ottos Tod).",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Otto: Rom-Idee, Gnesen 1000, Tod 1002. Heinrich: Bamberg 1007, Kunigunde, Ende 1024.",
     },
     { type: "h2", id: "otto-iii", text: "Otto III.: Erneuerung Roms" },
     {
@@ -69,14 +98,27 @@ export const ARTICLE_OTTO_III_HEINRICH_II = {
       type: "p",
       text: "Er stirbt **1002** mit nur **21 Jahren**. Die große Idee endet abrupt; die Nachfolge muss neu geordnet werden.",
     },
+    {
+      type: "p",
+      text: "Quiz: Traum = **Erneuerung des Römischen Reiches**; Tod = **1002**, Alter **21**.",
+    },
     { type: "h2", id: "gnesen", text: "1000: Reise nach Gnesen" },
+    {
+      type: "figure",
+      src: "/articles/otto-iii-heinrich-ii/gnesen.jpg",
+      alt: "Reise Ottos III. nach Gnesen im Jahr 1000 zur Förderung des Erzbistums",
+      width: 1200,
+      height: 675,
+      caption: "1000 Gnesen: Förderung des polnischen Erzbistums.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Im Jahr **1000** reist Otto III. nach **Gnesen** und fördert die Gründung des **polnischen Erzbistums**. Das zeigt ottonische Ostpolitik und kirchliche Strukturierung jenseits der Elbe.",
     },
     {
       type: "p",
-      text: "Quiz-Kern: Ziel der Reise = **Gnesen**, Jahr = **1000**, Folge = Förderung des Erzbistums.",
+      text: "Quiz-Kern: Ziel der Reise = **Gnesen**, Jahr = **1000**, Folge = Förderung des Erzbistums – nicht Jerusalem, nicht Paris.",
     },
     { type: "h2", id: "heinrich-ii", text: "Heinrich II. und Kunigunde" },
     {
@@ -87,7 +129,20 @@ export const ARTICLE_OTTO_III_HEINRICH_II = {
       type: "p",
       text: "Weinfurter (1999) und die Überlieferung in Bamberg prägen das Bild eines frommen, kirchennahen Herrschers am Ende der Ottonen.",
     },
+    {
+      type: "p",
+      text: "Quiz: Gemahlin = **Kunigunde**; beide **heiliggesprochen**.",
+    },
     { type: "h2", id: "bamberg", text: "1007: Bistum Bamberg" },
+    {
+      type: "figure",
+      src: "/articles/otto-iii-heinrich-ii/bamberg.jpg",
+      alt: "Heinrich II. und Kunigunde gründen das Bistum Bamberg 1007",
+      width: 1200,
+      height: 675,
+      caption: "1007 Bamberg: Heinrichs Lieblingsort und Bistumsgründung.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**1007** gründet Heinrich II. das **Bistum Bamberg** – sein Lieblingsort. Bamberg wird geistliches und politisches Zentrum seiner Herrschaft.",
@@ -97,19 +152,37 @@ export const ARTICLE_OTTO_III_HEINRICH_II = {
       title: "Bamberg merken",
       text: "Nicht Speyer (Salier), nicht Magdeburg (Otto I.) – Heinrichs Gründung ist Bamberg 1007.",
     },
+    {
+      type: "p",
+      text: "Quiz: Bistum **Bamberg**, Jahr **1007**.",
+    },
     { type: "h2", id: "ende", text: "1024: Ende der Ottonen" },
+    {
+      type: "figure",
+      src: "/articles/otto-iii-heinrich-ii/ende.jpg",
+      alt: "Tod Heinrichs II. 1024 und Übergang zur Wahl der Salier",
+      width: 1200,
+      height: 675,
+      caption: "1024: Ende der Ottonen – die Salier folgen mit Konrad II.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "Mit dem Tod Heinrichs II. **1024** endet die Dynastie der Ottonen. Die Großen wählen als Nächstes den Franken **Konrad II.** – den ersten Salier.",
     },
     {
       type: "p",
-      text: "Drei Punkte: Gnesen 1000 – Bamberg 1007 – Dynastieende 1024. Dann: Wissen beweisen.",
+      text: "Drei Punkte: Gnesen **1000** – Bamberg **1007** – Dynastieende **1024**. Dann: Wissen beweisen.",
     },
     { type: "h2", id: "weiter", text: "Ausblick auf die Salier" },
     {
       type: "p",
-      text: "Folge 3 führt nach Speyer: Dom, Grablege, Heinrich III. und die Kirchenreform.",
+      text: "Folge 3 führt nach Speyer: Dom, Grablege, Heinrich III. und die Kirchenreform – [Salier und Speyer](/spiel/epoche/epoche-02/artikel/salier-speyer).",
+    },
+    {
+      type: "callout",
+      title: "Weiter",
+      text: "Nach den Ottonen: die Salier. Bamberg bleibt Heinrichs Marke; Speyer wird die der Salier.",
     },
   ],
   faq: [
@@ -118,6 +191,9 @@ export const ARTICLE_OTTO_III_HEINRICH_II = {
     { q: "Welches Bistum gründete Heinrich II. 1007?", a: "Bamberg." },
     { q: "Wie hieß die Frau Heinrichs II.?", a: "Kunigunde." },
     { q: "Wann endete die Dynastie der Ottonen?", a: "1024 mit dem Tod Heinrichs II." },
+    { q: "Wovon träumte Otto III.?", a: "Von einer Erneuerung des Römischen Reiches." },
+    { q: "Wer folgte dynastisch nach den Ottonen?", a: "Die Salier mit Konrad II." },
+    { q: "Was verbindet Heinrich II. und Kunigunde?", a: "Beide wurden heiliggesprochen." },
   ],
   sources: [
     "Staatsbibliothek Bamberg",

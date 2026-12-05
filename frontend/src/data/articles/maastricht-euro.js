@@ -13,9 +13,9 @@ export const ARTICLE_MAASTRICHT_EURO = {
     title: "Maastricht-Vertrag und Euro | Deutsche Eroberung",
     description:
       "Maastricht 1992/93, Europäische Union, Euro als Buchgeld 1999 und Bargeld 2002 – Kernfakten zur europäischen Integration.",
-    image: "/articles/maastricht-euro/hero.svg",
+    image: "/articles/maastricht-euro/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was brachten Maastricht und der Euro?",
@@ -40,12 +40,33 @@ export const ARTICLE_MAASTRICHT_EURO = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/maastricht-euro/hero.jpg",
+      alt: "Maastricht und Euro: Europäische Union und gemeinsame Währung",
+      width: 1200,
+      height: 675,
+      caption: "Von Maastricht zum Euro.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Parallel zur deutschen Einheit vertiefte sich die **europäische Integration**: **Maastricht** und später der **Euro**.",
     },
     {
       type: "p",
       text: "Folge 3 der [Saison Bundesrepublik heute](/spiel/epoche/epoche-11).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Vertrag über die Europäische Union (Maastricht)** und **EZB: Einführung des Euro**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **1992 unterzeichnet** – **1993 in Kraft** – **EU** – **Euro 1999 Buchgeld** – **2002 Bargeld**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **1992** ≠ **1993**. **Buchgeld 1999** ≠ **Bargeld 2002**. **Eurozone** ≠ gesamte EU.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Maastricht und Euro" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_MAASTRICHT_EURO = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/maastricht-euro/steckbrief.jpg",
+      alt: "Steckbrief Maastricht und Euro: Daten 1992–2002",
+      width: 1200,
+      height: 675,
+      caption: "Schlüsseldaten der Währungsunion.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Vor Maastricht hieß die Gemeinschaft Europäische Gemeinschaft(en); Maastricht schuf den Namen **Europäische Union**.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann unterzeichnet? → **1992**. Quiz: Wann in Kraft? → **1993**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **1992/93** · **EU** · **1999 Buchgeld** · **2002 Bargeld**.",
+    },
+    {
+      type: "p",
+      text: "Deutschland war Treiber und Teilnehmer der Währungsunion – parallel zur inneren Einheit.",
+    },
     { type: "h2", id: "maastricht", text: "Vertrag von Maastricht" },
+    {
+      type: "figure",
+      src: "/articles/maastricht-euro/maastricht.jpg",
+      alt: "Vertrag von Maastricht: Gründung der Europäischen Union",
+      width: 1200,
+      height: 675,
+      caption: "Maastricht – Name EU und WWU-Fahrplan.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Der **Vertrag von Maastricht** wurde am **7. Februar 1992** unterzeichnet und trat am **1. November 1993** in Kraft. Er gründete die **Europäische Union** und stärkte gemeinsame Politikfelder.",
@@ -74,7 +126,29 @@ export const ARTICLE_MAASTRICHT_EURO = {
       type: "p",
       text: "Zentral war der Fahrplan zur **Wirtschafts- und Währungsunion** mit gemeinsamen Kriterien (u. a. Preisstabilität, Haushaltsdisziplin).",
     },
+    {
+      type: "p",
+      text: "Quiz: Was gründete Maastricht namentlich? → **Die Europäische Union**. Quiz: Wozu gehörte es auch? → **Weg in die WWU**.",
+    },
+    {
+      type: "callout",
+      title: "Name",
+      text: "**EU** als Name kommt mit Maastricht – nicht erst mit dem Euro-Bargeld.",
+    },
+    {
+      type: "p",
+      text: "Weitere Säulen betrafen gemeinsame Außen- und Sicherheitspolitik sowie Zusammenarbeit in Justiz und Innerem.",
+    },
     { type: "h2", id: "euro", text: "Einführung des Euro" },
+    {
+      type: "figure",
+      src: "/articles/maastricht-euro/euro.jpg",
+      alt: "Einführung des Euro als Buchgeld und Bargeld",
+      width: 1200,
+      height: 675,
+      caption: "1999 Buchgeld – 2002 Bargeld.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Am **1. Januar 1999** wurde der **Euro** als **Buchgeld** eingeführt (unwiderrufliche Wechselkurse). Am **1. Januar 2002** folgte das **Bargeld** in den Teilnehmerstaaten – auch in Deutschland löste der Euro D-Mark-Scheine und -Münzen ab.",
@@ -83,10 +157,27 @@ export const ARTICLE_MAASTRICHT_EURO = {
       type: "p",
       text: "Die Europäische Zentralbank steuert die Geldpolitik der Eurozone. Nicht alle EU-Staaten führten den Euro ein.",
     },
+    {
+      type: "p",
+      text: "Quiz: Euro Buchgeld? → **1. Januar 1999**. Quiz: Bargeld? → **1. Januar 2002**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Was löste der Euro ab? → **Die D-Mark**. Quiz: Alle EU-Staaten? → **Nein, nicht alle**.",
+    },
+    {
+      type: "callout",
+      title: "Zwei Daten",
+      text: "**1999** = Konten/Kurse. **2002** = Scheine und Münzen.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
       text: "Vertiefung: [EU-Erweiterung](/spiel/epoche/epoche-11/artikel/eu-erweiterung). Folge 4: Migration und Gesellschaft.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **1992/93** – **1999** – **2002**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

@@ -13,9 +13,9 @@ export const ARTICLE_HEINRICH_I = {
     title: "Heinrich I.: Fritzlar 919 & Riade 933 | Deutsche Eroberung",
     description:
       "Heinrich I., erster Sachse auf dem ostfränkischen Thron: Erhebung in Fritzlar 919, Verzicht auf Salbung, Burgenbau und Sieg über die Ungarn bei Riade 933.",
-    image: "/articles/heinrich-i/hero.svg",
+    image: "/articles/heinrich-i/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wer war Heinrich I.?",
@@ -34,22 +34,37 @@ export const ARTICLE_HEINRICH_I = {
     { term: "Liudolfinger", text: "Sächsisches Herzogshaus; Heinrich I. begründet die königliche Linie der späteren Ottonen." },
     { term: "Riade", text: "Schlachtort 933, an dem Heinrich I. die Ungarn besiegte." },
     { term: "Freundschaftsbündnis", text: "Persönliches Treueverhältnis zwischen König und Herzögen; Heinrichs Alternative zu rein kirchlicher Legitimation." },
+    { term: "Widukind von Corvey", text: "Leitquelle: Sachsengeschichte zu Heinrich und den frühen Ottonen." },
+    { term: "Burgenbau", text: "Befestigungen nach Waffenstillstand mit den Ungarn – Vorbereitung auf Riade." },
   ],
   promo: {
     products: ["chronistin-tee", "reichskarte-hoodie", "banner-poster", "kaiser-tasse"],
   },
   blocks: [
     {
-      type: "p",
-      text: "Nach dem Ende der ostfränkischen Karolinger (911) und der kurzen Herrschaft Konrads I. wählen die Großen **919** einen neuen Weg: den **Sachsenherzog Heinrich**. Mit ihm beginnt die Dynastie, die später **Ottonen** heißt – und die Linie zum Heiligen Römischen Reich.",
+      type: "figure",
+      src: "/articles/heinrich-i/hero.jpg",
+      alt: "Heinrich I. als erster sächsischer König unter den Großen",
+      width: 1200,
+      height: 675,
+      caption: "919–936: Fritzlar, Freundschaftsbündnisse, Riade – Beginn der Ottonen.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Dieser Artikel eröffnet Folge 1 der [Saison Heiliges Römisches Reich (Frühphase)](/spiel/epoche/epoche-02): Erhebung, Herrschaftsstil, Ungarnabwehr. Weiter geht es mit [Otto dem Großen](/spiel/epoche/epoche-02/artikel/otto-grosse) und dem [Reichskirchensystem](/spiel/epoche/epoche-02/artikel/reichskirche).",
+      text: "Nach dem Ende der ostfränkischen Karolinger (911) und der kurzen Herrschaft Konrads I. wählen die Großen **919** einen neuen Weg: den **Sachsenherzog Heinrich**. Mit ihm beginnt die Dynastie, die später **Ottonen** heißt.",
     },
     {
       type: "p",
-      text: "Leitquelle bleibt **Widukind von Corvey** (*Sachsengeschichte*). Kernfakten für Schule und Quiz: Fritzlar 919, Verzicht auf Salbung, Riade 933.",
+      text: "Dieser Artikel eröffnet Folge 1 der [Saison Heiliges Römisches Reich (Frühphase)](/spiel/epoche/epoche-02): Erhebung, Herrschaftsstil, Ungarnabwehr. Weiter: [Otto der Große](/spiel/epoche/epoche-02/artikel/otto-grosse) und das [Reichskirchensystem](/spiel/epoche/epoche-02/artikel/reichskirche).",
+    },
+    {
+      type: "p",
+      text: "Leitquelle bleibt **Widukind von Corvey** (*Sachsengeschichte*). Kernfakten: Fritzlar **919**, Verzicht auf Salbung, Riade **933**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **919** Fritzlar – keine **Salbung** – **Freundschaftsbündnisse** – Burgen – **Riade 933**.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Heinrich I." },
     {
@@ -69,7 +84,25 @@ export const ARTICLE_HEINRICH_I = {
       type: "p",
       text: "Der Beiname „Vogler“ ist späte Überlieferung und Anekdote – fürs Quiz zählen Ort, Jahr und Politik, nicht die Vogeljagd.",
     },
+    {
+      type: "p",
+      text: "Quiz-Fallen: Heinrich I. ≠ Otto I.; Riade 933 ≠ Lechfeld 955; Fritzlar ≠ Aachen (Aachen = Otto 936).",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Drei Säulen: Erhebung Fritzlar 919 · Herrschaft ohne Salbung / mit Freundschaftsbündnissen · Riade 933.",
+    },
     { type: "h2", id: "erhebung", text: "919: Erhebung in Fritzlar" },
+    {
+      type: "figure",
+      src: "/articles/heinrich-i/fritzlar.jpg",
+      alt: "Königserhebung Heinrichs I. durch die Großen in Fritzlar 919",
+      width: 1200,
+      height: 675,
+      caption: "919 Fritzlar: erster Sachse auf dem Thron – ohne kirchliche Salbung.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
     {
       type: "p",
       text: "**919** wird Heinrich in **Fritzlar** (Nordhessen) zum König erhoben. Er ist Sachsenherzog – der erste Sachse auf dem ostfränkischen Thron. Damit verschiebt sich das Machtzentrum vom fränkischen Kernraum stärker nach Sachsen.",
@@ -80,21 +113,47 @@ export const ARTICLE_HEINRICH_I = {
     },
     {
       type: "p",
-      text: "Quiz-Kern: Ort = **Fritzlar**, Jahr = **919**, Verzicht = **kirchliche Salbung**.",
+      text: "Das ist keine Ablehnung der Kirche als Institution, sondern ein Herrschaftsstil: Legitimation über die Großen zuerst. Später werden die Ottonen die Reichskirche ganz anders nutzen – siehe [Reichskirche](/spiel/epoche/epoche-02/artikel/reichskirche).",
+    },
+    {
+      type: "p",
+      text: "Quiz-Kern: Ort = **Fritzlar**, Jahr = **919**, Verzicht = **kirchliche Salbung**, Bindung der Herzöge = **Freundschaftsbündnisse**.",
     },
     { type: "h2", id: "ungaren", text: "Ungarngefahr und Burgenbau" },
     {
-      type: "p",
-      text: "Seit dem späten 9. Jahrhundert bedrohen **ungarische Reiterheere** Bayern, Sachsen und weitere Regionen. Heinrich schließt einen **Waffenstillstand**, nutzt die Zeit und **baut Burgen aus** – Stützpunkte für Abwehr und Herrschaft.",
+      type: "figure",
+      src: "/articles/heinrich-i/burgen.jpg",
+      alt: "Burgenbau unter Heinrich I. gegen ungarische Reiterzüge",
+      width: 1200,
+      height: 675,
+      caption: "Waffenstillstand und Burgenbau: Zeit kaufen, dann schlagen.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Die Politik ist pragmatisch: Zeit kaufen, Infrastruktur schaffen, dann schlagen. Widukind betont die militärische Vorbereitung; die Forschung ordnet sie in die Konsolidierung der ottonischen Königsherrschaft ein.",
+      text: "Seit dem späten 9. Jahrhundert bedrohen **ungarische Reiterheere** Bayern, Sachsen und weitere Regionen – Anschluss an die Bedrohungslage aus [Normannen und Ungarn](/spiel/epoche/epoche-01/artikel/normannen-ungarn).",
+    },
+    {
+      type: "p",
+      text: "Heinrich schließt einen **Waffenstillstand**, nutzt die Zeit und **baut Burgen aus** – Stützpunkte für Abwehr und Herrschaft. Die Politik ist pragmatisch: Zeit kaufen, Infrastruktur schaffen, dann schlagen.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Gegen die Ungarn = **Waffenstillstand** + **Burgenbau** – nicht Flotte, nicht Hanse, nicht Limes.",
     },
     { type: "h2", id: "riade", text: "933: Sieg bei Riade" },
     {
+      type: "figure",
+      src: "/articles/heinrich-i/riade.jpg",
+      alt: "Schlacht bei Riade 933: Heinrich I. besiegt die Ungarn",
+      width: 1200,
+      height: 675,
+      caption: "933 Riade: erster großer Ungarnsieg – vor dem Lechfeld 955.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
+    },
+    {
       type: "p",
-      text: "**933** besiegt Heinrich die Ungarn bei **Riade**. Es ist ein erster großer Erfolg gegen die Reiterheere – noch bevor Otto I. 955 auf dem Lechfeld den entscheidenden Schlag führt.",
+      text: "**933** besiegt Heinrich die Ungarn bei **Riade**. Es ist ein erster großer Erfolg gegen die Reiterheere – noch bevor Otto I. **955** auf dem **Lechfeld** den entscheidenden Schlag führt.",
     },
     {
       type: "p",
@@ -103,7 +162,7 @@ export const ARTICLE_HEINRICH_I = {
     {
       type: "callout",
       title: "Zwei Ungarnsiege",
-      text: "Riade (933) zeigt, dass Abwehr möglich ist. Lechfeld (955) beendet die großen Streifzüge – die Ungarn werden im Karpatenbecken sesshaft. Im Quiz nicht vertauschen.",
+      text: "Riade (933) zeigt, dass Abwehr möglich ist. Lechfeld (955) beendet die großen Streifzüge. Im Quiz nicht vertauschen.",
     },
     { type: "h2", id: "quellen", text: "Wie wir das wissen" },
     {
@@ -112,7 +171,7 @@ export const ARTICLE_HEINRICH_I = {
     },
     {
       type: "p",
-      text: "Für Spiel und Schule: stabile Kernfakten zuerst – Fritzlar, Salbungsverzicht, Riade – Kontroversen als Fußnote.",
+      text: "Für Spiel und Schule: stabile Kernfakten zuerst – Fritzlar, Salbungsverzicht, Riade – Kontroversen als Fußnote. Quiz-Quelle = **Widukind**, nicht Tacitus, Gregor oder Einhard.",
     },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
@@ -121,7 +180,12 @@ export const ARTICLE_HEINRICH_I = {
     },
     {
       type: "p",
-      text: "Drei Punkte zum Mitnehmen: Erstens – Fritzlar 919. Zweitens – keine kirchliche Salbung. Drittens – Riade 933. Dann: Wissen beweisen.",
+      text: "Drei Punkte zum Mitnehmen: Erstens – Fritzlar **919**. Zweitens – keine kirchliche Salbung, dafür Freundschaftsbündnisse. Drittens – Riade **933**. Dann: Wissen beweisen.",
+    },
+    {
+      type: "callout",
+      title: "Weiter",
+      text: "Nächster Hauptartikel: [Otto der Große](/spiel/epoche/epoche-02/artikel/otto-grosse).",
     },
   ],
   faq: [
@@ -131,6 +195,8 @@ export const ARTICLE_HEINRICH_I = {
     { q: "Wo besiegte Heinrich I. 933 die Ungarn?", a: "Bei Riade." },
     { q: "Welche Dynastie beginnt mit Heinrich I.?", a: "Die Liudolfinger / Ottonen." },
     { q: "Wer ist eine Leitquelle zu Heinrich I.?", a: "Widukind von Corvey mit der Sachsengeschichte." },
+    { q: "Was baute Heinrich gegen die Ungarn aus?", a: "Burgen – nach einem Waffenstillstand." },
+    { q: "Welcher Ungarnsieg gehört zu Otto, nicht zu Heinrich?", a: "Lechfeld 955 – Riade 933 ist Heinrich." },
   ],
   sources: [
     "Widukind von Corvey, Sachsengeschichte",

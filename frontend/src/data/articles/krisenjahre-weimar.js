@@ -13,9 +13,9 @@ export const ARTICLE_KRISENJAHRE_WEIMAR = {
     title: "Krisenjahre der Weimarer Republik | Deutsche Eroberung",
     description:
       "Kapp-Putsch 1920, Hitlerputsch 1923 und Hyperinflation – Kernfakten zu den Krisenjahren der Weimarer Republik.",
-    image: "/articles/krisenjahre-weimar/hero.svg",
+    image: "/articles/krisenjahre-weimar/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was kennzeichnete die Krisenjahre Weimars?",
@@ -40,12 +40,33 @@ export const ARTICLE_KRISENJAHRE_WEIMAR = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/krisenjahre-weimar/hero.jpg",
+      alt: "Krisenjahre der Weimarer Republik: Putsche und Hyperinflation",
+      width: 1200,
+      height: 675,
+      caption: "1919–1923 – Demokratie unter Extremdruck.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Die jungen Jahre der Republik sind **Krisenjahre**: Putsche, politische Morde und der Kollaps der Währung stellen die Demokratie auf die Probe.",
     },
     {
       type: "p",
-      text: "Folge 3 der [Saison Weimarer Republik](/spiel/epoche/epoche-08).",
+      text: "Folge 3 der [Saison Weimarer Republik](/spiel/epoche/epoche-08). Vertiefung: [Hyperinflation 1923](/spiel/epoche/epoche-08/artikel/hyperinflation-1923).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Winkler, H. A.: Weimar 1918–1933 (1993)** und **Kolb, E.: Die Weimarer Republik (2002)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Kapp März 1920** – **Generalstreik** – **Hitlerputsch 8./9.11.1923 München** – **Hyperinflation 1923** – **Rentenmark**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **März 1920** ≠ **November 1923**. Putsche **scheiterten** ≠ sofortige Diktatur. **9.11.1923** ≠ **9.11.1918**.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Krisenjahre" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_KRISENJAHRE_WEIMAR = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/krisenjahre-weimar/steckbrief.jpg",
+      alt: "Steckbrief Krisenjahre: Kapp-Putsch, Hitlerputsch, Hyperinflation",
+      width: 1200,
+      height: 675,
+      caption: "Drei Schocks – Republik überlebt, Vertrauen leidet.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Zugleich gab es linke Aufstandsversuche und eine Kultur der politischen Gewalt. Die Republik musste sich gegen Feinde von mehreren Seiten behaupten.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann Kapp-Putsch? → **März 1920**. Quiz: Wann Hitlerputsch? → **8./9. November 1923**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Drei Daten: **März 1920** · **8./9.11.1923** · **Hyperinflation 1923 / Rentenmark**.",
+    },
+    {
+      type: "p",
+      text: "Politische Morde (u. a. Erzberger, Rathenau) und Freikorpsgewalt gehören in denselben Kontext: Die Republik war umkämpft, nicht „ruhig geboren“.",
+    },
     { type: "h2", id: "putsche", text: "Putschversuche" },
+    {
+      type: "figure",
+      src: "/articles/krisenjahre-weimar/putsche.jpg",
+      alt: "Putschversuche gegen Weimar: Kapp 1920 und München 1923",
+      width: 1200,
+      height: 675,
+      caption: "Rechtsputsche – gescheitert, aber giftig.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Im **März 1920** versuchten rechte Kräfte um **Wolfgang Kapp** und General **von Lüttwitz**, die Regierung zu stürzen (**Kapp-Putsch**). Ein **Generalstreik** und mangelnde Beamtenunterstützung ließen den Putsch scheitern.",
@@ -74,7 +126,33 @@ export const ARTICLE_KRISENJAHRE_WEIMAR = {
       type: "p",
       text: "Am **8./9. November 1923** scheiterte in **München** der **Hitlerputsch**: Adolf Hitler und Verbündete wollten von Bayern aus die Reichsregierung stürzen. Der Putsch wurde niedergeschlagen; Hitler wurde verurteilt, die NSDAP vorübergehend verboten.",
     },
+    {
+      type: "p",
+      text: "Beide Putsche zeigen: Die Republik hatte Feinde mit Waffen und Netzwerken. Ihr Überleben 1920/23 war kein Selbstläufer – aber auch kein Beweis dauerhafter Sicherheit.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wo Hitlerputsch? → **München**. Quiz: Was half gegen Kapp? → **Ein Generalstreik**. Quiz: Ausgang? → **Sie scheiterten**.",
+    },
+    {
+      type: "callout",
+      title: "Nicht verwechseln",
+      text: "**Kapp 1920 (Berlin)** ≠ **Hitlerputsch 1923 (München)** – beide rechts, beide gescheitert, unterschiedliche Kontexte.",
+    },
+    {
+      type: "p",
+      text: "Nach dem Hitlerputsch nutzte Hitler den Prozess als Bühne. Das Scheitern war militärisch – politisch blieb die Gefahr.",
+    },
     { type: "h2", id: "inflation", text: "Hyperinflation 1923" },
+    {
+      type: "figure",
+      src: "/articles/krisenjahre-weimar/inflation.jpg",
+      alt: "Hyperinflation 1923: entwertetes Geld und soziale Not",
+      width: 1200,
+      height: 675,
+      caption: "1923 – Vermögen in Papier verdampft.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**1923** entwertete sich die Mark extrem (**Hyperinflation**). Ersparnisse wurden entwertet; der Alltag brach in Teilen zusammen. Ursachen lagen in Kriegsfinanzierung, Reparationskonflikten (u. a. Ruhrbesetzung) und Geldschöpfung.",
@@ -83,10 +161,27 @@ export const ARTICLE_KRISENJAHRE_WEIMAR = {
       type: "p",
       text: "Mit der **Rentenmark** (November 1923) und späterer Stabilisierungspolitik endete die Hyperinflation. Das Trauma blieb politisch wirksam.",
     },
+    {
+      type: "p",
+      text: "Details zu Ruhrkampf und Stabilisierung: [Hyperinflation 1923](/spiel/epoche/epoche-08/artikel/hyperinflation-1923).",
+    },
+    {
+      type: "p",
+      text: "Quiz: Wann Hyperinflation extrem? → **1923**. Quiz: Was entwertete sie? → **Ersparnisse und Geldwert**. Quiz: Stabilisierungswährung? → **Rentenmark**.",
+    },
+    {
+      type: "callout",
+      title: "Trauma",
+      text: "Die Republik überlebte 1923 – viele Bürger verbanden die Krise trotzdem dauerhaft mit „Weimar“.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
-      text: "Vertiefung: [Hyperinflation 1923](/spiel/epoche/epoche-08/artikel/hyperinflation-1923). Folge 4: **Goldene Zwanziger** und relative Stabilisierung.",
+      text: "Vertiefung: [Hyperinflation 1923](/spiel/epoche/epoche-08/artikel/hyperinflation-1923). Folge 4: **[Goldene Zwanziger](/spiel/epoche/epoche-08/artikel/goldene-zwanziger)**.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Kapp 1920** – **Hitlerputsch 1923 München** – **Hyperinflation/Rentenmark**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

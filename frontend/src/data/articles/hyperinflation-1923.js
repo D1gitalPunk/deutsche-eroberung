@@ -13,9 +13,9 @@ export const ARTICLE_HYPERINFLATION_1923 = {
     title: "Hyperinflation 1923 | Deutsche Eroberung",
     description:
       "Ursachen, Verlauf und Ende der Hyperinflation 1923 – Kernfakten zu Papiermark, Ruhrkampf und Rentenmark.",
-    image: "/articles/hyperinflation-1923/hero.svg",
+    image: "/articles/hyperinflation-1923/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was war die Hyperinflation 1923?",
@@ -40,12 +40,33 @@ export const ARTICLE_HYPERINFLATION_1923 = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/hyperinflation-1923/hero.jpg",
+      alt: "Hyperinflation 1923: Kollaps der Papiermark",
+      width: 1200,
+      height: 675,
+      caption: "1923 – Geld wird Papier ohne Wert.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "**1923** wird zum Jahr der **Hyperinflation**: Preise explodieren, Löhne hinken hinterher, Vermögen in Geldform schwinden.",
     },
     {
       type: "p",
       text: "Vertiefung zu [Krisenjahren](/spiel/epoche/epoche-08/artikel/krisenjahre-weimar).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Feldman, G. D.: The Great Disorder (1997)** und **Winkler, H. A.: Weimar 1918–1933 (1993)**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Ruhrbesetzung 1923** – **passiver Widerstand** – **Papiermark kollabiert** – **Sparer verlieren** – **Rentenmark November 1923**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **1923** ≠ **1929** (Weltwirtschaftskrise). **Rentenmark** ≠ Euro. **Frankreich/Belgien** besetzen Ruhr ≠ USA allein.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Hyperinflation 1923" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_HYPERINFLATION_1923 = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/hyperinflation-1923/steckbrief.jpg",
+      alt: "Steckbrief Hyperinflation: Ruhrkampf, Papiermark, Rentenmark",
+      width: 1200,
+      height: 675,
+      caption: "Ursachen, Kollaps, Stabilisierung – drei Quizblöcke.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Die Inflation hatte längere Vorgeschichte; 1923 wurde sie zum gesellschaftlichen Schock.",
     },
+    {
+      type: "p",
+      text: "Quiz: Höhepunkt? → **1923**. Quiz: Wer besetzte das Ruhrgebiet? → **Frankreich und Belgien**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Kette: **Ruhrbesetzung** → **passiver Widerstand / Notenpresse** → **Hyperinflation** → **Rentenmark**.",
+    },
+    {
+      type: "p",
+      text: "Preise verdoppelten sich zeitweise binnen Tagen. Der Alltag wurde zum Rechenchaos – und zum Trauma.",
+    },
     { type: "h2", id: "ursachen", text: "Ursachen und Ruhrkampf" },
+    {
+      type: "figure",
+      src: "/articles/hyperinflation-1923/ursachen.jpg",
+      alt: "Ursachen der Hyperinflation: Ruhrbesetzung und passiver Widerstand",
+      width: 1200,
+      height: 675,
+      caption: "Reparationskonflikt und Geldschöpfung – Brandbeschleuniger.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Bereits der Weltkrieg war stark über Geldschöpfung finanziert worden. **1923** besetzten **Frankreich** und **Belgien** das **Ruhrgebiet**, nachdem Deutschland Reparationslieferungen nicht erfüllt hatte.",
@@ -74,7 +126,33 @@ export const ARTICLE_HYPERINFLATION_1923 = {
       type: "p",
       text: "Die Reichsregierung rief zum **passiven Widerstand** auf und finanzierte ihn mit der Notenpresse. Die Geldmenge stieg; die Mark stürzte ab.",
     },
+    {
+      type: "p",
+      text: "Ohne Ruhrkampf hätte es Inflation gegeben – mit ihm wurde sie zur Hyperinflation. Beides gehört in die Erklärung.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Reaktion auf Ruhrbesetzung? → **Passiver Widerstand**. Quiz: Wert der Papiermark? → **Er kollabierte praktisch**.",
+    },
+    {
+      type: "callout",
+      title: "Ursachen stapeln",
+      text: "**Kriegsfinanzierung** + **Reparationen** + **Ruhr/Geldschöpfung** = Extremfall 1923.",
+    },
+    {
+      type: "p",
+      text: "Industrieproduktion am Rhein und an der Ruhr stockte. Der Staat zahlte Löhne und Unterstützung – und druckte dafür Geld.",
+    },
     { type: "h2", id: "folgen", text: "Folgen und Stabilisierung" },
+    {
+      type: "figure",
+      src: "/articles/hyperinflation-1923/folgen.jpg",
+      alt: "Folgen der Hyperinflation und Stabilisierung durch Rentenmark",
+      width: 1200,
+      height: 675,
+      caption: "Sparer verlieren – Rentenmark stoppt den Absturz.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "**Sparer**, Rentner und Menschen mit festem Geldeinkommen verloren massiv. Wer Schulden hatte oder Sachwerte besaß, konnte relativ gewinnen – die soziale Ungleichheit und der politische Zorn wuchsen.",
@@ -83,10 +161,31 @@ export const ARTICLE_HYPERINFLATION_1923 = {
       type: "p",
       text: "Im **November 1923** wurde die **Rentenmark** eingeführt; die Hyperinflation endete. Später folgte die Reichsmark. Das Inflationstrauma prägte das Misstrauen vieler Bürger gegenüber der Republik.",
     },
+    {
+      type: "p",
+      text: "Politisch nährte die Krise Radikalisierungspotenzial – ohne allein „1933 zu erklären“. Die Last blieb in der Erinnerung.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Währung November 1923? → **Rentenmark**. Quiz: Wer verlor besonders? → **Sparer und Festgeldempfänger**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Politische Folge? → **Misstrauen und Radikalisierungspotenzial**. Quiz: Parent? → **Krisenjahre**.",
+    },
+    {
+      type: "callout",
+      title: "Parent-Thema",
+      text: "Gehört zu **[Krisenjahren](/spiel/epoche/epoche-08/artikel/krisenjahre-weimar)**.",
+    },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Zurück zu den [Krisenjahren](/spiel/epoche/epoche-08/artikel/krisenjahre-weimar). Folge 4: relative Stabilisierung der **Goldenen Zwanziger**.",
+      text: "Zurück zu den [Krisenjahren](/spiel/epoche/epoche-08/artikel/krisenjahre-weimar). Folge 4: [Goldene Zwanziger](/spiel/epoche/epoche-08/artikel/goldene-zwanziger).",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **Ruhr 1923** – **Papiermark kollabiert** – **Rentenmark**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

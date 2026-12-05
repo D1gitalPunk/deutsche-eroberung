@@ -13,9 +13,9 @@ export const ARTICLE_EINIGUNGSVERTRAG = {
     title: "Einigungsvertrag 1990 | Deutsche Eroberung",
     description:
       "Einigungsvertrag vom 31. August 1990, Beitritt nach Art. 23 GG a. F. und Tag der Deutschen Einheit am 3. Oktober 1990 – Kernfakten.",
-    image: "/articles/einigungsvertrag/hero.svg",
+    image: "/articles/einigungsvertrag/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Was regelte der Einigungsvertrag?",
@@ -40,12 +40,33 @@ export const ARTICLE_EINIGUNGSVERTRAG = {
   },
   blocks: [
     {
+      type: "figure",
+      src: "/articles/einigungsvertrag/hero.jpg",
+      alt: "Einigungsvertrag 1990: rechtliche Vollendung der deutschen Einheit",
+      width: 1200,
+      height: 675,
+      caption: "31. August 1990 – Vertrag über die Einheit.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Nach Mauerfall und Verhandlungen folgte **1990** die rechtliche Vollendung der Einheit: **Einigungsvertrag** und Beitritt am **3. Oktober**.",
     },
     {
       type: "p",
       text: "Folge 1 der [Saison Bundesrepublik heute](/spiel/epoche/epoche-11) – Anknüpfung an [Friedliche Revolution und Einheit](/spiel/epoche/epoche-10/artikel/friedliche-revolution).",
+    },
+    {
+      type: "p",
+      text: "Vertiefend u. a. **Bundesgesetzblatt (Einigungsvertrag 1990)** und **bpb: Deutsche Einheit**.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **31.8.1990 Vertrag** – **Art. 23 GG a. F.** – **3.10.1990 Einheit** – **Zwei-plus-Vier**.",
+    },
+    {
+      type: "p",
+      text: "Quiz-Fallen: **31.8.1990** ≠ **3.10.1990**. **Mauerfall 9.11.1989** ≠ Einheit. **Zwei-plus-Vier** ≠ Maastricht.",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Einigungsvertrag" },
     {
@@ -62,10 +83,41 @@ export const ARTICLE_EINIGUNGSVERTRAG = {
       ],
     },
     {
+      type: "figure",
+      src: "/articles/einigungsvertrag/steckbrief.jpg",
+      alt: "Steckbrief Einigungsvertrag: Daten von August bis Oktober 1990",
+      width: 1200,
+      height: 675,
+      caption: "Schlüsseldaten der Einheit.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
       text: "Der Vertrag regelte u. a. Verfassung, Verwaltung, Justiz, Eigentum und den Übergang vieler DDR-Institutionen.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann unterzeichnet? → **31. August 1990**. Quiz: Wer unterzeichnete? → **Bundesrepublik und DDR**.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Vier Merker: **31.8.1990** · **Art. 23 a. F.** · **3.10.1990** · **Zwei-plus-Vier**.",
+    },
+    {
+      type: "p",
+      text: "Rechtliche Einheit folgte auf politische Öffnung – Vertrag und Datum trennen.",
+    },
     { type: "h2", id: "vertrag", text: "Inhalt und Beitritt" },
+    {
+      type: "figure",
+      src: "/articles/einigungsvertrag/vertrag.jpg",
+      alt: "Inhalt des Einigungsvertrags und Beitritt nach Art. 23 GG",
+      width: 1200,
+      height: 675,
+      caption: "Beitritt – Grundgesetz gilt fortan auch im Osten.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Am **31. August 1990** unterzeichneten Bundesrepublik und DDR den **Einigungsvertrag**. Die DDR trat der Bundesrepublik nach dem damaligen **Artikel 23** des Grundgesetzes bei.",
@@ -74,7 +126,29 @@ export const ARTICLE_EINIGUNGSVERTRAG = {
       type: "p",
       text: "Damit galt das Grundgesetz fortan auf dem Gebiet der früheren DDR. Viele Einzelregelungen betrafen den Rechtsangleich und den institutionellen Umbau.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wie trat die DDR bei? → **Nach Art. 23 GG a. F.**. Quiz: Was galt danach? → **Das Grundgesetz**.",
+    },
+    {
+      type: "callout",
+      title: "Beitritt",
+      text: "Nicht Neugründung eines dritten Staates – Beitritt zur bestehenden Bundesrepublik.",
+    },
+    {
+      type: "p",
+      text: "Eigentumsfragen, Verwaltung und Justiz brauchten detaillierte Übergangsregeln – der Vertrag war ein dickes Paket.",
+    },
     { type: "h2", id: "einheit", text: "3. Oktober 1990" },
+    {
+      type: "figure",
+      src: "/articles/einigungsvertrag/einheit.jpg",
+      alt: "3. Oktober 1990: Tag der Deutschen Einheit",
+      width: 1200,
+      height: 675,
+      caption: "3. Oktober – gesetzlicher Feiertag.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
     {
       type: "p",
       text: "Am **3. Oktober 1990** trat die Einheit in Kraft. Der Tag ist gesetzlicher Feiertag: **Tag der Deutschen Einheit**.",
@@ -83,10 +157,27 @@ export const ARTICLE_EINIGUNGSVERTRAG = {
       type: "p",
       text: "Die äußeren Aspekte (Grenzen, Bündniszugehörigkeit, Truppen) regelte parallel der **Zwei-plus-Vier-Vertrag** vom 12. September 1990.",
     },
+    {
+      type: "p",
+      text: "Quiz: Wann Inkrafttreten? → **3. Oktober 1990**. Quiz: Was ist der 3. Oktober gesetzlich? → **Tag der Deutschen Einheit (Feiertag)**.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Äußere Aspekte? → **Zwei-plus-Vier-Vertrag**.",
+    },
+    {
+      type: "callout",
+      title: "Innen / Außen",
+      text: "**Einigungsvertrag** = innere Einheit. **Zwei-plus-Vier** = äußere Aspekte.",
+    },
     { type: "h2", id: "weiter", text: "Was als Nächstes kommt" },
     {
       type: "p",
       text: "Vertiefung: [Hauptstadtbeschluss](/spiel/epoche/epoche-11/artikel/hauptstadtbeschluss). Folge 2: die **Berliner Republik** und der Umzug von Bonn nach Berlin.",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte fürs Quiz: **31.8.1990** – **Art. 23** – **3.10.1990**. Dann: Wissen beweisen.",
     },
   ],
   faq: [

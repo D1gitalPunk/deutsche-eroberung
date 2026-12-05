@@ -13,9 +13,9 @@ export const ARTICLE_HAUSMEIER = {
     title: "Hausmeier & Karl Martell: Tours/Poitiers 732 | Deutsche Eroberung",
     description:
       "Hausmeier als wahre Macht hinter den Merowingern, Karl Martell der Hammer, Schlacht von Tours und Poitiers 732 – Aufstieg der Karolinger erklärt.",
-    image: "/articles/hausmeier/hero.svg",
+    image: "/articles/hausmeier/hero.jpg",
     published: "2026-12-03",
-    updated: "2026-12-03",
+    updated: "2026-12-05",
   },
   takeaways: [
     "Hausmeier leiteten den Königshof und wurden im 7. Jahrhundert die eigentlichen Herrscher.",
@@ -36,12 +36,12 @@ export const ARTICLE_HAUSMEIER = {
   blocks: [
     {
       type: "figure",
-      src: "/articles/hausmeier/hero.svg",
-      alt: "Illustration: Hausmeier und Karl Martell",
+      src: "/articles/hausmeier/hero.jpg",
+      alt: "Hausmeier neben einem merowingischen König auf dem Thron in einer fränkischen Halle",
       width: 1200,
       height: 675,
-      caption: "Illustration: Der Thron bleibt – die Macht wandert in die Verwaltung.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      caption: "Der Thron bleibt – die Macht wandert in die Verwaltung.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -95,12 +95,12 @@ export const ARTICLE_HAUSMEIER = {
     { type: "h2", id: "martell", text: "Karl Martell: der Hammer" },
     {
       type: "figure",
-      src: "/articles/hausmeier/hammer.svg",
-      alt: "Illustration zum Beinamen Martell / Hammer",
+      src: "/articles/hausmeier/hammer.jpg",
+      alt: "Karl Martell mit Kriegshammer und Schild vor einem Schlachtfeld",
       width: 1200,
       height: 675,
       caption: "martellus – Beiname mit Programm: zuschlagen, ordnen, halten.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
@@ -117,12 +117,12 @@ export const ARTICLE_HAUSMEIER = {
     { type: "h2", id: "732", text: "732: Tours und Poitiers" },
     {
       type: "figure",
-      src: "/articles/hausmeier/poitiers.svg",
-      alt: "Illustration zur Schlacht von Tours und Poitiers 732",
+      src: "/articles/hausmeier/poitiers.jpg",
+      alt: "Schlacht von Tours und Poitiers 732: Franken gegen Reiter aus al-Andalus",
       width: 1200,
       height: 675,
       caption: "732: Zwischen Tours und Poitiers trifft Martells Heer auf den Vorstoß aus al-Andalus.",
-      credit: "Eigenes Spielmaterial · Deutsche Eroberung",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",

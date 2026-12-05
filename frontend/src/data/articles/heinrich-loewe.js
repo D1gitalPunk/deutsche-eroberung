@@ -13,9 +13,9 @@ export const ARTICLE_HEINRICH_LOEWE = {
     title: "Heinrich der Löwe: München, Lübeck, 1180 | Deutsche Eroberung",
     description:
       "Heinrich der Löwe: Welfe, Herzog von Sachsen und Bayern, München 1158, Lübeck 1159, Aberkennung der Herzogtümer 1180, Löwendenkmal in Braunschweig.",
-    image: "/articles/heinrich-loewe/hero.svg",
+    image: "/articles/heinrich-loewe/hero.jpg",
     published: "2026-12-04",
-    updated: "2026-12-04",
+    updated: "2026-12-05",
   },
   answer: {
     heading: "Wer war Heinrich der Löwe?",
@@ -40,12 +40,29 @@ export const ARTICLE_HEINRICH_LOEWE = {
   },
   blocks: [
     {
-      type: "p",
-      text: "Neben [Barbarossa](/spiel/epoche/epoche-02/artikel/barbarossa) steht der mächtigste Fürst: **Heinrich der Löwe**. Welfe, Doppelherzog, Städtegründer – und Gestürzter von **1180**.",
+      type: "figure",
+      src: "/articles/heinrich-loewe/hero.jpg",
+      alt: "Heinrich der Löwe als welfischer Doppelherzog neben Kaiser Barbarossa",
+      width: 1200,
+      height: 675,
+      caption: "Welfe, Sachsen und Bayern – Fürst neben dem Kaiser.",
+      credit: "Illustration · Deutsche Eroberung",
     },
     {
       type: "p",
-      text: "Vertiefung zu Folge 5 der [Saison Heiliges Römisches Reich](/spiel/epoche/epoche-02).",
+      text: "Neben [Barbarossa](/spiel/epoche/epoche-02/artikel/barbarossa) steht der mächtigste Fürst: **Heinrich der Löwe**. **Welfe**, Doppelherzog, Städtegründer – und Gestürzter von **1180**.",
+    },
+    {
+      type: "p",
+      text: "Vertiefung zu Folge 5 der [Saison Heiliges Römisches Reich](/spiel/epoche/epoche-02). Parent-Artikel: Barbarossa; danach folgen die späten Staufer in Folge 6.",
+    },
+    {
+      type: "p",
+      text: "Ehlers (2008) beschreibt Aufbau, Städtepolitik und Konflikt mit den Staufern. Burg **Dankwarderode** in Braunschweig bleibt physischer Anker.",
+    },
+    {
+      type: "p",
+      text: "Merkspruch: **Welfe** – Sachsen **und** Bayern – **1158** München – **1159** Lübeck – **1180** Aberkennung – **Braunschweig** (Löwe).",
     },
     { type: "h2", id: "steckbrief", text: "Steckbrief: Heinrich der Löwe" },
     {
@@ -61,43 +78,116 @@ export const ARTICLE_HEINRICH_LOEWE = {
         ["Denkmal", "Löwe in Braunschweig"],
       ],
     },
+    {
+      type: "p",
+      text: "Quiz-Fallen: München **1158** ≠ Lübeck **1159**; Sturz **1180** ≠ Barbarossas Tod **1190**; Haus = **Welfen**, nicht Staufer.",
+    },
+    {
+      type: "callout",
+      title: "Für die Schule",
+      text: "Doppelherzogtum + zwei Jahreszahlen für Städte + Sturzgrund „Gefolgschaft verweigert“ = die häufigsten Prüfungsfragen.",
+    },
     { type: "h2", id: "herzog", text: "Herzog von Sachsen und Bayern" },
     {
       type: "p",
-      text: "Der **Welfe** Heinrich der Löwe vereint **Sachsen und Bayern**. Damit ist er der **mächtigste Fürst neben dem Kaiser** – und potenzieller Rivale.",
+      text: "Der **Welfe** Heinrich der Löwe vereint **Sachsen und Bayern** in einer Hand. Damit ist er der **mächtigste Fürst neben dem Kaiser** – und potenzieller Rivale in Heeres- und Territorialfragen.",
     },
     {
       type: "p",
-      text: "Ehlers (2008) beschreibt Aufbau, Städtepolitik und Konflikt mit den Staufern.",
+      text: "Staufer und Welfen wechseln zwischen Bündnis und Konflikt. Heinrichs Machtbasis: Herzogtümer, Burgen, Städte und ein eigenes Gefolge, das dem Kaiser nicht automatisch folgt.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Herzogtümer = **Sachsen und Bayern** – nicht nur Franken, nicht nur Schwaben.",
+    },
+    {
+      type: "p",
+      text: "Braunschweig mit **Dankwarderode** wird zum politischen Zentrum des Löwen – später Standort seines berühmten Denkmals.",
     },
     { type: "h2", id: "staedte", text: "München 1158 und Lübeck 1159" },
     {
-      type: "p",
-      text: "**1158** wird **München** erstmals erwähnt – im Zusammenhang mit Heinrich dem Löwen. **1159** gründet er **Lübeck** neu. Städtepolitik als Machtmittel.",
+      type: "figure",
+      src: "/articles/heinrich-loewe/staedte.jpg",
+      alt: "Städtepolitik Heinrichs des Löwen: München 1158 und Lübeck 1159",
+      width: 1200,
+      height: 675,
+      caption: "1158 München erwähnt, 1159 Lübeck neu gegründet.",
+      credit: "Illustration · Deutsche Eroberung · keine historische Aufnahme",
     },
     {
       type: "p",
-      text: "Quiz: München = **1158**, Lübeck = **1159** – nicht verwechseln.",
+      text: "**1158** wird **München** erstmals erwähnt – im Zusammenhang mit Heinrich dem Löwen und der Gründungspolitik in Bayern. **1159** gründet er **Lübeck** neu.",
+    },
+    {
+      type: "p",
+      text: "Städte sind Machtmittel: Handel, Zölle, königliches Gefolge – und Gegenpol zu anderen Fürsten. Lübeck wird später Schlüsselstadt an der Ostsee.",
+    },
+    {
+      type: "p",
+      text: "Quiz: München = **1158**, Lübeck = **1159** – nicht verwechseln. Berlin und Hamburg sind in dieser Folge nicht die richtigen Antworten.",
+    },
+    {
+      type: "callout",
+      title: "Zwei Daten, zwei Orte",
+      text: "Wer „1159 München“ oder „1158 Lübeck“ wählt, fällt in die klassische Jahreszahlen-Falle.",
     },
     { type: "h2", id: "sturz", text: "1180: Aberkennung der Herzogtümer" },
     {
+      type: "figure",
+      src: "/articles/heinrich-loewe/sturz.jpg",
+      alt: "Sturz Heinrichs des Löwen 1180: Aberkennung der Herzogtümer nach verweigerter Gefolgschaft",
+      width: 1200,
+      height: 675,
+      caption: "1180: Ende des Doppelherzogtums – Konflikt mit Barbarossa.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
       type: "p",
-      text: "Nachdem Heinrich **Barbarossa die Gefolgschaft verweigert** hatte, wurden ihm **1180** seine **Herzogtümer aberkannt**. Der Sturz zerschlägt die Doppelherzogtum-Macht.",
+      text: "Nachdem Heinrich **Barbarossa die Gefolgschaft verweigert** hatte, werden ihm **1180** seine **Herzogtümer aberkannt**. Der Sturz zerschlägt die Macht des Doppelherzogs.",
+    },
+    {
+      type: "p",
+      text: "Nicht bloß „Streit“: Die **Verweigerung der Heeresfolge** gegenüber dem Kaiser wird zum politischen und rechtlichen Hebel. Barbarossa kann den mächtigsten Rivalen brechen.",
     },
     {
       type: "callout",
       title: "Gefolgschaft verweigert",
       text: "Nicht nur „Streit“ – die Verweigerung der Heeresfolge gegenüber dem Kaiser wird zum rechtlichen und politischen Hebel für die Aberkennung.",
     },
-    { type: "h2", id: "denkmal", text: "Der Löwe in Braunschweig" },
     {
       type: "p",
-      text: "Sein **Löwendenkmal** steht bis heute in **Braunschweig** (Burg Dankwarderode). Erinnerung an den Fürsten, der Städte prägte und am Kaiser scheiterte.",
+      text: "Quiz: 1180 = **Aberkennung der Herzogtümer** – nicht Krönung, nicht Kreuzzug nach Jerusalem.",
+    },
+    { type: "h2", id: "denkmal", text: "Der Löwe in Braunschweig" },
+    {
+      type: "figure",
+      src: "/articles/heinrich-loewe/denkmal.jpg",
+      alt: "Löwendenkmal Heinrichs des Löwen vor der Burg Dankwarderode in Braunschweig",
+      width: 1200,
+      height: 675,
+      caption: "Braunschweig: Löwendenkmal und Dankwarderode.",
+      credit: "Illustration · Deutsche Eroberung",
+    },
+    {
+      type: "p",
+      text: "Sein **Löwendenkmal** steht bis heute in **Braunschweig** bei der **Burg Dankwarderode**. Es erinnert an den Fürsten, der Städte prägte und am Kaiser scheiterte.",
+    },
+    {
+      type: "p",
+      text: "Quiz: Denkmal = **Braunschweig** – nicht München (Ersterwähnung), nicht Lübeck (Neugründung), nicht Kyffhäuser (Barbarossa-Sage).",
+    },
+    {
+      type: "p",
+      text: "Das Motiv des Löwen wird zum Wappen- und Erinnerungssymbol der Welfen – weit über Heinrichs Leben hinaus.",
     },
     { type: "h2", id: "weiter", text: "Ausblick" },
     {
       type: "p",
-      text: "Folge 6: Friedrich II., Konradin, Interregnum. Drei Punkte: Doppelherzog – München/Lübeck – Sturz 1180.",
+      text: "Folge 6: [Friedrich II.](/spiel/epoche/epoche-02/artikel/friedrich-ii), [Konradin und Interregnum](/spiel/epoche/epoche-02/artikel/ende-staufer).",
+    },
+    {
+      type: "p",
+      text: "Drei Punkte: Doppelherzog – München/Lübeck – Sturz **1180**. Dann: Wissen beweisen.",
     },
   ],
   faq: [
